@@ -154,19 +154,8 @@
     "wehrtyou": {},
     "weissassetmanagement": {}
   },
-  "delivered": "46137597834",
-  "digests": {
-    "46142204431": {
-      "boards": 153,
-      "checked": "2026-11-28T11:56:21.161926+00:00",
-      "jobs": [],
-      "missed": [
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46142204431",
+  "digests": {},
   "identities": [],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
