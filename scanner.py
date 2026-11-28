@@ -1,5 +1,7 @@
 """Scan public Greenhouse job boards and publish new matches as GitHub issues."""
 import argparse
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import concurrent.futures
 import hashlib
 import html
@@ -19,6 +21,27 @@ STATE = Path("scanner-state.json")
 from filters import region, track
 
 
+def fresh(value, now=None):
+    if not isinstance(value, str):
+        return False
+    try:
+        posted = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    if posted.tzinfo is None:
+        return False
+    age = (now or datetime.now(timezone.utc)) - posted
+    return timedelta(0) <= age <= timedelta(hours=2)
+
+
+def eastern(value):
+    try:
+        zone = ZoneInfo("America/New_York")
+    except ZoneInfoNotFoundError:
+        zone = timezone.utc
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(zone).strftime("%b %d, %I:%M %p %Z")
+
+
 def jpmorgan_recent():
     root = "https://jpmc.fa.oraclecloud.com"
     jobs = []
@@ -32,7 +55,7 @@ def jpmorgan_recent():
         rows = page["requisitionList"]
         for row in rows:
             locations = [row["PrimaryLocation"]] + [loc["Name"] for loc in row["secondaryLocations"]]
-            jobs.append({"id": row["Id"], "title": row["Title"], "content": row.get("ShortDescriptionStr") or "", "location": {"name": "; ".join(filter(None, locations))},
+            jobs.append({"first_published": row.get("PostedDate"), "id": row["Id"], "title": row["Title"], "content": row.get("ShortDescriptionStr") or "", "location": {"name": "; ".join(filter(None, locations))},
                          "absolute_url": f"{root}/hcmUI/CandidateExperience/en/sites/CX_1001/job/{row['Id']}"})
         offset += len(rows)
         if not rows or offset >= int(page["TotalJobsCount"]):
@@ -55,6 +78,9 @@ def fetch(board):
 def matching(rows, keywords, biotech):
     result = {}
     for row in rows:
+        posted = row.get("first_published")
+        if not fresh(posted):
+            continue
         title = row["title"]
         if keywords and not any(word.casefold() in title.casefold() for word in keywords):
             continue
@@ -66,7 +92,7 @@ def matching(rows, keywords, biotech):
         link = row["absolute_url"]
         if category and urlsplit(link).scheme == "https" and urlsplit(link).hostname:
             miles, hub = match
-            result[str(row["id"])] = [f"[{category}] {title}", f"{location} ({miles:.0f} mi from {hub})", link]
+            result[str(row["id"])] = [f"[{category}] {title}", f"{location} ({miles:.0f} mi from {hub})", link, posted]
     return result
 
 
@@ -78,7 +104,8 @@ def safe(value):
 def scan(config, state, preview=False):
     errors = []
     entries = []
-    current = state.setdefault("current", {})
+    current = state["current"] = {}
+    state["checked"] = datetime.now(timezone.utc).isoformat()
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         futures = {board: pool.submit(fetch, board) for board in config["boards"]}
         for board, future in futures.items():
@@ -92,19 +119,21 @@ def scan(config, state, preview=False):
             seen = state["seen"].get(board)
             if preview or seen is not None:
                 for key in sorted(jobs.keys() - set(seen or [])):
-                    title, place, link = jobs[key]
-                    entries.append((board, key, f"* {safe(config['boards'][board])} — {safe(title)} — {safe(place)} · <{link.replace('>', '%3E')}>"))
+                    title, place, link, posted = jobs[key]
+                    entries.append((board, key, f"* {safe(config['boards'][board])} — {safe(title)} — {safe(place)} · posted {eastern(posted)} · <{link.replace('>', '%3E')}>"))
             state["seen"][board] = sorted(set(seen or []) | jobs.keys())
     if preview:
         for _, _, line in entries:
             print(line)
     else:
-        for start in range(0, len(entries), 40):
-            batch = entries[start:start + 40]
-            digest = hashlib.sha256(json.dumps([entry[:2] for entry in batch]).encode()).hexdigest()[:24]
-            state["pending"].append({"title": f"{len(batch)} new job match(es) [{digest}]", "body": "\n".join(line for _, _, line in batch)})
+        for board, key, line in entries:
+            if not fresh(current[board][key][3]):
+                continue
+            digest = hashlib.sha256(f"{board}/{key}".encode()).hexdigest()[:24]
+            posted = current[board][key][3]
+            state["pending"].append({"title": f"New job at {config['boards'][board]} [{digest}]", "body": line, "posted": posted})
             state.setdefault("email_pending", []).append({
-                "id": digest, "jobs": [current[board][key] + [config["boards"][board]] for board, key, _ in batch]
+                "id": digest, "posted": posted, "jobs": [current[board][key][:3] + [config["boards"][board]]]
             })
     state["unavailable"] = [err.split(":", 1)[0] for err in errors]
     for err in errors:
@@ -126,22 +155,22 @@ def publish(state):
         result = subprocess.check_output(["gh", "api", "--paginate", endpoint + "?state=all&per_page=100", "--jq", '.[] | select(.user.login == "github-actions[bot]") | .title'], text=True)
         existing = set(result.splitlines())
         for item in state["pending"][:]:
-            if item["title"] not in existing:
-                subprocess.run(["gh", "api", endpoint, "--method", "POST", "--input", "-", "--silent"], input=json.dumps(item), text=True, check=True)
+            if fresh(item.get("posted")) and item["title"] not in existing:
+                subprocess.run(["gh", "api", endpoint, "--method", "POST", "--input", "-", "--silent"], input=json.dumps({k: item[k] for k in ("title", "body")}), text=True, check=True)
             state["pending"].remove(item)
             save(state)
 
 
 def report(state, config):
-    lines = ["# Job matches", ""]
+    lines = ["# Fresh job matches", "", f"Checked {eastern(state['checked'])}. Includes verified postings from the preceding two hours.", "", "[Run a scan](https://github.com/ceosterrabio/jobscanner/actions/workflows/scan.yml)", ""]
     for board in state.get("unavailable", []):
-        lines.append(f"* {safe(config['boards'][board])} unavailable. Showing its last successful results, if any.")
+        lines.append(f"* {safe(config['boards'][board])} unavailable. Skipped this scan.")
     for board, jobs in state["current"].items():
         if not jobs or board not in config["boards"]:
             continue
         lines += ["", "## " + safe(config["boards"][board]), ""]
-        for title, location, url in sorted(jobs.values()):
-            lines.append(f"* {safe(title)} — {safe(location)} · <{url.replace('>', '%3E')}>")
+        for title, location, url, posted in sorted(jobs.values()):
+            lines.append(f"* {safe(title)} — {safe(location)} · posted {eastern(posted)} · <{url.replace('>', '%3E')}>")
     if not any(state["current"].values()):
         lines.append("No matching openings found.")
     result = "\n".join(lines) + "\n"
@@ -162,6 +191,10 @@ def email_alerts(state):
             save(state)
         return
     for batch in state.get("email_pending", [])[:]:
+        if not fresh(batch.get("posted")):
+            state["email_pending"].remove(batch)
+            save(state)
+            continue
         msg = EmailMessage()
         msg["From"] = msg["To"] = user
         msg["Subject"] = f"Job scanner: {len(batch['jobs'])} new NYC / Boston matches"

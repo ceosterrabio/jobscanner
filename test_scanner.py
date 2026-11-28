@@ -7,6 +7,13 @@ import scanner
 
 
 class ScannerTests(unittest.TestCase):
+    def test_freshness(self):
+        now = scanner.datetime.fromisoformat("2026-11-28T07:00:00+00:00")
+        for stamp in ("2026-11-28T00:00:00-05:00", "2026-11-28T07:00:00Z"):
+            self.assertTrue(scanner.fresh(stamp, now))
+        for stamp in (None, "2026-11-28", "2026-11-28T06:00:00", "2026-11-28T04:59:59Z", "2026-11-28T07:00:01Z"):
+            self.assertFalse(scanner.fresh(stamp, now))
+
     def test_locations(self):
         for location in ("Brooklyn, NY", "New York, NY", "London; Cambridge, MA", "Boston"):
             self.assertTrue(scanner.region(location))
@@ -36,7 +43,7 @@ class ScannerTests(unittest.TestCase):
         state = {"seen": {}, "pending": []}
 
         def row(key, title="Junior Credit Analyst"):
-            return {"id": key, "title": title, "absolute_url": "https://example.com/jobs/1", "location": {"name": "Boston, MA"}}
+            return {"first_published": scanner.datetime.now(scanner.timezone.utc).isoformat(), "id": key, "title": title, "absolute_url": "https://example.com/jobs/1", "location": {"name": "Boston, MA"}}
 
         responses = [[row(1)], OSError("offline"), [row(1), row(2), row(3, "Counsel")], [row(2)]]
         with patch.object(scanner, "fetch", side_effect=responses):

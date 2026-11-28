@@ -13,20 +13,26 @@ import scanner
 TOKEN = secrets.token_urlsafe(24)
 LOCK = threading.Lock()
 ROOT = Path(__file__).resolve().parent
-page_body = "<p>Press Scan now to check the employer boards.</p>"
+config = json.loads((ROOT / "config.json").read_text())
+state_path = ROOT / "scanner-state.json"
+snapshot = json.loads(state_path.read_text()) if state_path.exists() else {}
 
 
-def render(snapshot, failures, config):
+def render(state):
     rows = []
-    for board, jobs in snapshot.items():
-        for title, place, link in jobs.values():
-            rows.append((title, config["boards"][board], place, link))
-    out = [f'<p>{len(rows)} matches · Checked {datetime.now().astimezone():%b %d, %H:%M %Z}</p>']
-    if failures:
-        out.append('<p>Some boards could not be checked. See the terminal for details.</p>')
-    for title, company, place, link in sorted(rows):
-        out.append(f'<article><a href="{html.escape(link, quote=True)}" target="_blank" rel="noopener">{html.escape(title)}</a><br>{html.escape(company)} · {html.escape(place)}</article>')
-    return ''.join(out)
+    for board, jobs in state.get("current", {}).items():
+        for job in jobs.values():
+            if len(job) == 4 and scanner.fresh(job[3]):
+                title, place, link, posted = job
+                rows.append((posted, title, config["boards"][board], place, link))
+    checked = scanner.eastern(state["checked"]) if state.get("checked") else "awaiting scan"
+    out = [f"<p>Last checked {checked}</p>"]
+    if state.get("unavailable"):
+        out.append("<p>Some boards were unavailable during this scan.</p>")
+    out.append('<p id="count"></p>')
+    for posted, title, company, place, link in sorted(rows, key=lambda row: scanner.datetime.fromisoformat(row[0]), reverse=True):
+        out.append(f'<article data-posted="{html.escape(posted, quote=True)}"><a href="{html.escape(link, quote=True)}" target="_blank" rel="noopener">{html.escape(title)}</a><br>{html.escape(company)} · {html.escape(place)}<br>Posted {scanner.eastern(posted)}</article>')
+    return "".join(out)
 
 
 class Dashboard(BaseHTTPRequestHandler):
@@ -37,7 +43,18 @@ class Dashboard(BaseHTTPRequestHandler):
 button{{font:inherit;background:#184a40;color:white;border:none;border-radius:6px;padding:.6rem 1.2rem;cursor:pointer}}
 article{{border-top:1px solid #ddd;padding:.85rem 0}}a{{color:#115d51;font-weight:600}}</style>
 <h1>NYC &amp; Boston job scanner</h1><form method="post" action="/scan/{TOKEN}" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='Scanning…'">
-<button>Scan now</button></form>{page_body}</html>""".encode()
+<button>Scan now</button></form><label>Filter results <input id="query" type="search" placeholder="Title, city or employer"></label>{render(snapshot)}
+<script>
+function filter() {{
+ const query = document.querySelector('#query').value.toLowerCase();let n=0;
+ document.querySelectorAll('article').forEach(row=>{{
+ row.hidden = Date.now()-Date.parse(row.dataset.posted)>7200000 || !row.textContent.toLowerCase().includes(query);
+ if (!row.hidden) n++;
+ }});
+ document.querySelector('#count').textContent = n ? n+' matching jobs' : 'No jobs match this search within the past two hours.';
+}}
+document.querySelector('#query').oninput=filter;filter();setInterval(filter,1000);
+</script></html>""".encode()
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(content)))
@@ -51,7 +68,7 @@ article{{border-top:1px solid #ddd;padding:.85rem 0}}a{{color:#115d51;font-weigh
         self.respond()
 
     def do_POST(self):
-        global page_body
+        global snapshot
         if self.path != "/scan/" + TOKEN:
             return self.send_error(403)
         if LOCK.acquire(blocking=False):
@@ -59,7 +76,7 @@ article{{border-top:1px solid #ddd;padding:.85rem 0}}a{{color:#115d51;font-weigh
                 config = json.loads((ROOT / "config.json").read_text())
                 state = {"seen": {}, "pending": []}
                 errors = scanner.scan(config, state)
-                page_body = render(state["current"], errors, config)
+                snapshot = state
             finally:
                 LOCK.release()
         self.send_response(303)
