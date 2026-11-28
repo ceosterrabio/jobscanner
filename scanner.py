@@ -155,7 +155,12 @@ def email_alerts(state):
     user = os.getenv("ALERT_GMAIL")
     password = os.getenv("GMAIL_APP_PASSWORD")
     if not user or not password:
-        raise SystemExit("Configure ALERT_GMAIL and GMAIL_APP_PASSWORD in Actions secrets. Pending email is retained.")
+        # GitHub emails issue subscribers when publish() creates each alert.
+        print("Using GitHub issue notifications for job alerts.")
+        if state.get("email_pending") and not state.get("pending"):
+            state["email_pending"].clear()
+            save(state)
+        return
     for batch in state.get("email_pending", [])[:]:
         msg = EmailMessage()
         msg["From"] = msg["To"] = user
