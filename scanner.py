@@ -1,6 +1,7 @@
 """Scan public Greenhouse job boards and publish new matches as GitHub issues."""
 import argparse
 import jobboards
+from pharma_feeds import employer_jobs
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import concurrent.futures
@@ -64,14 +65,23 @@ def jpmorgan_recent():
 
 
 def fetch(board):
+    if board.startswith("sr:"):
+        return employer_jobs(board[3:])
     if board == "jpmorgan-chase":
         return jpmorgan_recent()
-    url = f"https://boards-api.greenhouse.io/v1/boards/{quote(board, safe='')}/jobs?content=true"
+    url = f"https://boards-api.greenhouse.io/v1/boards/{quote(board, safe='')}/jobs"
     with urlopen(Request(url, headers={"User-Agent": "NYC-Boston-career-monitor/1.0"}), timeout=25) as response:
         data = json.load(response)
     rows = data["jobs"]
     if not isinstance(rows, list) or data.get("meta", {}).get("total", len(rows)) != len(rows):
         raise ValueError("Incomplete board response")
+    # Retrieve full descriptions only for fresh postings. Older listings still
+    # contribute their IDs and job links to cross-source duplicate detection.
+    for index, row in enumerate(rows):
+        if fresh(row.get("first_published")):
+            with urlopen(url + "/" + str(row["id"]), timeout=20) as detail:
+                full = json.load(detail)
+            rows[index] = {**row, **full}
     return rows
 
 

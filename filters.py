@@ -55,8 +55,7 @@ def road_miles(origin, destination):
     return route["distance"] / 1609.344
 
 
-def region(location):
-    matches = []
+def municipalities(location):
     for part in re.split(r"[;|/\n]", location.lower()):
         part = re.sub(r"\b(?:hybrid|on[- ]site)\b", "", part).strip(" ,()-")
         part = re.sub(r",?\s+(?:usa|united states(?: of america)?)$", "", part)
@@ -68,21 +67,37 @@ def region(location):
             state = STATES.get(m[1], m[1].upper())
             candidates.append((ALIASES.get(city, (city,))[0], state))
         for city, state in candidates:
-            origin = ORIGINS.get((city, state))
-            if origin:
-                return (0.0, origin)
-            coords = CITIES.get(state, {}).get(city)
-            if coords is None:
-                continue
-            dest = tuple(coords)
-            closest = sorted((distance(start, dest), name) for name, start in HUBS.items())
-            for lower_bound, hub in closest:
-                limit = min(MAX_MILES, min(matches)[0]) if matches else MAX_MILES
-                if lower_bound >= limit:
-                    break
-                miles = road_miles(HUBS[hub], dest)
-                if miles < limit:
-                    matches.append((miles, hub))
+            yield city, state
+
+
+def possible_commute(location):
+    for city, state in municipalities(location):
+        if (city, state) in ORIGINS:
+            return True
+        coords = CITIES.get(state, {}).get(city)
+        if coords and any(distance(start, coords) < MAX_MILES for start in HUBS.values()):
+            return True
+    return False
+
+
+def region(location):
+    matches = []
+    for city, state in municipalities(location):
+        origin = ORIGINS.get((city, state))
+        if origin:
+            return (0.0, origin)
+        coords = CITIES.get(state, {}).get(city)
+        if coords is None:
+            continue
+        dest = tuple(coords)
+        closest = sorted((distance(start, dest), name) for name, start in HUBS.items())
+        for lower_bound, hub in closest:
+            limit = min(MAX_MILES, min(matches)[0]) if matches else MAX_MILES
+            if lower_bound >= limit:
+                break
+            miles = road_miles(HUBS[hub], dest)
+            if miles < limit:
+                matches.append((miles, hub))
     return min(matches) if matches else None
 
 

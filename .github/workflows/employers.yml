@@ -1,0 +1,28 @@
+name: Discover regional employers
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '5 7 * * 0'
+permissions:
+  contents: write
+concurrency:
+  group: career-page-scanner
+  cancel-in-progress: false
+jobs:
+  discover:
+    if: github.event.repository.private == false && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - run: |
+          python3 discover_employers.py
+          git add config.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Add verified regional employer feeds"
+            git push
+          fi

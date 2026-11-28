@@ -84,6 +84,9 @@ def linkedin(city, radius, query, bio, deadline):
 
 
 def search(source):
+    if source == "BioSpace":
+        from pharma_feeds import biospace
+        return biospace()
     rows, failures = [], []
     deadline = time.monotonic() + 100
     for slug, city, radius in MARKETS:

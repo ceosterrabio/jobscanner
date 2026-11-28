@@ -31,7 +31,7 @@ On GitHub, open **Actions → Job scanner → Run workflow**, choose the default
 
 The schedule requests a run twice per hour at minutes 17 and 47. GitHub can delay or skip scheduled runs under load. Only the default branch is monitored. GitHub may disable schedules after 60 days of public repository inactivity. Re-enable the workflow from Actions if needed. This workflow skips private repositories to avoid consuming billable private runner minutes. Use a standalone public repository that allows Actions to write issues and commit scanner-state.json to its default branch. An organization policy or branch protection rule may restrict those operations.
 
-config.json lists every monitored board. The 29 Greenhouse feeds return their full public job lists. JPMorgan Chase uses a separate Oracle careers feed. Each scan checks the 100 most recent postings worldwide, including secondary locations. A long gap or unusually large batch of new postings can cause misses on that feed. Only the configured boards are covered.
+config.json lists every monitored board. Greenhouse feeds return public listings. The scanner fetches full descriptions for fresh listings. SmartRecruiters feeds supply recent US postings with release timestamps. JPMorgan Chase uses a separate Oracle careers feed. Each scan checks the 100 most recent postings worldwide, including secondary locations. A long gap or unusually large batch of new postings can cause misses on that feed. Only the configured boards are covered.
 
 ## Search profile
 
@@ -58,3 +58,11 @@ Run `python3 -m unittest -v` for offline regression tests and `python3 scanner.p
 Each scan also checks public Handshake finance and life-sciences listings for Boston and New York, plus public Indeed and LinkedIn finance analyst and biotech searches for the two areas. These are bounded public searches: school-only Handshake postings and additional pages may be missing. LinkedIn detail checks are limited to ten per query. The two-hour posting-time cutoff, role filters and local radius still apply. Relative or date-only timestamps are skipped.
 
 Employer feeds take priority. A board result is compared against all listings returned by the monitored employer feeds, including older ones. A canonical job link or normalized company, title and city can identify a repeat across boards and scans. Differently worded postings can escape matching; distinct requisitions with identical employer, title and city may be grouped. An unavailable or rate-limited board is marked incomplete in reports; accessible sources still contribute results. A board-only result means no equivalent was found in the monitored feeds.
+
+## Finding additional employers
+
+The discovery workflow runs weekly. It checks the latest dated LastRound AI ATS directory for additional finance, biotech and pharma employer names, verifies their live Greenhouse postings, and enrolls qualifying feeds when a posting identifies a town within the geographic search area. The existing road-distance check still decides which jobs appear in alerts. BioSpace supplements direct company feeds using its published RSS and timestamped job pages, including employers outside config.json.
+
+Initial employer research used regional BioPharmGuy directories and FDIC BankFind branch data alongside live career feeds. Directory and job-board coverage is incomplete, particularly for private companies, employers using unsupported recruiting systems and postings without a precise publication time. The registry counts company feeds, not verified vacancies.
+
+ATS directory credit: [LastRound AI ATS company directory](https://github.com/fyrosofttech/lastroundai-hiring-data/tree/main/ats-directory), CC BY 4.0. The scanner uses it for candidate discovery and validates feeds independently.
