@@ -35,18 +35,8 @@
     "tpgcareers": {},
     "virtu": {}
   },
-  "delivered": "46128346027",
-  "digests": {
-    "46132979900": {
-      "boards": 33,
-      "checked": "2026-11-28T09:59:10.462748+00:00",
-      "jobs": [],
-      "missed": [
-        "Indeed",
-        "LinkedIn"
-      ]
-    }
-  },
+  "delivered": "46132979900",
+  "digests": {},
   "identities": [],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
