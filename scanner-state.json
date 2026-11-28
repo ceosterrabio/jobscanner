@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28T08:00:41.732692+00:00",
+  "checked": "2026-11-28T08:05:18.006329+00:00",
   "current": {
     "Oculartherapeutix": {},
     "aqr": {},
@@ -31,6 +31,14 @@
     "tesseratherapeutics": {},
     "tpgcareers": {},
     "virtu": {}
+  },
+  "digests": {
+    "46122261727": {
+      "boards": 30,
+      "checked": "2026-11-28T08:05:18.006329+00:00",
+      "jobs": [],
+      "missed": []
+    }
   },
   "pending": [],
   "profile": "finance-biotech-radius-v1",
