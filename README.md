@@ -68,3 +68,5 @@ Initial employer research used regional BioPharmGuy directories and FDIC BankFin
 ATS directory credit: [LastRound AI ATS company directory](https://github.com/fyrosofttech/lastroundai-hiring-data/tree/main/ats-directory), CC BY 4.0. The scanner uses it for candidate discovery and validates feeds independently.
 
 Company discovery uses municipal locations throughout the four search areas, including suburbs. The [coverage list](COVERAGE.md) is refreshed with each discovery run. Unsupported recruiting platforms remain gaps; discovering a company is not the same as having a working feed for it.
+
+Finance discovery also checks the explicit `finance_company_names` roster, so names such as Aksia and Man Group do not need industry keywords to qualify. This roster includes discovery targets without supported feeds. Only entries in `boards` are scanned directly. The coverage page separates these groups. Separate campus feeds use the same employer display name as their main feed to support duplicate suppression.

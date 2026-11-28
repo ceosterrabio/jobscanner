@@ -1,6 +1,6 @@
 # Monitored employers
 
-179 configured direct employer feeds. This is not an exhaustive list of companies in the region.
+203 configured direct employer feeds. This is not an exhaustive list of companies in the region. Of these, 110 are finance feeds across 106 distinct configured employer labels; some firms have separate campus boards.
 
 Jobs must be strictly under 91 driving miles from NYC, Boston, East Taunton MA, or Portsmouth NH. Nearby towns are included automatically when their job locations can be resolved. Company headquarters do not determine eligibility.
 
@@ -10,23 +10,29 @@ Only postings with a precise publication timestamp within two hours can enter re
 |---|---|---|
 | AbbVie | Biotech / pharma / related life sciences | [Careers](https://jobs.smartrecruiters.com/AbbVie) |
 | Acadia Pharmaceuticals Inc. | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/acadiapharmaceuticals) |
+| Accordion | Finance | [Careers](https://job-boards.greenhouse.io/accordion) |
 | Adaptive Financial Consulting | Finance | [Careers](https://job-boards.greenhouse.io/adaptivefinancialconsulting) |
+| Addepar | Finance | [Careers](https://job-boards.greenhouse.io/addepar1) |
 | Adyen | Finance | [Careers](https://job-boards.greenhouse.io/adyen) |
 | Aegis Ventures | Finance | [Careers](https://job-boards.greenhouse.io/aegisventures) |
 | Affirm | Finance | [Careers](https://job-boards.greenhouse.io/affirm) |
 | Akebia Therapeutics | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/akebiatherapeutics) |
+| Aksia | Finance | [Careers](https://job-boards.greenhouse.io/aksia) |
 | Alamar Biosciences | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/alamarbiosciences) |
 | Alloy | Finance | [Careers](https://job-boards.greenhouse.io/alloy) |
 | Alltrna | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/alltrna) |
 | Alnylam Pharmaceuticals | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/alnylampharmaceuticals) |
 | Alpha Financial Markets Consulting | Finance | [Careers](https://job-boards.greenhouse.io/alphafmcroles) |
+| AlphaSense | Finance | [Careers](https://job-boards.greenhouse.io/alphasense) |
 | Alumni Ventures | Finance | [Careers](https://job-boards.greenhouse.io/alumniventures) |
 | Amylyx Pharmaceuticals | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/amylyx) |
 | AQR | Finance | [Careers](https://job-boards.greenhouse.io/aqr) |
 | Aquatic Capital Management | Finance | [Careers](https://job-boards.greenhouse.io/aquaticcapitalmanagement) |
 | Ariel Investments | Finance | [Careers](https://job-boards.greenhouse.io/arielinvestments) |
 | Arvinas | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/arvinas) |
+| At-Bay | Finance | [Careers](https://job-boards.greenhouse.io/atbayjobs) |
 | Atto Trading | Finance | [Careers](https://job-boards.greenhouse.io/attotrading) |
+| Audax Private Debt | Finance | [Careers](https://job-boards.greenhouse.io/audaxprivatedebt) |
 | Axogen | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/axogen) |
 | AXQ Capital | Finance | [Careers](https://job-boards.greenhouse.io/axq) |
 | Axsome Therapeutics | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/axsometherapeutics) |
@@ -44,6 +50,8 @@ Only postings with a precise publication timestamp within two hours can enter re
 | Bracebridge Capital | Finance | [Careers](https://job-boards.greenhouse.io/bracebridgecapital) |
 | Braeburn | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/braeburn) |
 | Brex | Finance | [Careers](https://job-boards.greenhouse.io/brex) |
+| Bridgewater Associates | Finance | [Careers](https://job-boards.greenhouse.io/bridgewater89) |
+| Bridgewater Associates | Finance | [Careers](https://job-boards.greenhouse.io/bwaltpostings) |
 | Butterfly Network | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/butterflynetwork) |
 | Capital on Tap | Finance | [Careers](https://job-boards.greenhouse.io/capitalontap) |
 | Capstone Investment Advisors | Finance | [Careers](https://job-boards.greenhouse.io/capstoneinvestmentadvisors) |
@@ -73,6 +81,8 @@ Only postings with a precise publication timestamp within two hours can enter re
 | Eurofins | Biotech / pharma / related life sciences | [Careers](https://jobs.smartrecruiters.com/Eurofins) |
 | ExodusPoint | Finance | [Careers](https://job-boards.greenhouse.io/exoduspoint) |
 | Experian | Finance | [Careers](https://jobs.smartrecruiters.com/Experian) |
+| Financial Technology Partners | Finance | [Careers](https://job-boards.greenhouse.io/campusapps) |
+| Five Rings | Finance | [Careers](https://job-boards.greenhouse.io/fiveringsllc) |
 | Flagship Pioneering | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/flagshippioneeringinc) |
 | Flow Traders | Finance | [Careers](https://job-boards.greenhouse.io/flowtraders) |
 | Focus Financial Partners | Finance | [Careers](https://job-boards.greenhouse.io/focusfinancialpartners) |
@@ -127,20 +137,29 @@ Only postings with a precise publication timestamp within two hours can enter re
 | Lila Sciences | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/lilasciences) |
 | LionTree | Finance | [Careers](https://job-boards.greenhouse.io/liontree) |
 | M3USA | Biotech / pharma / related life sciences | [Careers](https://jobs.smartrecruiters.com/M3USA) |
+| Man Group | Finance | [Careers](https://job-boards.greenhouse.io/mangroup) |
+| Marshall Wace | Finance | [Careers](https://job-boards.greenhouse.io/doc) |
+| Marshall Wace | Finance | [Careers](https://job-boards.greenhouse.io/mw-tech-grad) |
+| Marshall Wace | Finance | [Careers](https://job-boards.greenhouse.io/mwinternshipprogram) |
+| Marshall Wace | Finance | [Careers](https://job-boards.greenhouse.io/mwnaintern) |
 | Mercury | Finance | [Careers](https://job-boards.greenhouse.io/mercury) |
 | Metropolitan Commercial Bank | Finance | [Careers](https://job-boards.greenhouse.io/metropolitancommercialbank) |
 | Mirai Bio, Inc. | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/miraibio) |
+| Nasdaq | Finance | [Careers](https://job-boards.greenhouse.io/nasdaq) |
 | Natera | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/natera) |
 | National Life Insurance Company | Finance | [Careers](https://job-boards.greenhouse.io/nationallifeinsurancecompany) |
 | New Mountain Capital Opportunities | Finance | [Careers](https://job-boards.greenhouse.io/opportunities) |
 | Nova Credit | Finance | [Careers](https://job-boards.greenhouse.io/novacredit) |
 | Ocular Therapeutix | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/Oculartherapeutix) |
+| ONCAP | Finance | [Careers](https://job-boards.greenhouse.io/oncap) |
 | Opto Investments | Finance | [Careers](https://job-boards.greenhouse.io/optoinvest) |
 | Oruka Therapeutics | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/oruka) |
+| Pagaya | Finance | [Careers](https://job-boards.greenhouse.io/pagaya) |
 | Pantheon Ventures Careers | Finance | [Careers](https://job-boards.greenhouse.io/pantheonpublic) |
 | Paratek Pharmaceuticals | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/paratekpharmaceuticals) |
 | PathAI | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/pathai) |
 | PDT Partners | Finance | [Careers](https://job-boards.greenhouse.io/pdtpartners) |
+| Pharo Management | Finance | [Careers](https://job-boards.greenhouse.io/pharomanagement) |
 | PhaseV | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/phasev) |
 | Piermont Bank | Finance | [Careers](https://job-boards.greenhouse.io/piermontbank) |
 | Point72 | Finance | [Careers](https://job-boards.greenhouse.io/point72) |
@@ -148,7 +167,9 @@ Only postings with a precise publication timestamp within two hours can enter re
 | Prime Medicine | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/primemedicine) |
 | ProFound | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/profound) |
 | PSI CRO | Biotech / pharma / related life sciences | [Careers](https://jobs.smartrecruiters.com/PSICRO) |
+| Public | Finance | [Careers](https://job-boards.greenhouse.io/public) |
 | Quadrature Capital | Finance | [Careers](https://job-boards.greenhouse.io/quadraturecapital) |
+| Qube Research & Technologies | Finance | [Careers](https://job-boards.greenhouse.io/quberesearchandtechnologies) |
 | Radix Trading Experienced Job Board | Finance | [Careers](https://job-boards.greenhouse.io/radixexperienced) |
 | Recursion | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/recursionpharmaceuticals) |
 | Relay Therapeutics | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/relaytherapeutics) |
@@ -172,6 +193,7 @@ Only postings with a precise publication timestamp within two hours can enter re
 | Suvoda | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/suvoda) |
 | Syndax Pharmaceuticals | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/syndaxpharmaceuticals) |
 | Tango Therapeutics | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/tangotherapeutics) |
+| Tekmerion Capital | Finance | [Careers](https://job-boards.greenhouse.io/tekmerion) |
 | Tessera Therapeutics | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/tesseratherapeutics) |
 | Toast | Finance | [Careers](https://job-boards.greenhouse.io/toast) |
 | Tower Research Capital | Finance | [Careers](https://job-boards.greenhouse.io/towerresearchcapital) |
@@ -187,3 +209,43 @@ Only postings with a precise publication timestamp within two hours can enter re
 | Virtu Financial | Finance | [Careers](https://job-boards.greenhouse.io/virtu) |
 | Walleye Capital Full Time | Finance | [Careers](https://job-boards.greenhouse.io/walleyecapital-external-fulltime) |
 | Weiss Asset Management | Finance | [Careers](https://job-boards.greenhouse.io/weissassetmanagement) |
+| William Blair | Finance | [Careers](https://job-boards.greenhouse.io/williamblair) |
+| WorldQuant | Finance | [Careers](https://job-boards.greenhouse.io/worldquant) |
+
+## Finance discovery targets without a direct feed
+
+These names are discovery targets only. They are NOT included in the direct-company scan count. A working feed adapter and usable publication timestamps still need verification. Supplementary job boards may surface their jobs, but that is not complete direct coverage.
+
+- Apollo Global Management
+- Ares Management
+- Balyasny Asset Management
+- Bank of America
+- Barclays
+- BlackRock
+- Blackstone
+- Carlyle
+- Centerview Partners
+- Citadel
+- Citadel Securities
+- Citi
+- D. E. Shaw
+- Deutsche Bank
+- Evercore
+- Goldman Sachs
+- Jefferies
+- KKR
+- Lazard
+- MetLife
+- Millennium Management
+- Moelis
+- Morgan Stanley
+- Neuberger Berman
+- New York Life
+- Nuveen
+- Oppenheimer
+- PGIM
+- PJT Partners
+- Two Sigma
+- UBS
+- Warburg Pincus
+- Wellington Management

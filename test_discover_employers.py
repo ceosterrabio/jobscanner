@@ -15,6 +15,19 @@ class EmployerDiscoveryTests(unittest.TestCase):
         self.assertIsNone(sector('Financial Times', regional))
         self.assertNotEqual(company_key('Example Therapeutics'), company_key('Example'))
 
+    def test_finance_roster_handles_names_without_industry_words(self):
+        names = {company_key("Man Group"), company_key("Aksia")}
+        self.assertEqual(sector("Man Group", set(), names), "finance")
+        self.assertEqual(sector("Aksia LLC", set(), names), "finance")
+        self.assertIsNone(sector("Unrelated Software", set(), names))
+        record = {"board_slug": "mangroup"}
+        data = {"jobs": [{"company_name": "Man Group", "location": {"name": "New York"}}]}
+        with patch("discover_employers.download", return_value=json.dumps(data).encode()):
+            self.assertEqual(verify(record, set(), names), ("mangroup", "Man Group", False))
+        data["jobs"][0]["location"]["name"] = "London, UK"
+        with patch("discover_employers.download", return_value=json.dumps(data).encode()):
+            self.assertIsNone(verify(record, set(), names))
+
     def test_suburban_locations_are_candidates(self):
         for location in ['Mansfield, MA', 'Watertown, MA', 'Waltham, MA',
                          'Manchester, NH', 'Piscataway, NJ', 'Princeton, NJ',

@@ -46,23 +46,23 @@ def regional_biotech_names():
     return names
 
 
-def sector(name, regional_names):
+def sector(name, regional_names, finance_names=()):
     if company_key(name) in regional_names or PHARMA.search(name):
         return "bio"
-    if FINANCE.search(name):
+    if company_key(name) in finance_names or FINANCE.search(name):
         return "finance"
     return None
 
 
-def verify(record, regional_names):
+def verify(record, regional_names, finance_names=()):
     key = record["board_slug"]
     data = json.loads(download("https://boards-api.greenhouse.io/v1/boards/" + quote(key, safe="") + "/jobs"))
     for job in data["jobs"]:
         name = (job.get("company_name") or "").strip()
-        if not sector(name, regional_names):
+        if not sector(name, regional_names, finance_names):
             continue
         if possible_commute(job["location"]["name"] or ""):
-            return key, name, sector(name, regional_names) == "bio"
+            return key, name, sector(name, regional_names, finance_names) == "bio"
     return None
 
 
@@ -81,6 +81,14 @@ def write_coverage(config):
             url = "https://job-boards.greenhouse.io/" + quote(key, safe="")
         track = "Biotech / pharma / related life sciences" if key in config["biotech_boards"] else "Finance"
         lines.append(f"| {name.replace('|', '/')} | {track} | [Careers]({url}) |")
+    finance_feeds = [name for key, name in config["boards"].items() if key not in config["biotech_boards"]]
+    lines[2] += f" Of these, {len(finance_feeds)} are finance feeds across {len(set(finance_feeds))} distinct configured employer labels; some firms have separate campus boards."
+    covered = {company_key(name) for name in finance_feeds}
+    pending = [name for name in config.get("finance_company_names", []) if company_key(name) not in covered]
+    if pending:
+        lines += ["", "## Finance discovery targets without a direct feed", "",
+                  "These names are discovery targets only. They are NOT included in the direct-company scan count. A working feed adapter and usable publication timestamps still need verification. Supplementary job boards may surface their jobs, but that is not complete direct coverage.", ""]
+        lines += ["- " + name for name in sorted(pending)]
     Path("COVERAGE.md").write_text("\n".join(lines) + "\n")
 
 
@@ -95,12 +103,13 @@ def main():
         raise RuntimeError("No dated ATS directory available")
     url = "https://raw.githubusercontent.com/fyrosofttech/lastroundai-hiring-data/main/ats-directory/" + files[-1]
     regional_names = regional_biotech_names()
+    finance_names = {company_key(name) for name in config.get("finance_company_names", [])}
     records = [rec for rec in csv.DictReader(download(url).decode("utf-8-sig").splitlines())
                if rec["ats_vendor"] == "greenhouse" and rec["board_slug"].casefold() not in known
-               and sector(rec["company_name"], regional_names)]
+               and sector(rec["company_name"], regional_names, finance_names)]
     added = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        checks = {pool.submit(verify, rec, regional_names): rec["board_slug"] for rec in records}
+        checks = {pool.submit(verify, rec, regional_names, finance_names): rec["board_slug"] for rec in records}
         for future in concurrent.futures.as_completed(checks):
             try:
                 result = future.result()
