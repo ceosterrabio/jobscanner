@@ -1,5 +1,6 @@
 """Scan public Greenhouse job boards and publish new matches as GitHub issues."""
 import argparse
+import jobboards
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import concurrent.futures
@@ -105,21 +106,56 @@ def scan(config, state, preview=False):
     entries = []
     current = state["current"] = {}
     state["checked"] = datetime.now(timezone.utc).isoformat()
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+    sources = config.get("job_boards", [])
+    history = set(state.get("identities", []))
+    represented = set()
+    employer_keys = set()
+
+    def collect(source, rows, syndicated):
+        accepted = current.setdefault(source, {})
+        old_ids = state["seen"].get(source)
+        seen = set(old_ids or [])
+        for row in rows:
+            company = row["company"] if syndicated else config["boards"][source]
+            keys = jobboards.identity(company, row)
+            if not syndicated:
+                employer_keys.update(keys)
+            if syndicated and keys & employer_keys:
+                continue
+            bio = row.get("biotech", False) if syndicated else source in config["biotech_boards"]
+            jobs = matching([row], config["title_contains"], bio)
+            if not jobs:
+                continue
+            key, job = next(iter(jobs.items()))
+            if not keys & represented:
+                if syndicated:
+                    job[0] = f"{job[0]} — {company}"
+                accepted[key] = job
+                if (preview or old_ids is not None or syndicated) and key not in seen and not keys & history:
+                    entries.append([source if syndicated else company, *job])
+            represented.update(keys)
+            history.update(keys)
+            seen.add(key)
+        state["seen"][source] = sorted(seen)
+        print(f"{source}: {len(accepted)} matching openings")
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         futures = {board: pool.submit(fetch, board) for board in config["boards"]}
+        secondary = {source: pool.submit(jobboards.search, source) for source in sources}
         for board, future in futures.items():
             try:
-                jobs = matching(future.result(), config["title_contains"], board in config["biotech_boards"])
+                collect(board, future.result(), False)
             except Exception as err:
                 errors.append(f"{board}: {err}")
-                continue
-            print(f"{board}: {len(jobs)} matching openings")
-            current[board] = jobs
-            seen = state["seen"].get(board)
-            if preview or seen is not None:
-                for key in sorted(jobs.keys() - set(seen or [])):
-                    entries.append([config["boards"][board], *jobs[key]])
-            state["seen"][board] = sorted(set(seen or []) | jobs.keys())
+        for source, future in secondary.items():
+            try:
+                rows, problems = future.result()
+                collect(source, rows, True)
+                if problems:
+                    errors.append(f"{source}: " + "; ".join(problems))
+            except Exception as err:
+                errors.append(f"{source}: {err}")
+    state["identities"] = sorted(history)
     state["unavailable"] = [err.split(":", 1)[0] for err in errors]
     if preview:
         for company, title, place, link, posted in entries:
@@ -130,7 +166,7 @@ def scan(config, state, preview=False):
         queue = state.setdefault("digests", {})
         if scan_id != state.get("delivered") and scan_id not in queue:
             queue[scan_id] = {"checked": state["checked"], "jobs": entries,
-                              "boards": len(config["boards"]), "missed": state["unavailable"]}
+                              "boards": len(config["boards"]) + len(sources), "missed": state["unavailable"]}
     for err in errors:
         print(err, file=sys.stderr)
     return errors
@@ -145,7 +181,7 @@ def save(state):
 def digest_message(scan_id, digest):
     jobs = [job for job in digest["jobs"] if fresh(job[4])]
     title = f"Job scan — {eastern(digest['checked'])} — {len(jobs)} new matches"
-    lines = [f"Checked {digest['boards'] - len(digest['missed'])} of {digest['boards']} employer career feeds."]
+    lines = [f"Checked {digest['boards'] - len(digest['missed'])} of {digest['boards']} complete sources."]
     if digest["missed"]:
         lines.append("Unavailable: " + ", ".join(digest["missed"]))
     if not jobs:
@@ -189,11 +225,11 @@ def publish(state):
 def report(state, config):
     lines = ["# Fresh job matches", "", f"Checked {eastern(state['checked'])}. Includes verified postings from the preceding two hours.", "", "[Run a scan](https://github.com/ceosterrabio/jobscanner/actions/workflows/scan.yml)", ""]
     for board in state.get("unavailable", []):
-        lines.append(f"* {safe(config['boards'][board])} unavailable. Skipped this scan.")
+        lines.append(f"* {safe(config['boards'].get(board, board))} incomplete. Some listings may be missing.")
     for board, jobs in state["current"].items():
-        if not jobs or board not in config["boards"]:
+        if not jobs:
             continue
-        lines += ["", "## " + safe(config["boards"][board]), ""]
+        lines += ["", "## " + safe(config["boards"].get(board, board)), ""]
         for title, location, url, posted in sorted(jobs.values()):
             lines.append(f"* {safe(title)} — {safe(location)} · posted {eastern(posted)} · <{url.replace('>', '%3E')}>")
     if not any(state["current"].values()):

@@ -47,5 +47,10 @@
     "natera",
     "recursionpharmaceuticals",
     "revolutionmedicines"
+  ],
+  "job_boards": [
+    "Handshake",
+    "Indeed",
+    "LinkedIn"
   ]
 }

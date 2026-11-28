@@ -24,7 +24,7 @@ def render(state):
         for job in jobs.values():
             if len(job) == 4 and scanner.fresh(job[3]):
                 title, place, link, posted = job
-                rows.append((posted, title, config["boards"][board], place, link))
+                rows.append((posted, title, config["boards"].get(board, board), place, link))
     checked = scanner.eastern(state["checked"]) if state.get("checked") else "awaiting scan"
     out = [f"<p>Last checked {checked}</p>"]
     if state.get("unavailable"):

@@ -52,3 +52,9 @@ Set `title_contains` in config.json to optionally narrow both tracks further. An
 The workflow commits seen job IDs and pending alerts before sending issues. Retried deliveries check existing bot-created issues, including closed issues. Keep scanner-state.json and the original issue titles to preserve deduplication. Unavailable boards retain their previous state and are retried on the next run. A failed source marks the run red while successful sources still deliver.
 
 Run `python3 -m unittest -v` for offline regression tests and `python3 scanner.py preview` for a live read-only check.
+
+## Supplementary job boards
+
+Each scan also checks public Handshake finance and life-sciences listings for Boston and New York, plus public Indeed and LinkedIn finance analyst and biotech searches for the two areas. These are bounded public searches: school-only Handshake postings and additional pages may be missing. LinkedIn detail checks are limited to ten per query. The two-hour posting-time cutoff, role filters and local radius still apply. Relative or date-only timestamps are skipped.
+
+Employer feeds take priority. A board result is compared against all listings returned by the monitored employer feeds, including older ones. A canonical job link or normalized company, title and city can identify a repeat across boards and scans. Differently worded postings can escape matching; distinct requisitions with identical employer, title and city may be grouped. An unavailable or rate-limited board is marked incomplete in reports; accessible sources still contribute results. A board-only result means no equivalent was found in the monitored feeds.

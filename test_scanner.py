@@ -43,7 +43,7 @@ class ScannerTests(unittest.TestCase):
         state = {"seen": {}, "pending": []}
 
         def row(key, title="Junior Credit Analyst"):
-            return {"first_published": scanner.datetime.now(scanner.timezone.utc).isoformat(), "id": key, "title": title, "absolute_url": "https://example.com/jobs/1", "location": {"name": "Boston, MA"}}
+            return {"first_published": scanner.datetime.now(scanner.timezone.utc).isoformat(), "id": key, "title": f"{title} {key}", "absolute_url": f"https://example.com/jobs/{key}", "location": {"name": "Boston, MA"}}
 
         responses = [[row(1)], OSError("offline"), [row(1), row(2), row(3, "Counsel")], [row(2)]]
         with patch.dict("os.environ", {}, clear=True), patch.object(scanner, "fetch", side_effect=responses):
