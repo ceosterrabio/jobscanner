@@ -1,6 +1,9 @@
 {
-  "checked": "2026-11-28T08:05:18.006329+00:00",
+  "checked": "2026-11-28T08:59:50.036948+00:00",
   "current": {
+    "Handshake": {},
+    "Indeed": {},
+    "LinkedIn": {},
     "Oculartherapeutix": {},
     "aqr": {},
     "beamtherapeutics": {},
@@ -33,10 +36,25 @@
     "virtu": {}
   },
   "delivered": "46122261727",
-  "digests": {},
+  "digests": {
+    "46128346027": {
+      "boards": 33,
+      "checked": "2026-11-28T08:59:50.036948+00:00",
+      "jobs": [],
+      "missed": [
+        "Handshake",
+        "Indeed",
+        "LinkedIn"
+      ]
+    }
+  },
+  "identities": [],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
   "seen": {
+    "Handshake": [],
+    "Indeed": [],
+    "LinkedIn": [],
     "Oculartherapeutix": [
       "5087236007",
       "5271423007",
@@ -174,5 +192,9 @@
       "8624424002"
     ]
   },
-  "unavailable": []
+  "unavailable": [
+    "Handshake",
+    "Indeed",
+    "LinkedIn"
+  ]
 }
