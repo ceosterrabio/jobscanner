@@ -87,6 +87,8 @@ def search(source):
     rows, failures = [], []
     deadline = time.monotonic() + 100
     for slug, city, radius in MARKETS:
+        if source == "Handshake" and slug not in {"boston-ma", "new-york-ny"}:
+            continue  # Only these markets have public category pages.
         for bio, query in [(False, "finance analyst"), (True, "biotech")]:
             if time.monotonic() >= deadline:
                 return rows, failures + ["search time budget reached"]

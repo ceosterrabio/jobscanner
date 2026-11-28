@@ -35,7 +35,7 @@ config.json lists every monitored board. The 29 Greenhouse feeds return their fu
 
 ## Search profile
 
-Both tracks accept a driving route strictly under 91 miles from Lower Manhattan, downtown Boston, East Taunton MA, or Portsmouth NH. Estimated minutes equal road miles × 60 / 70, with no traffic or stops. Locations use municipal reference points and OSRM driving routes on OpenStreetMap data. City-only origin matches use the origin point. Ferry routes are excluded. Unknown locations and unavailable routes cannot qualify. Broad job-board searches supply candidates; the route check determines eligibility. Handshake uses the Taunton city page for East Taunton where available. Coverage depends on public pages and employer labels.
+Both tracks accept a driving route strictly under 91 miles from Lower Manhattan, downtown Boston, East Taunton MA, or Portsmouth NH. Estimated minutes equal road miles × 60 / 70, with no traffic or stops. Locations use municipal reference points and OSRM driving routes on OpenStreetMap data. City-only origin matches use the origin point. Ferry routes are excluded. Unknown locations and unavailable routes cannot qualify. Broad job-board searches supply candidates; the route check determines eligibility. Handshake publishes searchable category pages for Boston and New York. The four-origin commute filter still applies to listings from all sources. Coverage depends on public pages and employer labels.
 
 Finance matches require finance-specific wording in the title or, for finance employers, the department. Entry-level signals include junior or graduate titles, internships, and relevant analyst or associate titles with early-career or zero-to-two-year experience language. Senior titles and recognized requirements of three or more years are excluded. Employer wording varies, and a JPMorgan feed summary may omit eligibility details. The scanner favors explicit evidence and can miss suitable roles.
 
@@ -49,7 +49,7 @@ Set `title_contains` in config.json to optionally narrow both tracks further. An
 
 ## Reliability
 
-The workflow commits seen job IDs and pending alerts before sending issues. Retried deliveries check existing bot-created issues, including closed issues. Keep scanner-state.json and the original issue titles to preserve deduplication. Unavailable boards retain their previous state and are retried on the next run. A failed source marks the run red while successful sources still deliver.
+The workflow commits seen job IDs and pending alerts before sending issues. Retried deliveries check existing bot-created issues, including closed issues. Keep scanner-state.json and the original issue titles to preserve deduplication. Unavailable boards retain their previous state and are retried on the next run. Unavailable supplementary boards produce a partial-coverage warning. Employer-feed and delivery failures still fail the run.
 
 Run `python3 -m unittest -v` for offline regression tests and `python3 scanner.py preview` for a live read-only check.
 

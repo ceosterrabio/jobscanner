@@ -263,7 +263,10 @@ def main():
         report(state, config)
         save(state)
     if errors:
-        sys.exit(1)
+        missing = set(state["unavailable"])
+        if missing.intersection(config["boards"]) or missing.difference(config.get("job_boards", [])):
+            sys.exit(1)
+        print("::warning::Partial job-board coverage: " + ", ".join(sorted(missing)))
 
 
 if __name__ == "__main__":
