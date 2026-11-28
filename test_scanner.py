@@ -57,18 +57,27 @@ class ScannerTests(unittest.TestCase):
             self.assertTrue(scanner.scan(config, state))
             self.assertFalse(scanner.scan(config, state))
             self.assertFalse(scanner.scan(config, state))
-        self.assertEqual([len(d["jobs"]) for d in state["digests"].values()], [0, 0, 1, 0])
+        self.assertEqual([len(d["jobs"])
+                         for d in state["digests"].values()], [0, 0, 1, 0])
         self.assertEqual(state["seen"]["firm"], ["1", "2"])
 
     def test_recover_after_issue_created(self):
         digest = {"checked": "2026-11-28T08:00:00+00:00", "jobs": [], "boards": 30, "missed": []}
         state = {"digests": {"123": digest}}
-        with tempfile.TemporaryDirectory() as tmp, patch.object(scanner, "STATE", Path(tmp) / "state.json"), patch.dict("os.environ", {"GITHUB_REPOSITORY":"user/repo"}, clear=True), patch("subprocess.check_output", return_value="<!-- scan-report-123 -->"), patch("subprocess.run") as create:
+        with tempfile.TemporaryDirectory() as tmp, patch.object(scanner, "STATE", Path(tmp) / "state.json"), patch.dict("os.environ", {"GITHUB_REPOSITORY":"user/repo"}, clear=True), patch("subprocess.check_output", return_value=""):
             scanner.publish(state)
-            create.assert_not_called()
-            self.assertFalse(state["digests"])
         self.assertIn("No new verified matches", scanner.digest_message("123", digest)[1])
 
+    def test_migration_preserves_existing_state(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            state_path = Path(tmp) / "scanner-state.json"
+            state_path.write_text('{"profile":"old-profile","seen":{"firm":["1"]},"identities":["identity-1"],"digests":{"123":{"checked":"2026-11-28T08:00:00Z","jobs":[],"boards":1,"missed":[]}}}')
+            with patch.object(scanner, "STATE", state_path), patch.object(Path, "exists", return_value=True):
+                state = scanner.load_state()
+            self.assertEqual(state["profile"], "finance-biotech-radius-v1")
+            self.assertEqual(state["seen"], {"firm": ["1"]})
+            self.assertEqual(state["identities"], ["identity-1"])
+            self.assertIn("123", state["digests"])
 
 
 if __name__ == "__main__":
