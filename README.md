@@ -2,7 +2,7 @@
 
 [Open the latest results](JOBS.md) · [Run a scan now](https://github.com/ceosterrabio/jobscanner/actions/workflows/scan.yml)
 
-Automatic scans run hourly at minute 17. Both automatic and manual scans include only openings with a timezone-aware employer publication time within the past two hours. Missing, date-only and update-only timestamps are skipped. An already alerted job ID stays suppressed. Current results can be empty.
+Automatic scans run twice per hour at minutes 17 and 47. Both automatic and manual scans include only openings with a timezone-aware employer publication time within the past two hours. Missing, date-only and update-only timestamps are skipped. An already alerted job ID stays suppressed. Current results can be empty.
 
 For the interactive dashboard, download the latest repository using Code → Download ZIP, extract it and run Start-Scanner.cmd (Windows with Python) or python3 dashboard.py. The dashboard opens directly to your recent results and supports a manual scan.
 
@@ -24,12 +24,12 @@ On GitHub, open **Actions → Job scanner → Run workflow**, choose the default
    gh repo create nyc-boston-job-scanner --public --source=. --remote=origin --push
    ```
 
-2. In the repository open **Settings → Secrets and variables → Actions → New repository secret**. Create `ALERT_GMAIL` with your Gmail address and `GMAIL_APP_PASSWORD` with a Google app password generated for that same account. The scanner sends from that account to its own inbox. Enter these only in GitHub secrets. To generate an app password, enable Google 2-Step Verification and open https://myaccount.google.com/apppasswords.
-3. Enable Issues and Actions on the repository. Run the workflow once as described above. The initial baseline populates JOBS.md. Later scans email newly observed matches with direct links and record them as issues. Quiet scans do not send email. If Gmail delivery fails, the workflow retains the pending batch for retry. A failure after SMTP acceptance but before checkpointing can produce a repeat delivery.
+2. Enable Actions and Issues. Select Watch → Custom → Issues for this repository. In GitHub notification settings enable email for Watching and select your verified destination address. Every completed GitHub scan publishes one summary issue, including when zero jobs match or some boards fail. GitHub handles delivery to subscribers. Local dashboard scans are previews.
+3. If both optional Actions secrets ALERT_GMAIL and GMAIL_APP_PASSWORD are configured, the workflow sends the digest directly to that Gmail account instead of opening an issue. Every digest includes newly seen qualifying jobs, coverage and a link to current results.
 
 ## Coverage and timing
 
-The schedule requests a run hourly at minute 17. GitHub can delay or skip scheduled runs under load. Only the default branch is monitored. GitHub may disable schedules after 60 days of public repository inactivity. Re-enable the workflow from Actions if needed. This workflow skips private repositories to avoid consuming billable private runner minutes. Use a standalone public repository that allows Actions to write issues and commit scanner-state.json to its default branch. An organization policy or branch protection rule may restrict those operations.
+The schedule requests a run twice per hour at minutes 17 and 47. GitHub can delay or skip scheduled runs under load. Only the default branch is monitored. GitHub may disable schedules after 60 days of public repository inactivity. Re-enable the workflow from Actions if needed. This workflow skips private repositories to avoid consuming billable private runner minutes. Use a standalone public repository that allows Actions to write issues and commit scanner-state.json to its default branch. An organization policy or branch protection rule may restrict those operations.
 
 config.json lists every monitored board. The 29 Greenhouse feeds return their full public job lists. JPMorgan Chase uses a separate Oracle careers feed. Each scan checks the 100 most recent postings worldwide, including secondary locations. A long gap or unusually large batch of new postings can cause misses on that feed. Only the configured boards are covered.
 

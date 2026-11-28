@@ -46,21 +46,24 @@ class ScannerTests(unittest.TestCase):
             return {"first_published": scanner.datetime.now(scanner.timezone.utc).isoformat(), "id": key, "title": title, "absolute_url": "https://example.com/jobs/1", "location": {"name": "Boston, MA"}}
 
         responses = [[row(1)], OSError("offline"), [row(1), row(2), row(3, "Counsel")], [row(2)]]
-        with patch.object(scanner, "fetch", side_effect=responses):
+        with patch.dict("os.environ", {}, clear=True), patch.object(scanner, "fetch", side_effect=responses):
             self.assertFalse(scanner.scan(config, state))
             self.assertEqual(state["pending"], [])
             self.assertTrue(scanner.scan(config, state))
             self.assertFalse(scanner.scan(config, state))
             self.assertFalse(scanner.scan(config, state))
-        self.assertEqual(len(state["pending"]), 1)
+        self.assertEqual([len(d["jobs"]) for d in state["digests"].values()], [0, 0, 1, 0])
         self.assertEqual(state["seen"]["firm"], ["1", "2"])
 
     def test_recover_after_issue_created(self):
-        state = {"seen": {}, "pending": [{"title": "A", "body": "B"}]}
-        with tempfile.TemporaryDirectory() as tmp, patch.object(scanner, "STATE", Path(tmp) / "state.json"), patch.dict("os.environ", GITHUB_REPOSITORY="user/repo"), patch("subprocess.check_output", return_value="A\n"), patch("subprocess.run") as create:
+        digest = {"checked": "2026-11-28T08:00:00+00:00", "jobs": [], "boards": 30, "missed": []}
+        state = {"digests": {"123": digest}}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(scanner, "STATE", Path(tmp) / "state.json"), patch.dict("os.environ", {"GITHUB_REPOSITORY":"user/repo"}, clear=True), patch("subprocess.check_output", return_value="<!-- scan-report-123 -->"), patch("subprocess.run") as create:
             scanner.publish(state)
             create.assert_not_called()
-            self.assertFalse(state["pending"])
+            self.assertFalse(state["digests"])
+        self.assertIn("No new verified matches", scanner.digest_message("123", digest)[1])
+
 
 
 if __name__ == "__main__":

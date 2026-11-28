@@ -3,7 +3,6 @@ import argparse
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import concurrent.futures
-import hashlib
 import html
 import json
 import os
@@ -119,23 +118,19 @@ def scan(config, state, preview=False):
             seen = state["seen"].get(board)
             if preview or seen is not None:
                 for key in sorted(jobs.keys() - set(seen or [])):
-                    title, place, link, posted = jobs[key]
-                    entries.append((board, key, f"* {safe(config['boards'][board])} — {safe(title)} — {safe(place)} · posted {eastern(posted)} · <{link.replace('>', '%3E')}>"))
+                    entries.append([config["boards"][board], *jobs[key]])
             state["seen"][board] = sorted(set(seen or []) | jobs.keys())
-    if preview:
-        for _, _, line in entries:
-            print(line)
-    else:
-        for board, key, line in entries:
-            if not fresh(current[board][key][3]):
-                continue
-            digest = hashlib.sha256(f"{board}/{key}".encode()).hexdigest()[:24]
-            posted = current[board][key][3]
-            state["pending"].append({"title": f"New job at {config['boards'][board]} [{digest}]", "body": line, "posted": posted})
-            state.setdefault("email_pending", []).append({
-                "id": digest, "posted": posted, "jobs": [current[board][key][:3] + [config["boards"][board]]]
-            })
     state["unavailable"] = [err.split(":", 1)[0] for err in errors]
+    if preview:
+        for company, title, place, link, posted in entries:
+            print(f"{company} — {title} — {place} — {eastern(posted)} — {link}")
+    else:
+        # A GitHub rerun retries the same digest. A manual dispatch is a new scan.
+        scan_id = os.environ.get("GITHUB_RUN_ID") or state["checked"]
+        queue = state.setdefault("digests", {})
+        if scan_id != state.get("delivered") and scan_id not in queue:
+            queue[scan_id] = {"checked": state["checked"], "jobs": entries,
+                              "boards": len(config["boards"]), "missed": state["unavailable"]}
     for err in errors:
         print(err, file=sys.stderr)
     return errors
@@ -147,18 +142,48 @@ def save(state):
     temp.replace(STATE)
 
 
+def digest_message(scan_id, digest):
+    jobs = [job for job in digest["jobs"] if fresh(job[4])]
+    title = f"Job scan — {eastern(digest['checked'])} — {len(jobs)} new matches"
+    lines = [f"Checked {digest['boards'] - len(digest['missed'])} of {digest['boards']} employer career feeds."]
+    if digest["missed"]:
+        lines.append("Unavailable: " + ", ".join(digest["missed"]))
+    if not jobs:
+        lines.append("No new verified matches from the last two hours.")
+    for company, role, place, link, posted in jobs:
+        lines.append(f"{safe(company)} — {safe(role)} — {safe(place)} · posted {eastern(posted)} · <{link.replace('>', '%3E')}>")
+    lines.append("Current results: https://github.com/ceosterrabio/jobscanner/blob/main/JOBS.md")
+    return title, "\n\n".join(lines)
+
+
 def publish(state):
     repo = os.environ["GITHUB_REPOSITORY"]
     endpoint = f"repos/{repo}/issues"
-    if state["pending"]:
-        # Inspect issue history before retrying a previously interrupted delivery.
-        result = subprocess.check_output(["gh", "api", "--paginate", endpoint + "?state=all&per_page=100", "--jq", '.[] | select(.user.login == "github-actions[bot]") | .title'], text=True)
-        existing = set(result.splitlines())
-        for item in state["pending"][:]:
-            if fresh(item.get("posted")) and item["title"] not in existing:
-                subprocess.run(["gh", "api", endpoint, "--method", "POST", "--input", "-", "--silent"], input=json.dumps({k: item[k] for k in ("title", "body")}), text=True, check=True)
-            state["pending"].remove(item)
-            save(state)
+    for scan_id, digest in list(state.get("digests", {}).items()):
+        title, body = digest_message(scan_id, digest)
+        address = os.getenv("ALERT_GMAIL")
+        password = os.getenv("GMAIL_APP_PASSWORD")
+        if address and password:
+            msg = EmailMessage()
+            msg["From"] = msg["To"] = address
+            msg["Subject"] = title
+            msg["Message-ID"] = f"<scan-{scan_id}@{address.split('@')[-1]}>"
+            msg.set_content(body)
+            with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=25) as smtp:
+                smtp.login(address, password)
+                smtp.send_message(msg)
+        else:
+            marker = f"<!-- scan-report-{scan_id} -->"
+            since = quote(digest["checked"], safe="")
+            existing = subprocess.check_output(["gh", "api", "--paginate", endpoint + "?state=all&per_page=100&since=" + since,
+                                                "--jq", '.[] | select(.user.login == "github-actions[bot]") | .body'], text=True)
+            if marker not in existing:
+                data = {"title": title, "body": body + "\n\n" + marker}
+                subprocess.run(["gh", "api", endpoint, "--method", "POST", "--input", "-", "--silent"],
+                               input=json.dumps(data), text=True, check=True)
+        del state["digests"][scan_id]
+        state["delivered"] = scan_id
+        save(state)
 
 
 def report(state, config):
@@ -180,33 +205,6 @@ def report(state, config):
             dest.write(result)
 
 
-def email_alerts(state):
-    user = os.getenv("ALERT_GMAIL")
-    password = os.getenv("GMAIL_APP_PASSWORD")
-    if not user or not password:
-        # GitHub emails issue subscribers when publish() creates each alert.
-        print("Using GitHub issue notifications for job alerts.")
-        if state.get("email_pending") and not state.get("pending"):
-            state["email_pending"].clear()
-            save(state)
-        return
-    for batch in state.get("email_pending", [])[:]:
-        if not fresh(batch.get("posted")):
-            state["email_pending"].remove(batch)
-            save(state)
-            continue
-        msg = EmailMessage()
-        msg["From"] = msg["To"] = user
-        msg["Subject"] = f"Job scanner: {len(batch['jobs'])} new NYC / Boston matches"
-        msg["Message-ID"] = f"<jobs-{batch['id']}@{user.split('@')[-1]}>"
-        msg.set_content("\n\n".join(f"{title} — {company}\n{place}\n{link}" for title, place, link, company in batch["jobs"]))
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=25) as smtp:
-            smtp.login(user, password)
-            smtp.send_message(msg)
-        state["email_pending"].remove(batch)
-        save(state)
-
-
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["scan", "preview", "publish", "email"])
@@ -215,7 +213,8 @@ def main():
     if state.get("profile") != "finance-biotech-radius-v1":
         state = {"profile": "finance-biotech-radius-v1", "seen": {}, "pending": []}
     if args.command == "email":
-        email_alerts(state)
+        # Compatibility with older workflow runs that call email after publish.
+        pass
         return
     if args.command == "publish":
         publish(state)

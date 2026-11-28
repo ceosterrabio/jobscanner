@@ -2,7 +2,7 @@ name: Job scanner
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17,47 * * * *'
 permissions:
   contents: write
   issues: write
@@ -39,6 +39,5 @@ jobs:
           python3 scanner.py scan || status=$?
           checkpoint 'Record monitored jobs'
           python3 scanner.py publish || status=$?
-          python3 scanner.py email || status=$?
           checkpoint 'Record delivered alerts'
           exit "$status"
