@@ -2,6 +2,7 @@
 import concurrent.futures
 import csv
 import json
+import html
 import re
 import sys
 from pathlib import Path
@@ -11,8 +12,8 @@ from urllib.request import Request, urlopen
 from filters import possible_commute
 
 DIRECTORY = "https://api.github.com/repos/fyrosofttech/lastroundai-hiring-data/contents/ats-directory"
-PHARMA = re.compile(r"therapeutic|pharma|biotech|bioscien|biologics|genomics|biomedicine|biomanufactur", re.I)
-FINANCE = re.compile(r"\b(?:bank|banking|capital management|capital partners|asset management|investment[s]?|financial services|securities|credit union|wealth management|payments|trading)\b", re.I)
+PHARMA = re.compile(r"therapeutic|pharma|biotech|bioscien|biologics|genomics|biomedicine|biomanufactur|biotherapeutic|diagnostics|life sciences", re.I)
+FINANCE = re.compile(r"\b(?:bank|banking|capital management|capital partners|asset management|investment[s]?|financial services|securities|credit union|wealth management|payments|trading|insurance|reinsurance|credit)\b", re.I)
 
 
 def download(url):
@@ -21,16 +22,66 @@ def download(url):
         return response.read()
 
 
-def verify(record):
+def company_key(name):
+    # Keep substantive words: stripping Therapeutics can merge unrelated companies.
+    name = re.sub(r"\b(?:incorporated|inc|llc|ltd|corporation|corp|plc)\b", "", name.casefold())
+    return re.sub(r"[^a-z0-9]", "", name)
+
+
+def regional_biotech_names():
+    names = set()
+    for region in ("new-england", "njnypa"):
+        url = "https://biopharmguy.com/links/company-by-location-" + region + ".php"
+        try:
+            page = download(url).decode("utf-8")
+            rows = re.findall(r'<td class="company">(.*?)</td>\s*<td class="location">([A-Z]{2}) - ([^<]*)</td>', page, re.S)
+            if not rows:
+                raise ValueError("Regional directory format changed")
+            for company, state, city in rows:
+                if possible_commute(html.unescape(city).strip() + ", " + state):
+                    name = html.unescape(re.sub(r"<[^>]+>", "", company)).strip()
+                    names.add(company_key(name))
+        except (OSError, ValueError) as exc:
+            print(f"Regional discovery incomplete for {region}: {exc}", file=sys.stderr)
+    return names
+
+
+def sector(name, regional_names):
+    if company_key(name) in regional_names or PHARMA.search(name):
+        return "bio"
+    if FINANCE.search(name):
+        return "finance"
+    return None
+
+
+def verify(record, regional_names):
     key = record["board_slug"]
     data = json.loads(download("https://boards-api.greenhouse.io/v1/boards/" + quote(key, safe="") + "/jobs"))
     for job in data["jobs"]:
         name = (job.get("company_name") or "").strip()
-        if not (PHARMA.search(name) or FINANCE.search(name)):
+        if not sector(name, regional_names):
             continue
         if possible_commute(job["location"]["name"] or ""):
-            return key, name, bool(PHARMA.search(name))
+            return key, name, sector(name, regional_names) == "bio"
     return None
+
+
+def write_coverage(config):
+    lines = ["# Monitored employers", "",
+             f"{len(config['boards'])} configured direct employer feeds. This is not an exhaustive list of companies in the region.", "",
+             "Jobs must be strictly under 91 driving miles from NYC, Boston, East Taunton MA, or Portsmouth NH. Nearby towns are included automatically when their job locations can be resolved. Company headquarters do not determine eligibility.", "",
+             "Only postings with a precise publication timestamp within two hours can enter results. A monitored company may have zero qualifying jobs, and a configured feed may be temporarily unavailable. See JOBS.md for the latest scan errors.", "",
+             "| Employer | Track | Direct careers page |", "|---|---|---|"]
+    for key, name in sorted(config["boards"].items(), key=lambda item: item[1].casefold()):
+        if key.startswith("sr:"):
+            url = "https://jobs.smartrecruiters.com/" + quote(key[3:], safe="")
+        elif key == "jpmorgan-chase":
+            url = "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"
+        else:
+            url = "https://job-boards.greenhouse.io/" + quote(key, safe="")
+        track = "Biotech / pharma / related life sciences" if key in config["biotech_boards"] else "Finance"
+        lines.append(f"| {name.replace('|', '/')} | {track} | [Careers]({url}) |")
+    Path("COVERAGE.md").write_text("\n".join(lines) + "\n")
 
 
 def main():
@@ -43,12 +94,13 @@ def main():
     if not files:
         raise RuntimeError("No dated ATS directory available")
     url = "https://raw.githubusercontent.com/fyrosofttech/lastroundai-hiring-data/main/ats-directory/" + files[-1]
+    regional_names = regional_biotech_names()
     records = [rec for rec in csv.DictReader(download(url).decode("utf-8-sig").splitlines())
                if rec["ats_vendor"] == "greenhouse" and rec["board_slug"].casefold() not in known
-               and (FINANCE.search(rec["company_name"]) or PHARMA.search(rec["company_name"]))]
+               and sector(rec["company_name"], regional_names)]
     added = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        checks = {pool.submit(verify, rec): rec["board_slug"] for rec in records}
+        checks = {pool.submit(verify, rec, regional_names): rec["board_slug"] for rec in records}
         for future in concurrent.futures.as_completed(checks):
             try:
                 result = future.result()
@@ -68,6 +120,7 @@ def main():
         config["boards"] = dict(sorted(config["boards"].items()))
         config["biotech_boards"].sort()
         config_path.write_text(json.dumps(config, indent=2, ensure_ascii=False) + "\n")
+    write_coverage(config)
     print(f"Verified {added} new direct employer feeds")
 
 

@@ -1,6 +1,6 @@
 # NYC and Boston job scanner
 
-[Open the latest results](JOBS.md) · [Run a scan now](https://github.com/ceosterrabio/jobscanner/actions/workflows/scan.yml)
+[See monitored companies](COVERAGE.md) · [Open the latest results](JOBS.md) · [Run a scan now](https://github.com/ceosterrabio/jobscanner/actions/workflows/scan.yml)
 
 Automatic scans run twice per hour at minutes 17 and 47. Both automatic and manual scans include only openings with a timezone-aware employer publication time within the past two hours. Missing, date-only and update-only timestamps are skipped. An already alerted job ID stays suppressed. Current results can be empty.
 
@@ -61,8 +61,10 @@ Employer feeds take priority. A board result is compared against all listings re
 
 ## Finding additional employers
 
-The discovery workflow runs weekly. It checks the latest dated LastRound AI ATS directory for additional finance, biotech and pharma employer names, verifies their live Greenhouse postings, and enrolls qualifying feeds when a posting identifies a town within the geographic search area. The existing road-distance check still decides which jobs appear in alerts. BioSpace supplements direct company feeds using its published RSS and timestamped job pages, including employers outside config.json.
+The discovery workflow runs weekly. It cross-references regional BioPharmGuy company directories with the latest dated LastRound AI ATS directory, also checks finance and life-sciences name patterns, verifies their live Greenhouse postings, and enrolls qualifying feeds when a posting identifies a town within the geographic search area. The existing road-distance check still decides which jobs appear in alerts. BioSpace supplements direct company feeds using its published RSS and timestamped job pages, including employers outside config.json.
 
 Initial employer research used regional BioPharmGuy directories and FDIC BankFind branch data alongside live career feeds. Directory and job-board coverage is incomplete, particularly for private companies, employers using unsupported recruiting systems and postings without a precise publication time. The registry counts company feeds, not verified vacancies.
 
 ATS directory credit: [LastRound AI ATS company directory](https://github.com/fyrosofttech/lastroundai-hiring-data/tree/main/ats-directory), CC BY 4.0. The scanner uses it for candidate discovery and validates feeds independently.
+
+Company discovery uses municipal locations throughout the four search areas, including suburbs. The [coverage list](COVERAGE.md) is refreshed with each discovery run. Unsupported recruiting platforms remain gaps; discovering a company is not the same as having a working feed for it.
