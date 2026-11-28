@@ -19,6 +19,7 @@ from urllib.parse import quote, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 STATE = Path("scanner-state.json")
+PROFILE = "finance-biotech-radius-v1"
 from filters import region, track
 
 
@@ -78,8 +79,6 @@ def fetch(board):
     rows = data["jobs"]
     if not isinstance(rows, list) or data.get("meta", {}).get("total", len(rows)) != len(rows):
         raise ValueError("Incomplete board response")
-    # Retrieve full descriptions only for fresh postings. Older listings still
-    # contribute their IDs and job links to cross-source duplicate detection.
     for index, row in enumerate(rows):
         if fresh(row.get("first_published")):
             with urlopen(url + "/" + str(row["id"]), timeout=20) as detail:
@@ -114,6 +113,22 @@ def matching(rows, keywords, biotech):
 def safe(value):
     value = html.escape(" ".join(value.split())).replace("@", "@\u200b")
     return re.sub(r"([\\*_`\[\]<>])", r"\\\1", value)
+
+
+def load_state():
+    """Load persisted state and migrate profile metadata without losing history."""
+    if STATE.exists():
+        state = json.loads(STATE.read_text())
+    else:
+        state = {}
+    if not isinstance(state, dict):
+        state = {}
+    state.setdefault("seen", {})
+    state.setdefault("identities", [])
+    state.setdefault("digests", {})
+    state.setdefault("pending", [])
+    state["profile"] = PROFILE
+    return state
 
 
 def scan(config, state, preview=False):
@@ -176,7 +191,6 @@ def scan(config, state, preview=False):
         for company, title, place, link, posted in entries:
             print(f"{company} — {title} — {place} — {eastern(posted)} — {link}")
     else:
-        # A GitHub rerun retries the same digest. A manual dispatch is a new scan.
         scan_id = os.environ.get("GITHUB_RUN_ID") or state["checked"]
         queue = state.setdefault("digests", {})
         if scan_id != state.get("delivered") and scan_id not in queue:
@@ -238,7 +252,7 @@ def publish(state):
 
 
 def report(state, config):
-    lines = ["# Fresh job matches", "", f"Checked {eastern(state['checked'])}. Includes verified postings from the preceding two hours.", "", "[Run a scan](https://github.com/ceosterrabio/jobscanner/actions/workflows/scan.yml)", ""]
+    lines = ["# Fresh job matches", "", f"Checked {eastern(state['checked'])}. Includes verified postings from the preceding two hours.", "", "[Run a scan](https://github.com/ceosterrabio/jobscanner)", ""]
     for board in state.get("unavailable", []):
         lines.append(f"* {safe(config['boards'].get(board, board))} incomplete. Some listings may be missing.")
     for board, jobs in state["current"].items():
@@ -260,12 +274,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["scan", "preview", "publish", "email"])
     args = parser.parse_args()
-    state = json.loads(STATE.read_text()) if STATE.exists() else {"seen": {}, "pending": []}
-    if state.get("profile") != "finance-biotech-radius-v1":
-        state = {"profile": "finance-biotech-radius-v1", "seen": {}, "pending": []}
+    state = load_state()
     if args.command == "email":
-        # Compatibility with older workflow runs that call email after publish.
-        pass
         return
     if args.command == "publish":
         publish(state)
