@@ -14,17 +14,22 @@ class ScannerTests(unittest.TestCase):
         for stamp in (None, "2026-11-28", "2026-11-28T06:00:00", "2026-11-28T04:59:59Z", "2026-11-28T07:00:01Z"):
             self.assertFalse(scanner.fresh(stamp, now))
 
-    def test_locations(self):
+    @patch("filters.road_miles", return_value=12)
+    def test_locations(self, route):
         for location in ("Brooklyn, NY", "New York, NY", "London; Cambridge, MA", "Boston"):
             self.assertTrue(scanner.region(location))
         for location in ("Albany, New York", "Cambridge, UK", "Boston, Lincolnshire", "Remote US"):
             self.assertFalse(scanner.region(location))
 
-    def test_suburban_boundaries(self):
-        for town in ("Jersey City, NJ", "Hoboken, NJ", "Providence, RI", "Worcester, MA", "Nashua, NH"):
-            self.assertTrue(scanner.region(town), town)
-        for town in ("Stamford, CT", "Trenton, NJ", "Springfield, MA", "Portsmouth, NH", "New York State", "Remote, New York"):
-            self.assertFalse(scanner.region(town), town)
+    def test_commute_boundaries(self):
+        for city, origin in (("Portsmouth, NH", "Portsmouth"), ("East Taunton, MA", "East Taunton")):
+            self.assertEqual(scanner.region(city), (0, origin))
+        for miles in (90.99, 91, 92):
+            with patch("filters.road_miles", return_value=miles):
+                self.assertEqual(bool(scanner.region("Portland, ME")), miles < 91)
+        with patch("filters.road_miles", return_value=70):
+            self.assertTrue(scanner.region("Trenton, NJ"))
+        self.assertFalse(scanner.region("Remote, New York"))
 
     def test_role_tracks(self):
         for title, content, bio, expected in [

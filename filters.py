@@ -2,12 +2,22 @@ import html
 import json
 import math
 import re
+import time
+from functools import lru_cache
+from urllib.request import Request, urlopen
 from pathlib import Path
 
 CITIES = json.loads(Path(__file__).with_name("cities.json").read_text())
-HUBS = {"NYC": (40.7128, -74.0060, 20), "Boston": (42.3601, -71.0589, 50)}
+# The Census reference point for Portland falls offshore near Peaks Island.
+CITIES["ME"]["portland"] = [43.6591, -70.2568]
+HUBS = {"NYC": (40.7128, -74.0060), "Boston": (42.3601, -71.0589),
+        "East Taunton": (41.8736, -71.0192), "Portsmouth": (43.0718, -70.7626)}
+ORIGINS = {("new york", "NY"): "NYC", ("boston", "MA"): "Boston",
+           ("east taunton", "MA"): "East Taunton", ("portsmouth", "NH"): "Portsmouth"}
+MAX_MILES = 91
 STATES = {"massachusetts": "MA", "new hampshire": "NH", "rhode island": "RI",
-          "new york": "NY", "new jersey": "NJ", "connecticut": "CT"}
+          "new york": "NY", "new jersey": "NJ", "connecticut": "CT",
+          "maine": "ME", "pennsylvania": "PA", "vermont": "VT", "delaware": "DE"}
 STATE_PATTERN = "|".join([*STATES, *[s.lower() for s in STATES.values()]])
 PLACE_STATE = re.compile(r"(?:,\s*|\s+)(" + STATE_PATTERN + r")\b")
 ALIASES = {"nyc": ("new york", "NY"), "new york city": ("new york", "NY"),
@@ -20,6 +30,29 @@ def distance(a, b):
     lat1, lon1, lat2, lon2 = map(math.radians, (*a, *b))
     h = math.sin((lat2-lat1)/2)**2 + math.cos(lat1)*math.cos(lat2)*math.sin((lon2-lon1)/2)**2
     return 3958.76 * 2 * math.asin(math.sqrt(h))
+
+
+_next_request = 0.0
+
+
+@lru_cache(maxsize=4096)
+def road_miles(origin, destination):
+    global _next_request
+    time.sleep(max(0, _next_request - time.monotonic()))
+    _next_request = time.monotonic() + 1.1
+    coords = ";".join(f"{lon},{lat}" for lat, lon in (origin, destination))
+    url = f"https://router.project-osrm.org/route/v1/driving/{coords}?overview=false&steps=true"
+    request = Request(url, headers={"User-Agent": "ceosterrabio-jobscanner (github.com/ceosterrabio/jobscanner)"})
+    with urlopen(request, timeout=8) as response:
+        result = json.load(response)
+    if result.get("code") == "NoRoute":
+        return math.inf
+    if result.get("code") != "Ok":
+        raise ValueError("driving directions unavailable")
+    route = result["routes"][0]
+    if any(step["mode"] == "ferry" for leg in route["legs"] for step in leg["steps"]):
+        return math.inf
+    return route["distance"] / 1609.344
 
 
 def region(location):
@@ -35,14 +68,21 @@ def region(location):
             state = STATES.get(m[1], m[1].upper())
             candidates.append((ALIASES.get(city, (city,))[0], state))
         for city, state in candidates:
+            origin = ORIGINS.get((city, state))
+            if origin:
+                return (0.0, origin)
             coords = CITIES.get(state, {}).get(city)
             if coords is None:
                 continue
-            for hub, (lat, lon, limit) in HUBS.items():
-                # A city-only listing for the hub itself uses its reference point.
-                d = 0 if (city,state) == ALIASES["new york" if hub=="NYC" else "boston"] else distance(coords,(lat,lon))
-                if d <= limit:
-                    matches.append((d, hub))
+            dest = tuple(coords)
+            closest = sorted((distance(start, dest), name) for name, start in HUBS.items())
+            for lower_bound, hub in closest:
+                limit = min(MAX_MILES, min(matches)[0]) if matches else MAX_MILES
+                if lower_bound >= limit:
+                    break
+                miles = road_miles(HUBS[hub], dest)
+                if miles < limit:
+                    matches.append((miles, hub))
     return min(matches) if matches else None
 
 

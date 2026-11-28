@@ -85,14 +85,16 @@ def matching(rows, keywords, biotech):
         if keywords and not any(word.casefold() in title.casefold() for word in keywords):
             continue
         location = row["location"]["name"]
+        category = track(row, biotech)
+        if not category:
+            continue
         match = region(location)
         if not match:
             continue
-        category = track(row, biotech)
         link = row["absolute_url"]
         if category and urlsplit(link).scheme == "https" and urlsplit(link).hostname:
             miles, hub = match
-            result[str(row["id"])] = [f"[{category}] {title}", f"{location} ({miles:.0f} mi from {hub})", link, posted]
+            result[str(row["id"])] = [f"[{category}] {title}", f"{location} ({miles:.1f} road mi from {hub}, {miles * 60 / 70:.1f} min at 70 mph)", link, posted]
     return result
 
 

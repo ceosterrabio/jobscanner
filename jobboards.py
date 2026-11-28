@@ -9,7 +9,8 @@ from urllib.parse import urlencode, urlsplit, parse_qsl
 from urllib.request import Request, urlopen
 
 SOURCES = ("Handshake", "Indeed", "LinkedIn")
-MARKETS = (("new-york-ny", "New York, NY", 20), ("boston-ma", "Boston, MA", 50))
+MARKETS = (("new-york-ny", "New York, NY", 100), ("boston-ma", "Boston, MA", 100),
+           ("taunton-ma", "East Taunton, MA", 100), ("portsmouth-nh", "Portsmouth, NH", 100))
 
 
 def page(url):
