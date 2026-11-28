@@ -1,9 +1,10 @@
 # Fresh job matches
 
-Checked Nov 28, 03:56 PM EST. Includes verified postings from the preceding two hours.
+Checked Nov 28, 04:55 PM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner/actions/workflows/scan.yml)
 
+* Lonza incomplete. Some listings may be missing.
 * Indeed incomplete. Some listings may be missing.
 * LinkedIn incomplete. Some listings may be missing.
 * BioSpace incomplete. Some listings may be missing.
