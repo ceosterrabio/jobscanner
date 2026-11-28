@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28T08:59:50.036948+00:00",
+  "checked": "2026-11-28T09:04:06.628897+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -182,7 +182,6 @@
     ]
   },
   "unavailable": [
-    "Handshake",
     "Indeed",
     "LinkedIn"
   ]
