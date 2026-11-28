@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28T14:13:23.252400+00:00",
+  "checked": "2026-11-28T14:59:06.526001+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -155,7 +155,18 @@
     "weissassetmanagement": {}
   },
   "delivered": "46153535154",
-  "digests": {},
+  "digests": {
+    "46157424540": {
+      "boards": 153,
+      "checked": "2026-11-28T14:59:06.526001+00:00",
+      "jobs": [],
+      "missed": [
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
