@@ -73,7 +73,9 @@ def write_coverage(config):
              "Only postings with a precise publication timestamp within two hours can enter results. A monitored company may have zero qualifying jobs, and a configured feed may be temporarily unavailable. See JOBS.md for the latest scan errors.", "",
              "| Employer | Track | Direct careers page |", "|---|---|---|"]
     for key, name in sorted(config["boards"].items(), key=lambda item: item[1].casefold()):
-        if key.startswith("sr:"):
+        if key == "lonza-workday":
+            url = "https://lonza.wd3.myworkdayjobs.com/en-US/Lonza_Careers"
+        elif key.startswith("sr:"):
             url = "https://jobs.smartrecruiters.com/" + quote(key[3:], safe="")
         elif key == "jpmorgan-chase":
             url = "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"
@@ -89,6 +91,9 @@ def write_coverage(config):
         lines += ["", "## Finance discovery targets without a direct feed", "",
                   "These names are discovery targets only. They are NOT included in the direct-company scan count. A working feed adapter and usable publication timestamps still need verification. Supplementary job boards may surface their jobs, but that is not complete direct coverage.", ""]
         lines += ["- " + name for name in sorted(pending)]
+    lines += ["", "## Biotech and pharma coverage limitations", "",
+              "Lonza is scanned directly for Portsmouth, Boston and Morristown listings. Its inspected Workday posting exposes a date without a time. Date-only postings cannot trigger the strict two-hour alerts. A successful feed check is not proof that alerts can be generated.", "",
+              "Major employers still without a configured direct feed include Bristol Myers Squibb, Pfizer, Merck, Novartis, Sanofi, Takeda, Moderna, Biogen, Vertex, Regeneron, Amgen, Eli Lilly, AstraZeneca, Thermo Fisher Scientific, and Charles River Laboratories. This is a known-gap list, not a completed regional employer census. Supplementary job boards do not close these direct-coverage gaps."]
     Path("COVERAGE.md").write_text("\n".join(lines) + "\n")
 
 

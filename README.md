@@ -70,3 +70,5 @@ ATS directory credit: [LastRound AI ATS company directory](https://github.com/fy
 Company discovery uses municipal locations throughout the four search areas, including suburbs. The [coverage list](COVERAGE.md) is refreshed with each discovery run. Unsupported recruiting platforms remain gaps; discovering a company is not the same as having a working feed for it.
 
 Finance discovery also checks the explicit `finance_company_names` roster, so names such as Aksia and Man Group do not need industry keywords to qualify. This roster includes discovery targets without supported feeds. Only entries in `boards` are scanned directly. The coverage page separates these groups. Separate campus feeds use the same employer display name as their main feed to support duplicate suppression.
+
+Lonza has a direct Workday adapter for Portsmouth, Boston and Morristown searches, including pagination. Its date-only postings do not qualify for strict two-hour alerts. The coverage list records this limitation and major missing biotech/pharma feeds. The employer registry is not a complete regional industry census.

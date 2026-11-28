@@ -65,6 +65,9 @@ def jpmorgan_recent():
 
 
 def fetch(board):
+    if board == "lonza-workday":
+        from lonza import jobs
+        return jobs()
     if board.startswith("sr:"):
         return employer_jobs(board[3:])
     if board == "jpmorgan-chase":
