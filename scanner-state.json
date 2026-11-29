@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29T03:38:32.922667+00:00",
+  "checked": "2026-11-29T04:45:31.299927+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -209,7 +209,19 @@
     "worldquant": {}
   },
   "delivered": "46221281116",
-  "digests": {},
+  "digests": {
+    "46226184612": {
+      "boards": 208,
+      "checked": "2026-11-29T04:45:31.299927+00:00",
+      "jobs": [],
+      "missed": [
+        "lonza-workday",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
