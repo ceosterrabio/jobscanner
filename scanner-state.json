@@ -208,20 +208,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46309436071",
-  "digests": {
-    "46314942131": {
-      "boards": 208,
-      "checked": "2026-11-29T21:56:40.730543+00:00",
-      "jobs": [],
-      "missed": [
-        "lonza-workday",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46314942131",
+  "digests": {},
   "identities": [],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
