@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29T16:57:45.645502+00:00",
+  "checked": "2026-11-29T17:54:35.106348+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -125,7 +125,6 @@
     "legendcareers": {},
     "lilasciences": {},
     "liontree": {},
-    "lonza-workday": {},
     "mangroup": {},
     "mercury": {},
     "metropolitancommercialbank": {},
@@ -210,7 +209,19 @@
     "worldquant": {}
   },
   "delivered": "46286891287",
-  "digests": {},
+  "digests": {
+    "46292203871": {
+      "boards": 208,
+      "checked": "2026-11-29T17:54:35.106348+00:00",
+      "jobs": [],
+      "missed": [
+        "lonza-workday",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
@@ -530,6 +541,7 @@
     "worldquant": []
   },
   "unavailable": [
+    "lonza-workday",
     "Indeed",
     "LinkedIn",
     "BioSpace"
