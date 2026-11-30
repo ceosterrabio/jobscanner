@@ -229,43 +229,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46499070263",
-  "digests": {
-    "46511532142": {
-      "boards": 208,
-      "checked": "2026-11-30T20:57:18.882006+00:00",
-      "jobs": [
-        [
-          "Flagship Pioneering",
-          "[Biotech] Scientist, Affinity selection-mass spectrometry",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961942002?gh_jid=8961942002",
-          "2026-11-30T15:34:18-05:00"
-        ],
-        [
-          "Relay Therapeutics",
-          "[Biotech] Senior Associate, Regulatory Operations",
-          "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://job-boards.greenhouse.io/relaytherapeutics/jobs/6270487004",
-          "2026-11-30T15:24:50-05:00"
-        ],
-        [
-          "AbbVie",
-          "[Biotech] Senior Research Statistician, Statistical Sciences (Hybrid)",
-          "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/AbbVie/3743990017138426",
-          "2026-11-30T20:05:52.672Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46511532142",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
