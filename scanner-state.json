@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T15:18:38.879239+00:00",
+  "checked": "2026-11-30T16:39:41.845900+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -71,7 +71,14 @@
     "dyneTherapeutics": {},
     "dynotherapeutics": {},
     "eclinicalsolutions": {},
-    "eikontherapeutics": {},
+    "eikontherapeutics": {
+      "5308917007": [
+        "[Biotech] Senior Manager, Clinical Scientist",
+        "Jersey City, NJ; Millbrae, CA (5.8 road mi from NYC, 5.0 min at 70 mph)",
+        "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
+        "2026-11-30T11:27:00-05:00"
+      ]
+    },
     "elevatebio": {},
     "entradatherapeutics": {},
     "exoduspoint": {},
@@ -147,14 +154,7 @@
     "oncap": {},
     "opportunities": {},
     "optoinvest": {},
-    "oruka": {
-      "5496262008": [
-        "[Biotech] Senior Scientist, Downstream, Process Development and Manufacturing (PD/MFG) (Biologics)",
-        "Menlo Park, California, United States; Remote; Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
-        "https://job-boards.greenhouse.io/oruka/jobs/5496262008",
-        "2026-11-30T08:54:37-05:00"
-      ]
-    },
+    "oruka": {},
     "pagaya": {},
     "pantheonpublic": {},
     "paratekpharmaceuticals": {},
@@ -191,7 +191,20 @@
     "sr:Ergomed": {},
     "sr:Eurofins": {},
     "sr:Experian": {},
-    "sr:Intuitive": {},
+    "sr:Intuitive": {
+      "744000164331564": [
+        "[Biotech] Territory Sales Associate - Boston, MA",
+        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Intuitive/744000164331564",
+        "2026-11-30T15:22:53.270Z"
+      ],
+      "744000164332179": [
+        "[Biotech] Urology Gynecology Sales Representative - Concord, NH",
+        "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Intuitive/744000164332179",
+        "2026-11-30T15:19:46.721Z"
+      ]
+    },
     "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
@@ -223,12 +236,53 @@
     "worldquant": {}
   },
   "delivered": "46448808687",
-  "digests": {},
+  "digests": {
+    "46464432535": {
+      "boards": 208,
+      "checked": "2026-11-30T16:39:41.845900+00:00",
+      "jobs": [
+        [
+          "Eikon Therapeutics",
+          "[Biotech] Senior Manager, Clinical Scientist",
+          "Jersey City, NJ; Millbrae, CA (5.8 road mi from NYC, 5.0 min at 70 mph)",
+          "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
+          "2026-11-30T11:27:00-05:00"
+        ],
+        [
+          "Intuitive",
+          "[Biotech] Territory Sales Associate - Boston, MA",
+          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Intuitive/744000164331564",
+          "2026-11-30T15:22:53.270Z"
+        ],
+        [
+          "Intuitive",
+          "[Biotech] Urology Gynecology Sales Representative - Concord, NH",
+          "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Intuitive/744000164332179",
+          "2026-11-30T15:19:46.721Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
+    "071dcd04f4c2fc9627a81db2ccc5eba3",
+    "09b826a4aee4171db86b6703e6984498",
+    "471fdfca8ffaf6619eb5b79eb76f011e",
+    "6205f676ff229c22cc547775cd3cf0ac",
     "968bc39ede9d513971f426cfe16b67cc",
     "b21df575488597aac00d47f2ff5504ed",
     "c2a7c33c83425e398d262b40b5d53c23",
-    "cc11b0d3de7eaa5fa539f82364870ace"
+    "cc11b0d3de7eaa5fa539f82364870ace",
+    "d9fe63b35fcb1323fef018b37e766b8d",
+    "dc54fbb192aa4b89d889997c0e4345ef"
   ],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
@@ -316,7 +370,9 @@
     "dyneTherapeutics": [],
     "dynotherapeutics": [],
     "eclinicalsolutions": [],
-    "eikontherapeutics": [],
+    "eikontherapeutics": [
+      "5308917007"
+    ],
     "elevatebio": [],
     "entradatherapeutics": [],
     "exoduspoint": [],
@@ -514,7 +570,10 @@
     "sr:Ergomed": [],
     "sr:Eurofins": [],
     "sr:Experian": [],
-    "sr:Intuitive": [],
+    "sr:Intuitive": [
+      "744000164331564",
+      "744000164332179"
+    ],
     "sr:LGCGroup": [],
     "sr:M3USA": [],
     "sr:PSICRO": [],
