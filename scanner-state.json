@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T16:39:41.845900+00:00",
+  "checked": "2026-11-30T17:42:31.561685+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -84,14 +84,7 @@
     "exoduspoint": {},
     "financialtechnologypartners": {},
     "fiveringsllc": {},
-    "flagshippioneeringinc": {
-      "8961106002": [
-        "[Biotech] Senior Scientist, Computational Protein Design",
-        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961106002?gh_jid=8961106002",
-        "2026-11-30T10:05:23-05:00"
-      ]
-    },
+    "flagshippioneeringinc": {},
     "flowtraders": {},
     "focusfinancialpartners": {},
     "forafinancial": {},
@@ -189,22 +182,16 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
-    "sr:Experian": {},
-    "sr:Intuitive": {
-      "744000164331564": [
-        "[Biotech] Territory Sales Associate - Boston, MA",
-        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Intuitive/744000164331564",
-        "2026-11-30T15:22:53.270Z"
-      ],
-      "744000164332179": [
-        "[Biotech] Urology Gynecology Sales Representative - Concord, NH",
-        "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Intuitive/744000164332179",
-        "2026-11-30T15:19:46.721Z"
+    "sr:Eurofins": {
+      "744000164361102": [
+        "[Biotech] Pharmaceutical Data Scientist",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000164361102",
+        "2026-11-30T17:04:22.635Z"
       ]
     },
+    "sr:Experian": {},
+    "sr:Intuitive": {},
     "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
@@ -232,22 +219,151 @@
     "walleyecapital-external-fulltime": {},
     "wehrtyou": {},
     "weissassetmanagement": {},
-    "williamblair": {},
+    "williamblair": {
+      "5279333007": [
+        "[Entry-level finance] 2028 Investment Banking Summer Analyst",
+        "Atlanta, Georgia; Boston, Massachusetts; Charlotte, North Carolina; Chicago, Illinois, United States; Los Angeles, California; New York, New York; San Francisco, California (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://www.williamblair.com/Careers/job-description?gh_jid=5279333007",
+        "2026-11-30T11:44:40-05:00"
+      ],
+      "5279425007": [
+        "[Entry-level finance] 2028 Investment Banking Summer Analyst, Secondary Advisory",
+        "New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://www.williamblair.com/Careers/job-description?gh_jid=5279425007",
+        "2026-11-30T11:44:59-05:00"
+      ],
+      "5279426007": [
+        "[Entry-level finance] 2028 Investment Banking Summer Analyst, Financial Sponsors Group",
+        "New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://www.williamblair.com/Careers/job-description?gh_jid=5279426007",
+        "2026-11-30T11:44:49-05:00"
+      ],
+      "5279427007": [
+        "[Entry-level finance] 2028 Investment Banking Summer Analyst, Life Sciences",
+        "Chicago, Illinois, United States; New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://www.williamblair.com/Careers/job-description?gh_jid=5279427007",
+        "2026-11-30T11:44:57-05:00"
+      ],
+      "5279428007": [
+        "[Entry-level finance] 2028 Investment Banking Summer Analyst, Fund Placement",
+        "New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://www.williamblair.com/Careers/job-description?gh_jid=5279428007",
+        "2026-11-30T11:44:51-05:00"
+      ],
+      "5280562007": [
+        "[Entry-level finance] 2028 Investment Banking Summer Analyst, Equity Capital Markets",
+        "Chicago, Illinois, United States; New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://www.williamblair.com/Careers/job-description?gh_jid=5280562007",
+        "2026-11-30T11:44:46-05:00"
+      ],
+      "5280570007": [
+        "[Entry-level finance] 2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
+        "New York, New York; San Francisco, California (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://www.williamblair.com/Careers/job-description?gh_jid=5280570007",
+        "2026-11-30T11:44:44-05:00"
+      ]
+    },
     "worldquant": {}
   },
   "delivered": "46464432535",
-  "digests": {},
+  "digests": {
+    "46476285009": {
+      "boards": 208,
+      "checked": "2026-11-30T17:42:31.561685+00:00",
+      "jobs": [
+        [
+          "Eurofins",
+          "[Biotech] Pharmaceutical Data Scientist",
+          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000164361102",
+          "2026-11-30T17:04:22.635Z"
+        ],
+        [
+          "William Blair",
+          "[Entry-level finance] 2028 Investment Banking Summer Analyst",
+          "Atlanta, Georgia; Boston, Massachusetts; Charlotte, North Carolina; Chicago, Illinois, United States; Los Angeles, California; New York, New York; San Francisco, California (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://www.williamblair.com/Careers/job-description?gh_jid=5279333007",
+          "2026-11-30T11:44:40-05:00"
+        ],
+        [
+          "William Blair",
+          "[Entry-level finance] 2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
+          "New York, New York; San Francisco, California (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://www.williamblair.com/Careers/job-description?gh_jid=5280570007",
+          "2026-11-30T11:44:44-05:00"
+        ],
+        [
+          "William Blair",
+          "[Entry-level finance] 2028 Investment Banking Summer Analyst, Equity Capital Markets",
+          "Chicago, Illinois, United States; New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://www.williamblair.com/Careers/job-description?gh_jid=5280562007",
+          "2026-11-30T11:44:46-05:00"
+        ],
+        [
+          "William Blair",
+          "[Entry-level finance] 2028 Investment Banking Summer Analyst, Financial Sponsors Group",
+          "New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://www.williamblair.com/Careers/job-description?gh_jid=5279426007",
+          "2026-11-30T11:44:49-05:00"
+        ],
+        [
+          "William Blair",
+          "[Entry-level finance] 2028 Investment Banking Summer Analyst, Fund Placement",
+          "New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://www.williamblair.com/Careers/job-description?gh_jid=5279428007",
+          "2026-11-30T11:44:51-05:00"
+        ],
+        [
+          "William Blair",
+          "[Entry-level finance] 2028 Investment Banking Summer Analyst, Life Sciences",
+          "Chicago, Illinois, United States; New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://www.williamblair.com/Careers/job-description?gh_jid=5279427007",
+          "2026-11-30T11:44:57-05:00"
+        ],
+        [
+          "William Blair",
+          "[Entry-level finance] 2028 Investment Banking Summer Analyst, Secondary Advisory",
+          "New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://www.williamblair.com/Careers/job-description?gh_jid=5279425007",
+          "2026-11-30T11:44:59-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
+    "01cd76fd1cdb967dad7af30be4690f8d",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "09b826a4aee4171db86b6703e6984498",
+    "20b797468a8d5ca7ea02701544904f5c",
+    "466ba92437436b32dee5770bc29478a9",
     "471fdfca8ffaf6619eb5b79eb76f011e",
+    "485b7a464f44dc5c2ba07c360d399580",
+    "5d33addc6e17e3e2cd61acf25db06cac",
     "6205f676ff229c22cc547775cd3cf0ac",
+    "7157ac685410599c6a913eba11e3af20",
+    "85aaad1f545985d616a176474c51cca3",
+    "8e13d4db74b10bde29286c1c65f14670",
+    "8e3fbc8fad7aeb1f5db23697d8601b9e",
+    "90b4b34e1f6a4dc2b990973b4b28c9c6",
     "968bc39ede9d513971f426cfe16b67cc",
+    "a037e551076763e9ddcaae3701445305",
+    "b05a4b7cbc2d83fe0226dd914b0854dc",
     "b21df575488597aac00d47f2ff5504ed",
     "c2a7c33c83425e398d262b40b5d53c23",
     "cc11b0d3de7eaa5fa539f82364870ace",
+    "d4d90cd26d8f0cfa84251cf53ca06bd2",
+    "d6015340c2f7c55b76cdeced667c84c7",
+    "d9db1df297e90e9993f16324883f2c70",
     "d9fe63b35fcb1323fef018b37e766b8d",
-    "dc54fbb192aa4b89d889997c0e4345ef"
+    "dc54fbb192aa4b89d889997c0e4345ef",
+    "e6590dcadb95b3870852ce920247ca64"
   ],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
@@ -533,7 +649,9 @@
     "sr:AbbVie": [],
     "sr:BicycleTherapeutics": [],
     "sr:Ergomed": [],
-    "sr:Eurofins": [],
+    "sr:Eurofins": [
+      "744000164361102"
+    ],
     "sr:Experian": [],
     "sr:Intuitive": [
       "744000164331564",
@@ -571,7 +689,15 @@
     "walleyecapital-external-fulltime": [],
     "wehrtyou": [],
     "weissassetmanagement": [],
-    "williamblair": [],
+    "williamblair": [
+      "5279333007",
+      "5279425007",
+      "5279426007",
+      "5279427007",
+      "5279428007",
+      "5280562007",
+      "5280570007"
+    ],
     "worldquant": []
   },
   "unavailable": [

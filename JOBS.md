@@ -1,6 +1,6 @@
 # Fresh job matches
 
-Checked Nov 30, 11:39 AM EST. Includes verified postings from the preceding two hours.
+Checked Nov 30, 12:42 PM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
@@ -14,11 +14,16 @@ Checked Nov 30, 11:39 AM EST. Includes verified postings from the preceding two 
 
 * \[Biotech\] Senior Manager, Clinical Scientist — Jersey City, NJ; Millbrae, CA (5.8 road mi from NYC, 5.0 min at 70 mph) · posted Nov 30, 11:27 AM EST · <https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007>
 
-## Flagship Pioneering
+## Eurofins
 
-* \[Biotech\] Senior Scientist, Computational Protein Design — Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph) · posted Nov 30, 10:05 AM EST · <https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961106002?gh_jid=8961106002>
+* \[Biotech\] Pharmaceutical Data Scientist — Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph) · posted Nov 30, 12:04 PM EST · <https://jobs.smartrecruiters.com/Eurofins/744000164361102>
 
-## Intuitive
+## William Blair
 
-* \[Biotech\] Territory Sales Associate - Boston, MA — Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph) · posted Nov 30, 10:22 AM EST · <https://jobs.smartrecruiters.com/Intuitive/744000164331564>
-* \[Biotech\] Urology Gynecology Sales Representative - Concord, NH — Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph) · posted Nov 30, 10:19 AM EST · <https://jobs.smartrecruiters.com/Intuitive/744000164332179>
+* \[Entry-level finance\] 2028 Investment Banking Summer Analyst — Atlanta, Georgia; Boston, Massachusetts; Charlotte, North Carolina; Chicago, Illinois, United States; Los Angeles, California; New York, New York; San Francisco, California (0.0 road mi from Boston, 0.0 min at 70 mph) · posted Nov 30, 11:44 AM EST · <https://www.williamblair.com/Careers/job-description?gh_jid=5279333007>
+* \[Entry-level finance\] 2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory — New York, New York; San Francisco, California (0.0 road mi from NYC, 0.0 min at 70 mph) · posted Nov 30, 11:44 AM EST · <https://www.williamblair.com/Careers/job-description?gh_jid=5280570007>
+* \[Entry-level finance\] 2028 Investment Banking Summer Analyst, Equity Capital Markets — Chicago, Illinois, United States; New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph) · posted Nov 30, 11:44 AM EST · <https://www.williamblair.com/Careers/job-description?gh_jid=5280562007>
+* \[Entry-level finance\] 2028 Investment Banking Summer Analyst, Financial Sponsors Group — New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph) · posted Nov 30, 11:44 AM EST · <https://www.williamblair.com/Careers/job-description?gh_jid=5279426007>
+* \[Entry-level finance\] 2028 Investment Banking Summer Analyst, Fund Placement — New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph) · posted Nov 30, 11:44 AM EST · <https://www.williamblair.com/Careers/job-description?gh_jid=5279428007>
+* \[Entry-level finance\] 2028 Investment Banking Summer Analyst, Life Sciences — Chicago, Illinois, United States; New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph) · posted Nov 30, 11:44 AM EST · <https://www.williamblair.com/Careers/job-description?gh_jid=5279427007>
+* \[Entry-level finance\] 2028 Investment Banking Summer Analyst, Secondary Advisory — New York, New York (0.0 road mi from NYC, 0.0 min at 70 mph) · posted Nov 30, 11:44 AM EST · <https://www.williamblair.com/Careers/job-description?gh_jid=5279425007>
