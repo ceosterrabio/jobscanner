@@ -222,29 +222,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46434869735",
-  "digests": {
-    "46448808687": {
-      "boards": 208,
-      "checked": "2026-11-30T15:18:38.879239+00:00",
-      "jobs": [
-        [
-          "Flagship Pioneering",
-          "[Biotech] Senior Scientist, Computational Protein Design",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961106002?gh_jid=8961106002",
-          "2026-11-30T10:05:23-05:00"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46448808687",
+  "digests": {},
   "identities": [
     "968bc39ede9d513971f426cfe16b67cc",
     "b21df575488597aac00d47f2ff5504ed",
