@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T19:47:34.559429+00:00",
+  "checked": "2026-11-30T20:57:18.882006+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -77,7 +77,14 @@
     "exoduspoint": {},
     "financialtechnologypartners": {},
     "fiveringsllc": {},
-    "flagshippioneeringinc": {},
+    "flagshippioneeringinc": {
+      "8961942002": [
+        "[Biotech] Scientist, Affinity selection-mass spectrometry",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961942002?gh_jid=8961942002",
+        "2026-11-30T15:34:18-05:00"
+      ]
+    },
     "flowtraders": {},
     "focusfinancialpartners": {},
     "forafinancial": {},
@@ -159,11 +166,11 @@
     "radixexperienced": {},
     "recursionpharmaceuticals": {},
     "relaytherapeutics": {
-      "6266780004": [
-        "[Biotech] Senior Manager, Analytical Development & QC",
+      "6270487004": [
+        "[Biotech] Senior Associate, Regulatory Operations",
         "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://job-boards.greenhouse.io/relaytherapeutics/jobs/6266780004",
-        "2026-11-30T12:50:35-05:00"
+        "https://job-boards.greenhouse.io/relaytherapeutics/jobs/6270487004",
+        "2026-11-30T15:24:50-05:00"
       ]
     },
     "remixtherapeutics": {},
@@ -179,17 +186,17 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {},
-    "sr:BicycleTherapeutics": {},
-    "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000164371239": [
-        "[Biotech] Sample Receiving Technician, Eurofins Environment Testing, New Hampshire",
-        "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000164371239",
-        "2026-11-30T17:57:37.108Z"
+    "sr:AbbVie": {
+      "3743990017138426": [
+        "[Biotech] Senior Research Statistician, Statistical Sciences (Hybrid)",
+        "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017138426",
+        "2026-11-30T20:05:52.672Z"
       ]
     },
+    "sr:BicycleTherapeutics": {},
+    "sr:Ergomed": {},
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -223,14 +230,52 @@
     "worldquant": {}
   },
   "delivered": "46499070263",
-  "digests": {},
+  "digests": {
+    "46511532142": {
+      "boards": 208,
+      "checked": "2026-11-30T20:57:18.882006+00:00",
+      "jobs": [
+        [
+          "Flagship Pioneering",
+          "[Biotech] Scientist, Affinity selection-mass spectrometry",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961942002?gh_jid=8961942002",
+          "2026-11-30T15:34:18-05:00"
+        ],
+        [
+          "Relay Therapeutics",
+          "[Biotech] Senior Associate, Regulatory Operations",
+          "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/relaytherapeutics/jobs/6270487004",
+          "2026-11-30T15:24:50-05:00"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] Senior Research Statistician, Statistical Sciences (Hybrid)",
+          "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017138426",
+          "2026-11-30T20:05:52.672Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "09b826a4aee4171db86b6703e6984498",
     "1bc0d959b80cbc91e147177baf0052b7",
     "20b797468a8d5ca7ea02701544904f5c",
+    "237bbcc9a09bb2bb4561e78c44809a70",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
+    "37580ae0366b92f7233304e719d3860b",
+    "436368a2b36336c4516a01adce0a3c9c",
     "466ba92437436b32dee5770bc29478a9",
     "471fdfca8ffaf6619eb5b79eb76f011e",
     "485b7a464f44dc5c2ba07c360d399580",
@@ -239,6 +284,7 @@
     "6205f676ff229c22cc547775cd3cf0ac",
     "7157ac685410599c6a913eba11e3af20",
     "85aaad1f545985d616a176474c51cca3",
+    "8619afb51e2bd730216305a67cabb7c1",
     "8e13d4db74b10bde29286c1c65f14670",
     "8e3fbc8fad7aeb1f5db23697d8601b9e",
     "90b4b34e1f6a4dc2b990973b4b28c9c6",
@@ -247,6 +293,7 @@
     "b05a4b7cbc2d83fe0226dd914b0854dc",
     "b21df575488597aac00d47f2ff5504ed",
     "c2a7c33c83425e398d262b40b5d53c23",
+    "c549d322714748d6cf99c3d55c519db6",
     "cc11b0d3de7eaa5fa539f82364870ace",
     "cfd5045beeb97bd2f5f27683cc56c53b",
     "d4d90cd26d8f0cfa84251cf53ca06bd2",
@@ -254,7 +301,8 @@
     "d9db1df297e90e9993f16324883f2c70",
     "d9fe63b35fcb1323fef018b37e766b8d",
     "dc54fbb192aa4b89d889997c0e4345ef",
-    "e6590dcadb95b3870852ce920247ca64"
+    "e6590dcadb95b3870852ce920247ca64",
+    "fb2a178880f5d755c84837f533c08ee0"
   ],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
@@ -384,7 +432,8 @@
       "8948313002",
       "8950303002",
       "8950924002",
-      "8961106002"
+      "8961106002",
+      "8961942002"
     ],
     "flowtraders": [],
     "focusfinancialpartners": [],
@@ -503,7 +552,8 @@
     "radixexperienced": [],
     "recursionpharmaceuticals": [],
     "relaytherapeutics": [
-      "6266780004"
+      "6266780004",
+      "6270487004"
     ],
     "remixtherapeutics": [],
     "revolutionmedicines": [],
@@ -539,7 +589,9 @@
     "sofi": [],
     "solomonpartnersprofessionals": [],
     "squarepointcapital": [],
-    "sr:AbbVie": [],
+    "sr:AbbVie": [
+      "3743990017138426"
+    ],
     "sr:BicycleTherapeutics": [],
     "sr:Ergomed": [],
     "sr:Eurofins": [
@@ -598,6 +650,7 @@
     "lonza-workday",
     "Handshake",
     "Indeed",
+    "LinkedIn",
     "BioSpace"
   ]
 }
