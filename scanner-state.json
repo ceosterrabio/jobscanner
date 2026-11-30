@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T17:42:31.561685+00:00",
+  "checked": "2026-11-30T18:41:14.386153+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -71,14 +71,7 @@
     "dyneTherapeutics": {},
     "dynotherapeutics": {},
     "eclinicalsolutions": {},
-    "eikontherapeutics": {
-      "5308917007": [
-        "[Biotech] Senior Manager, Clinical Scientist",
-        "Jersey City, NJ; Millbrae, CA (5.8 road mi from NYC, 5.0 min at 70 mph)",
-        "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007",
-        "2026-11-30T11:27:00-05:00"
-      ]
-    },
+    "eikontherapeutics": {},
     "elevatebio": {},
     "entradatherapeutics": {},
     "exoduspoint": {},
@@ -165,7 +158,14 @@
     "quberesearchandtechnologies": {},
     "radixexperienced": {},
     "recursionpharmaceuticals": {},
-    "relaytherapeutics": {},
+    "relaytherapeutics": {
+      "6266780004": [
+        "[Biotech] Senior Manager, Analytical Development & QC",
+        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/relaytherapeutics/jobs/6266780004",
+        "2026-11-30T12:50:35-05:00"
+      ]
+    },
     "remixtherapeutics": {},
     "revolutionmedicines": {},
     "ringtherapeutics": {},
@@ -188,6 +188,12 @@
         "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
         "https://jobs.smartrecruiters.com/Eurofins/744000164361102",
         "2026-11-30T17:04:22.635Z"
+      ],
+      "744000164371239": [
+        "[Biotech] Sample Receiving Technician, Eurofins Environment Testing, New Hampshire",
+        "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000164371239",
+        "2026-11-30T17:57:37.108Z"
       ]
     },
     "sr:Experian": {},
@@ -266,15 +272,46 @@
     "worldquant": {}
   },
   "delivered": "46476285009",
-  "digests": {},
+  "digests": {
+    "46486998396": {
+      "boards": 208,
+      "checked": "2026-11-30T18:41:14.386153+00:00",
+      "jobs": [
+        [
+          "Relay Therapeutics",
+          "[Biotech] Senior Manager, Analytical Development & QC",
+          "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/relaytherapeutics/jobs/6266780004",
+          "2026-11-30T12:50:35-05:00"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Sample Receiving Technician, Eurofins Environment Testing, New Hampshire",
+          "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000164371239",
+          "2026-11-30T17:57:37.108Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "09b826a4aee4171db86b6703e6984498",
+    "1bc0d959b80cbc91e147177baf0052b7",
     "20b797468a8d5ca7ea02701544904f5c",
+    "26f55294e3d7bbe68b72ec016ed5f1c1",
     "466ba92437436b32dee5770bc29478a9",
     "471fdfca8ffaf6619eb5b79eb76f011e",
     "485b7a464f44dc5c2ba07c360d399580",
+    "4a43dc26c2817eac24a330399e5c73dc",
     "5d33addc6e17e3e2cd61acf25db06cac",
     "6205f676ff229c22cc547775cd3cf0ac",
     "7157ac685410599c6a913eba11e3af20",
@@ -288,6 +325,7 @@
     "b21df575488597aac00d47f2ff5504ed",
     "c2a7c33c83425e398d262b40b5d53c23",
     "cc11b0d3de7eaa5fa539f82364870ace",
+    "cfd5045beeb97bd2f5f27683cc56c53b",
     "d4d90cd26d8f0cfa84251cf53ca06bd2",
     "d6015340c2f7c55b76cdeced667c84c7",
     "d9db1df297e90e9993f16324883f2c70",
@@ -541,7 +579,9 @@
     "quberesearchandtechnologies": [],
     "radixexperienced": [],
     "recursionpharmaceuticals": [],
-    "relaytherapeutics": [],
+    "relaytherapeutics": [
+      "6266780004"
+    ],
     "remixtherapeutics": [],
     "revolutionmedicines": [],
     "ringtherapeutics": [],
@@ -580,7 +620,8 @@
     "sr:BicycleTherapeutics": [],
     "sr:Ergomed": [],
     "sr:Eurofins": [
-      "744000164361102"
+      "744000164361102",
+      "744000164371239"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
