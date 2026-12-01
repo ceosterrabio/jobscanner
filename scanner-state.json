@@ -215,29 +215,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46703917602",
-  "digests": {
-    "46727382446": {
-      "boards": 208,
-      "checked": "2026-12-01T19:32:03.847838+00:00",
-      "jobs": [
-        [
-          "GenScript",
-          "[Biotech] Associate Scientist, Molecular Biology",
-          "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
-          "https://job-boards.greenhouse.io/genscript/jobs/5313333007",
-          "2026-12-01T13:44:58-05:00"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46727382446",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
