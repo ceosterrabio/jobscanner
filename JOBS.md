@@ -1,6 +1,6 @@
 # Fresh job matches
 
-Checked Dec 01, 04:41 PM EST. Includes verified postings from the preceding two hours.
+Checked Dec 01, 06:24 PM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
@@ -10,10 +10,6 @@ Checked Dec 01, 04:41 PM EST. Includes verified postings from the preceding two 
 * LinkedIn incomplete. Some listings may be missing.
 * BioSpace incomplete. Some listings may be missing.
 
-## GenScript
+## Lila Sciences
 
-* \[Biotech\] Associate Scientist, Oligo — Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph) · posted Dec 01, 03:57 PM EST · <https://job-boards.greenhouse.io/genscript/jobs/5313532007>
-
-## Intuitive
-
-* \[Biotech\] Area Sales Manager — Hempstead, NY, United States (24.5 road mi from NYC, 21.0 min at 70 mph) · posted Dec 01, 03:43 PM EST · <https://jobs.smartrecruiters.com/Intuitive/744000164648869>
+* \[Biotech\] Engineer II/ Senior Automation Engineer, Sustaining Engineering &amp; Lab Operations — Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph) · posted Dec 01, 05:57 PM EST · <https://job-boards.greenhouse.io/lilasciences/jobs/4414551009>

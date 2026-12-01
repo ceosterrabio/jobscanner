@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T21:41:48.417960+00:00",
+  "checked": "2026-12-01T23:24:43.321648+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -91,14 +91,7 @@
     "generatebiomedicines": {},
     "genetixbiotherapeutics": {},
     "genezenlabs": {},
-    "genscript": {
-      "5313532007": [
-        "[Biotech] Associate Scientist, Oligo",
-        "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
-        "https://job-boards.greenhouse.io/genscript/jobs/5313532007",
-        "2026-12-01T15:57:55-05:00"
-      ]
-    },
+    "genscript": {},
     "ginkgobioworks": {},
     "grahamcapitalmanagement": {},
     "gravitonresearchcapital": {},
@@ -130,7 +123,14 @@
     "kyowakirinusa90": {},
     "leadedgecapitalmanagement": {},
     "legendcareers": {},
-    "lilasciences": {},
+    "lilasciences": {
+      "4414551009": [
+        "[Biotech] Engineer II/ Senior Automation Engineer, Sustaining Engineering & Lab Operations",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/lilasciences/jobs/4414551009",
+        "2026-12-01T17:57:37-05:00"
+      ]
+    },
     "liontree": {},
     "mangroup": {},
     "mercury": {},
@@ -184,14 +184,7 @@
     "sr:Ergomed": {},
     "sr:Eurofins": {},
     "sr:Experian": {},
-    "sr:Intuitive": {
-      "744000164648869": [
-        "[Biotech] Area Sales Manager",
-        "Hempstead, NY, United States (24.5 road mi from NYC, 21.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Intuitive/744000164648869",
-        "2026-12-01T20:43:51.896Z"
-      ]
-    },
+    "sr:Intuitive": {},
     "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
@@ -223,7 +216,28 @@
     "worldquant": {}
   },
   "delivered": "46751695212",
-  "digests": {},
+  "digests": {
+    "46769481112": {
+      "boards": 208,
+      "checked": "2026-12-01T23:24:43.321648+00:00",
+      "jobs": [
+        [
+          "Lila Sciences",
+          "[Biotech] Engineer II/ Senior Automation Engineer, Sustaining Engineering & Lab Operations",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/lilasciences/jobs/4414551009",
+          "2026-12-01T17:57:37-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
@@ -235,6 +249,7 @@
     "237bbcc9a09bb2bb4561e78c44809a70",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
     "2c0eefbcf28888106f73cc8535fa8933",
+    "2cec36e63f1bab3a67a046bd43ae828c",
     "2e07e243b984d849c71637d52b217a44",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
@@ -249,6 +264,7 @@
     "5fe285a8d5b6a7feafe23480ae30e7f1",
     "6205f676ff229c22cc547775cd3cf0ac",
     "62e11906f4f8c6a9897db1eeb4ab3843",
+    "6bdcbad1c9070fe86d60c9fc74be6bf4",
     "6e10e7d685b651ada73138335e889cd2",
     "7157ac685410599c6a913eba11e3af20",
     "7725304afd5ce81b86e0df0c0c2faa6f",
@@ -496,7 +512,9 @@
     "legendcareers": [
       "4759223005"
     ],
-    "lilasciences": [],
+    "lilasciences": [
+      "4414551009"
+    ],
     "liontree": [],
     "lonza-workday": [],
     "mangroup": [],
