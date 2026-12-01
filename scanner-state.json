@@ -228,43 +228,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46535973733",
-  "digests": {
-    "46546980145": {
-      "boards": 208,
-      "checked": "2026-12-01T00:39:31.220983+00:00",
-      "jobs": [
-        [
-          "Flagship Pioneering",
-          "[Biotech] Account Executive (New England)",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955461002?gh_jid=8955461002",
-          "2026-11-30T19:25:36-05:00"
-        ],
-        [
-          "Flagship Pioneering",
-          "[Biotech] Technical Sales Specialist ",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955420002?gh_jid=8955420002",
-          "2026-11-30T19:36:32-05:00"
-        ],
-        [
-          "Legend Biotech US",
-          "[Biotech] Manufacturing, Leadership Development Associate",
-          "Raritan, New Jersey, United States (44.2 road mi from NYC, 37.8 min at 70 mph)",
-          "https://job-boards.greenhouse.io/legendcareers/jobs/4759223005",
-          "2026-11-30T18:25:58-05:00"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46546980145",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
