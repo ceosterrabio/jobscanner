@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T23:22:13.949010+00:00",
+  "checked": "2026-12-01T00:39:31.220983+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -78,11 +78,17 @@
     "financialtechnologypartners": {},
     "fiveringsllc": {},
     "flagshippioneeringinc": {
-      "8965115002": [
-        "[Biotech] Scientist I, Materials Management",
-        "Watertown, MA USA (8.5 road mi from Boston, 7.2 min at 70 mph)",
-        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8965115002?gh_jid=8965115002",
-        "2026-11-30T16:43:29-05:00"
+      "8955420002": [
+        "[Biotech] Technical Sales Specialist ",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955420002?gh_jid=8955420002",
+        "2026-11-30T19:36:32-05:00"
+      ],
+      "8955461002": [
+        "[Biotech] Account Executive (New England)",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955461002?gh_jid=8955461002",
+        "2026-11-30T19:25:36-05:00"
       ]
     },
     "flowtraders": {},
@@ -109,14 +115,7 @@
     "hpsinvestmentpartners": {},
     "humaninterest": {},
     "hyperfine53": {},
-    "iCapitalnetwork": {
-      "8956525002": [
-        "[Entry-level finance] Client Management, Wealth Managers - Summer 2027 Intern",
-        "New York, New York, United States (0.0 road mi from NYC, 0.0 min at 70 mph)",
-        "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8956525002",
-        "2026-11-30T16:59:57-05:00"
-      ]
-    },
+    "iCapitalnetwork": {},
     "imafinancialgroup": {},
     "imc": {},
     "integralmolecular": {},
@@ -136,7 +135,14 @@
     "kymeratherapeutics": {},
     "kyowakirinusa90": {},
     "leadedgecapitalmanagement": {},
-    "legendcareers": {},
+    "legendcareers": {
+      "4759223005": [
+        "[Biotech] Manufacturing, Leadership Development Associate",
+        "Raritan, New Jersey, United States (44.2 road mi from NYC, 37.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/legendcareers/jobs/4759223005",
+        "2026-11-30T18:25:58-05:00"
+      ]
+    },
     "lilasciences": {},
     "liontree": {},
     "mangroup": {},
@@ -166,14 +172,7 @@
     "point72": {},
     "precisionmedicinegroup": {},
     "primemedicine": {},
-    "profound": {
-      "8965116002": [
-        "[Biotech] Scientist I, Materials Management",
-        "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
-        "https://www.profoundtx.com/jobs?gh_jid=8965116002&gh_jid=8965116002",
-        "2026-11-30T16:46:42-05:00"
-      ]
-    },
+    "profound": {},
     "public": {},
     "quadraturecapital": {},
     "quberesearchandtechnologies": {},
@@ -196,14 +195,7 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000164404939": [
-        "[Biotech] Downstream Purification Process Scientist",
-        "Andover, MA, United States (23.4 road mi from Boston, 20.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000164404939",
-        "2026-11-30T21:49:25.653Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -237,15 +229,52 @@
     "worldquant": {}
   },
   "delivered": "46535973733",
-  "digests": {},
+  "digests": {
+    "46546980145": {
+      "boards": 208,
+      "checked": "2026-12-01T00:39:31.220983+00:00",
+      "jobs": [
+        [
+          "Flagship Pioneering",
+          "[Biotech] Account Executive (New England)",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955461002?gh_jid=8955461002",
+          "2026-11-30T19:25:36-05:00"
+        ],
+        [
+          "Flagship Pioneering",
+          "[Biotech] Technical Sales Specialist ",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955420002?gh_jid=8955420002",
+          "2026-11-30T19:36:32-05:00"
+        ],
+        [
+          "Legend Biotech US",
+          "[Biotech] Manufacturing, Leadership Development Associate",
+          "Raritan, New Jersey, United States (44.2 road mi from NYC, 37.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/legendcareers/jobs/4759223005",
+          "2026-11-30T18:25:58-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
+    "0258d880bf5f4a103be6311d5f0dfe61",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "09b826a4aee4171db86b6703e6984498",
     "1bc0d959b80cbc91e147177baf0052b7",
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
+    "2e07e243b984d849c71637d52b217a44",
     "37580ae0366b92f7233304e719d3860b",
     "436368a2b36336c4516a01adce0a3c9c",
     "463f03085b6dc877f51022a1cea97952",
@@ -267,10 +296,14 @@
     "90b4b34e1f6a4dc2b990973b4b28c9c6",
     "968bc39ede9d513971f426cfe16b67cc",
     "a037e551076763e9ddcaae3701445305",
+    "a409049154a5ce4f406e1da48f2be0eb",
+    "a648523e72a5d2d002c24166427046de",
     "a6e877c241158030d2f1e586803c8030",
     "ac40ea012f45e07b61102c3c3c91e893",
     "b05a4b7cbc2d83fe0226dd914b0854dc",
+    "b0c3309bc86b5f508acb04e5f9127e42",
     "b21df575488597aac00d47f2ff5504ed",
+    "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "c2a7c33c83425e398d262b40b5d53c23",
     "c549d322714748d6cf99c3d55c519db6",
     "cc11b0d3de7eaa5fa539f82364870ace",
@@ -412,6 +445,8 @@
       "8948313002",
       "8950303002",
       "8950924002",
+      "8955420002",
+      "8955461002",
       "8961106002",
       "8961942002",
       "8965115002"
@@ -483,7 +518,9 @@
     "leadedgecapitalmanagement": [
       "5302001007"
     ],
-    "legendcareers": [],
+    "legendcareers": [
+      "4759223005"
+    ],
     "lilasciences": [],
     "liontree": [],
     "lonza-workday": [],
