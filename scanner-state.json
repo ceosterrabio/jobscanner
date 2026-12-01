@@ -215,29 +215,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46751695212",
-  "digests": {
-    "46769481112": {
-      "boards": 208,
-      "checked": "2026-12-01T23:24:43.321648+00:00",
-      "jobs": [
-        [
-          "Lila Sciences",
-          "[Biotech] Engineer II/ Senior Automation Engineer, Sustaining Engineering & Lab Operations",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://job-boards.greenhouse.io/lilasciences/jobs/4414551009",
-          "2026-12-01T17:57:37-05:00"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46769481112",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
