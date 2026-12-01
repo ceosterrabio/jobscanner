@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T15:24:38.732690+00:00",
+  "checked": "2026-12-01T17:30:35.155202+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -162,7 +162,14 @@
     "remixtherapeutics": {},
     "revolutionmedicines": {},
     "ringtherapeutics": {},
-    "robinhood": {},
+    "robinhood": {
+      "8430220": [
+        "[Entry-level finance] Financial Analyst Intern (Summer 2027)",
+        "New York, NY (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
+        "2026-12-01T12:30:00-05:00"
+      ]
+    },
     "roivantsciences": {},
     "schonfeld": {},
     "schrdinger": {},
@@ -175,27 +182,13 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000164579760": [
-        "[Biotech] Downstream Purification Process Scientist",
-        "Andover, MA, United States (23.4 road mi from Boston, 20.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000164579760",
-        "2026-12-01T15:24:21.030Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
-    "sr:Sobi": {
-      "744000164558192": [
-        "[Biotech] Clinical Account Manager/Senior Clinical Account Manager - Boston North ",
-        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Sobi/744000164558192",
-        "2026-12-01T13:54:45.281Z"
-      ]
-    },
+    "sr:Sobi": {},
     "stashinvest": {},
     "strandtherapeutics": {},
     "stripe": {},
@@ -223,7 +216,28 @@
     "worldquant": {}
   },
   "delivered": "46678706752",
-  "digests": {},
+  "digests": {
+    "46703917602": {
+      "boards": 208,
+      "checked": "2026-12-01T17:30:35.155202+00:00",
+      "jobs": [
+        [
+          "Robinhood",
+          "[Entry-level finance] Financial Analyst Intern (Summer 2027)",
+          "New York, NY (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
+          "2026-12-01T12:30:00-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
@@ -267,11 +281,13 @@
     "b0c3309bc86b5f508acb04e5f9127e42",
     "b21df575488597aac00d47f2ff5504ed",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
+    "b880abf6af8ea595ee8a8788cb39e23f",
     "c2a7c33c83425e398d262b40b5d53c23",
     "c549d322714748d6cf99c3d55c519db6",
     "cc11b0d3de7eaa5fa539f82364870ace",
     "cfd5045beeb97bd2f5f27683cc56c53b",
     "d4d90cd26d8f0cfa84251cf53ca06bd2",
+    "d5fb4104e2558af93bc7e3cedef01c78",
     "d6015340c2f7c55b76cdeced667c84c7",
     "d9db1df297e90e9993f16324883f2c70",
     "d9fe63b35fcb1323fef018b37e766b8d",
@@ -545,7 +561,9 @@
     "remixtherapeutics": [],
     "revolutionmedicines": [],
     "ringtherapeutics": [],
-    "robinhood": [],
+    "robinhood": [
+      "8430220"
+    ],
     "roivantsciences": [],
     "schonfeld": [
       "7402926",
