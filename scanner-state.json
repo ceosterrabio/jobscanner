@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T10:19:05.730032+00:00",
+  "checked": "2026-12-01T12:54:35.417354+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -151,7 +151,14 @@
     "piermontbank": {},
     "point72": {},
     "precisionmedicinegroup": {},
-    "primemedicine": {},
+    "primemedicine": {
+      "6275303004": [
+        "[Biotech] Senior Associate Scientist II, Drug Substance Analytical Development \u2013 Separations",
+        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/primemedicine/jobs/6275303004",
+        "2026-12-01T07:41:25-05:00"
+      ]
+    },
     "profound": {},
     "public": {},
     "quadraturecapital": {},
@@ -209,7 +216,28 @@
     "worldquant": {}
   },
   "delivered": "46625313850",
-  "digests": {},
+  "digests": {
+    "46650835636": {
+      "boards": 208,
+      "checked": "2026-12-01T12:54:35.417354+00:00",
+      "jobs": [
+        [
+          "Prime Medicine",
+          "[Biotech] Senior Associate Scientist II, Drug Substance Analytical Development \u2013 Separations",
+          "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/primemedicine/jobs/6275303004",
+          "2026-12-01T07:41:25-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
@@ -230,6 +258,7 @@
     "5d33addc6e17e3e2cd61acf25db06cac",
     "5fe285a8d5b6a7feafe23480ae30e7f1",
     "6205f676ff229c22cc547775cd3cf0ac",
+    "62e11906f4f8c6a9897db1eeb4ab3843",
     "6e10e7d685b651ada73138335e889cd2",
     "7157ac685410599c6a913eba11e3af20",
     "7725304afd5ce81b86e0df0c0c2faa6f",
@@ -237,6 +266,7 @@
     "85aaad1f545985d616a176474c51cca3",
     "8619afb51e2bd730216305a67cabb7c1",
     "8e13d4db74b10bde29286c1c65f14670",
+    "8e1746a8be13228d01fa8916a1e5cde2",
     "8e3fbc8fad7aeb1f5db23697d8601b9e",
     "90b4b34e1f6a4dc2b990973b4b28c9c6",
     "968bc39ede9d513971f426cfe16b67cc",
@@ -508,7 +538,8 @@
       "6184175004",
       "6219212004",
       "6219243004",
-      "6264676004"
+      "6264676004",
+      "6275303004"
     ],
     "profound": [
       "8965116002"
