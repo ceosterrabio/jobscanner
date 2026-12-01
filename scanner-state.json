@@ -222,29 +222,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46650835636",
-  "digests": {
-    "46678706752": {
-      "boards": 208,
-      "checked": "2026-12-01T15:24:38.732690+00:00",
-      "jobs": [
-        [
-          "Sobi",
-          "[Biotech] Clinical Account Manager/Senior Clinical Account Manager - Boston North ",
-          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Sobi/744000164558192",
-          "2026-12-01T13:54:45.281Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46678706752",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
