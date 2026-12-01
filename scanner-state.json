@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T12:54:35.417354+00:00",
+  "checked": "2026-12-01T15:24:38.732690+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -151,14 +151,7 @@
     "piermontbank": {},
     "point72": {},
     "precisionmedicinegroup": {},
-    "primemedicine": {
-      "6275303004": [
-        "[Biotech] Senior Associate Scientist II, Drug Substance Analytical Development \u2013 Separations",
-        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://job-boards.greenhouse.io/primemedicine/jobs/6275303004",
-        "2026-12-01T07:41:25-05:00"
-      ]
-    },
+    "primemedicine": {},
     "profound": {},
     "public": {},
     "quadraturecapital": {},
@@ -182,13 +175,27 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000164579760": [
+        "[Biotech] Downstream Purification Process Scientist",
+        "Andover, MA, United States (23.4 road mi from Boston, 20.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000164579760",
+        "2026-12-01T15:24:21.030Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
-    "sr:Sobi": {},
+    "sr:Sobi": {
+      "744000164558192": [
+        "[Biotech] Clinical Account Manager/Senior Clinical Account Manager - Boston North ",
+        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Sobi/744000164558192",
+        "2026-12-01T13:54:45.281Z"
+      ]
+    },
     "stashinvest": {},
     "strandtherapeutics": {},
     "stripe": {},
@@ -216,7 +223,28 @@
     "worldquant": {}
   },
   "delivered": "46650835636",
-  "digests": {},
+  "digests": {
+    "46678706752": {
+      "boards": 208,
+      "checked": "2026-12-01T15:24:38.732690+00:00",
+      "jobs": [
+        [
+          "Sobi",
+          "[Biotech] Clinical Account Manager/Senior Clinical Account Manager - Boston North ",
+          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Sobi/744000164558192",
+          "2026-12-01T13:54:45.281Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
@@ -228,12 +256,14 @@
     "26f55294e3d7bbe68b72ec016ed5f1c1",
     "2e07e243b984d849c71637d52b217a44",
     "37580ae0366b92f7233304e719d3860b",
+    "38c3dfa7fb3fd3306aaa815592a5e056",
     "436368a2b36336c4516a01adce0a3c9c",
     "463f03085b6dc877f51022a1cea97952",
     "466ba92437436b32dee5770bc29478a9",
     "471fdfca8ffaf6619eb5b79eb76f011e",
     "485b7a464f44dc5c2ba07c360d399580",
     "4a43dc26c2817eac24a330399e5c73dc",
+    "5b0cf1d5dd2ddb5bcbeb7db80861e606",
     "5d33addc6e17e3e2cd61acf25db06cac",
     "5fe285a8d5b6a7feafe23480ae30e7f1",
     "6205f676ff229c22cc547775cd3cf0ac",
@@ -268,6 +298,7 @@
     "d9fe63b35fcb1323fef018b37e766b8d",
     "da733870b4e8bf36388d12f65ef5358e",
     "dc54fbb192aa4b89d889997c0e4345ef",
+    "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
     "fb2a178880f5d755c84837f533c08ee0"
   ],
@@ -574,7 +605,8 @@
     "sr:Eurofins": [
       "744000164361102",
       "744000164371239",
-      "744000164404939"
+      "744000164404939",
+      "744000164579760"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
@@ -584,7 +616,9 @@
     "sr:LGCGroup": [],
     "sr:M3USA": [],
     "sr:PSICRO": [],
-    "sr:Sobi": [],
+    "sr:Sobi": [
+      "744000164558192"
+    ],
     "stashinvest": [],
     "strandtherapeutics": [],
     "stripe": [],

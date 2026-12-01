@@ -1,6 +1,6 @@
 # Fresh job matches
 
-Checked Dec 01, 07:54 AM EST. Includes verified postings from the preceding two hours.
+Checked Dec 01, 10:24 AM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
@@ -10,6 +10,10 @@ Checked Dec 01, 07:54 AM EST. Includes verified postings from the preceding two 
 * LinkedIn incomplete. Some listings may be missing.
 * BioSpace incomplete. Some listings may be missing.
 
-## Prime Medicine
+## Eurofins
 
-* \[Biotech\] Senior Associate Scientist II, Drug Substance Analytical Development – Separations — Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph) · posted Dec 01, 07:41 AM EST · <https://job-boards.greenhouse.io/primemedicine/jobs/6275303004>
+* \[Biotech\] Downstream Purification Process Scientist — Andover, MA, United States (23.4 road mi from Boston, 20.1 min at 70 mph) · posted Dec 01, 10:24 AM EST · <https://jobs.smartrecruiters.com/Eurofins/744000164579760>
+
+## Sobi
+
+* \[Biotech\] Clinical Account Manager/Senior Clinical Account Manager - Boston North — Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph) · posted Dec 01, 08:54 AM EST · <https://jobs.smartrecruiters.com/Sobi/744000164558192>
