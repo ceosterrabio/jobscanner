@@ -222,36 +222,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46727382446",
-  "digests": {
-    "46751695212": {
-      "boards": 208,
-      "checked": "2026-12-01T21:41:48.417960+00:00",
-      "jobs": [
-        [
-          "GenScript",
-          "[Biotech] Associate Scientist, Oligo",
-          "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
-          "https://job-boards.greenhouse.io/genscript/jobs/5313532007",
-          "2026-12-01T15:57:55-05:00"
-        ],
-        [
-          "Intuitive",
-          "[Biotech] Area Sales Manager",
-          "Hempstead, NY, United States (24.5 road mi from NYC, 21.0 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Intuitive/744000164648869",
-          "2026-12-01T20:43:51.896Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46751695212",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
