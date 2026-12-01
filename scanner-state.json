@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T17:30:35.155202+00:00",
+  "checked": "2026-12-01T19:32:03.847838+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -91,7 +91,14 @@
     "generatebiomedicines": {},
     "genetixbiotherapeutics": {},
     "genezenlabs": {},
-    "genscript": {},
+    "genscript": {
+      "5313333007": [
+        "[Biotech] Associate Scientist, Molecular Biology",
+        "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
+        "https://job-boards.greenhouse.io/genscript/jobs/5313333007",
+        "2026-12-01T13:44:58-05:00"
+      ]
+    },
     "ginkgobioworks": {},
     "grahamcapitalmanagement": {},
     "gravitonresearchcapital": {},
@@ -162,14 +169,7 @@
     "remixtherapeutics": {},
     "revolutionmedicines": {},
     "ringtherapeutics": {},
-    "robinhood": {
-      "8430220": [
-        "[Entry-level finance] Financial Analyst Intern (Summer 2027)",
-        "New York, NY (0.0 road mi from NYC, 0.0 min at 70 mph)",
-        "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
-        "2026-12-01T12:30:00-05:00"
-      ]
-    },
+    "robinhood": {},
     "roivantsciences": {},
     "schonfeld": {},
     "schrdinger": {},
@@ -216,7 +216,28 @@
     "worldquant": {}
   },
   "delivered": "46703917602",
-  "digests": {},
+  "digests": {
+    "46727382446": {
+      "boards": 208,
+      "checked": "2026-12-01T19:32:03.847838+00:00",
+      "jobs": [
+        [
+          "GenScript",
+          "[Biotech] Associate Scientist, Molecular Biology",
+          "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
+          "https://job-boards.greenhouse.io/genscript/jobs/5313333007",
+          "2026-12-01T13:44:58-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
@@ -246,6 +267,7 @@
     "7c0e767b26f7ab3faf0f1232c151914a",
     "85aaad1f545985d616a176474c51cca3",
     "8619afb51e2bd730216305a67cabb7c1",
+    "8b2f89824707b9e1b2be95811509b744",
     "8e13d4db74b10bde29286c1c65f14670",
     "8e1746a8be13228d01fa8916a1e5cde2",
     "8e3fbc8fad7aeb1f5db23697d8601b9e",
@@ -274,6 +296,7 @@
     "dc54fbb192aa4b89d889997c0e4345ef",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
+    "f4a8b1cda84ecc539c57c17e0e43ae3b",
     "fb2a178880f5d755c84837f533c08ee0"
   ],
   "pending": [],
@@ -427,7 +450,9 @@
     "generatebiomedicines": [],
     "genetixbiotherapeutics": [],
     "genezenlabs": [],
-    "genscript": [],
+    "genscript": [
+      "5313333007"
+    ],
     "ginkgobioworks": [
       "5022683007",
       "5152834007",

@@ -1,6 +1,6 @@
 # Fresh job matches
 
-Checked Dec 01, 12:30 PM EST. Includes verified postings from the preceding two hours.
+Checked Dec 01, 02:32 PM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
@@ -10,6 +10,6 @@ Checked Dec 01, 12:30 PM EST. Includes verified postings from the preceding two 
 * LinkedIn incomplete. Some listings may be missing.
 * BioSpace incomplete. Some listings may be missing.
 
-## Robinhood
+## GenScript
 
-* \[Entry-level finance\] Financial Analyst Intern (Summer 2027) — New York, NY (0.0 road mi from NYC, 0.0 min at 70 mph) · posted Dec 01, 12:30 PM EST · <https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220>
+* \[Biotech\] Associate Scientist, Molecular Biology — Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph) · posted Dec 01, 01:44 PM EST · <https://job-boards.greenhouse.io/genscript/jobs/5313333007>
