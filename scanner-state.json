@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T19:32:03.847838+00:00",
+  "checked": "2026-12-01T21:41:48.417960+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -92,11 +92,11 @@
     "genetixbiotherapeutics": {},
     "genezenlabs": {},
     "genscript": {
-      "5313333007": [
-        "[Biotech] Associate Scientist, Molecular Biology",
+      "5313532007": [
+        "[Biotech] Associate Scientist, Oligo",
         "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
-        "https://job-boards.greenhouse.io/genscript/jobs/5313333007",
-        "2026-12-01T13:44:58-05:00"
+        "https://job-boards.greenhouse.io/genscript/jobs/5313532007",
+        "2026-12-01T15:57:55-05:00"
       ]
     },
     "ginkgobioworks": {},
@@ -184,7 +184,14 @@
     "sr:Ergomed": {},
     "sr:Eurofins": {},
     "sr:Experian": {},
-    "sr:Intuitive": {},
+    "sr:Intuitive": {
+      "744000164648869": [
+        "[Biotech] Area Sales Manager",
+        "Hempstead, NY, United States (24.5 road mi from NYC, 21.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Intuitive/744000164648869",
+        "2026-12-01T20:43:51.896Z"
+      ]
+    },
     "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
@@ -216,16 +223,46 @@
     "worldquant": {}
   },
   "delivered": "46727382446",
-  "digests": {},
+  "digests": {
+    "46751695212": {
+      "boards": 208,
+      "checked": "2026-12-01T21:41:48.417960+00:00",
+      "jobs": [
+        [
+          "GenScript",
+          "[Biotech] Associate Scientist, Oligo",
+          "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
+          "https://job-boards.greenhouse.io/genscript/jobs/5313532007",
+          "2026-12-01T15:57:55-05:00"
+        ],
+        [
+          "Intuitive",
+          "[Biotech] Area Sales Manager",
+          "Hempstead, NY, United States (24.5 road mi from NYC, 21.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Intuitive/744000164648869",
+          "2026-12-01T20:43:51.896Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "09b826a4aee4171db86b6703e6984498",
+    "151cf655072fbace4e88c9350a77b8c0",
     "1bc0d959b80cbc91e147177baf0052b7",
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
+    "2c0eefbcf28888106f73cc8535fa8933",
     "2e07e243b984d849c71637d52b217a44",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
@@ -275,7 +312,9 @@
     "dc54fbb192aa4b89d889997c0e4345ef",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
+    "f248dd527ba9d1b7363b8cbaa5ec04eb",
     "f4a8b1cda84ecc539c57c17e0e43ae3b",
+    "fa27f68267e8cb25f88fe41dbd7fb16e",
     "fb2a178880f5d755c84837f533c08ee0"
   ],
   "pending": [],
@@ -430,7 +469,8 @@
     "genetixbiotherapeutics": [],
     "genezenlabs": [],
     "genscript": [
-      "5313333007"
+      "5313333007",
+      "5313532007"
     ],
     "ginkgobioworks": [
       "5022683007",
@@ -591,7 +631,8 @@
     "sr:Experian": [],
     "sr:Intuitive": [
       "744000164331564",
-      "744000164332179"
+      "744000164332179",
+      "744000164648869"
     ],
     "sr:LGCGroup": [],
     "sr:M3USA": [],
