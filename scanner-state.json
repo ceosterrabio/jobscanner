@@ -234,50 +234,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46959041582",
-  "digests": {
-    "46981362081": {
-      "boards": 208,
-      "checked": "2026-12-02T22:05:46.275386+00:00",
-      "jobs": [
-        [
-          "Flagship Pioneering",
-          "[Biotech] Scientist, Mass Spectrometry Automation and Method Development",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961952002?gh_jid=8961952002",
-          "2026-12-02T15:18:55-05:00"
-        ],
-        [
-          "Flagship Pioneering",
-          "[Biotech] Scientist, Mass Spectrometry Data Science and Machine Learning",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002",
-          "2026-12-02T15:19:55-05:00"
-        ],
-        [
-          "AbbVie",
-          "[Biotech] Technician, Manufacturing III (Monday to Friday, 2:00pm - 10:30pm)",
-          "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/AbbVie/3743990017202666",
-          "2026-12-02T22:04:14.299Z"
-        ],
-        [
-          "AbbVie",
-          "[Biotech] Senior Manager Regulatory Affairs US Advertising and Promotion - Hybrid",
-          "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/AbbVie/3743990017200644",
-          "2026-12-02T21:08:47.545Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46981362081",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
