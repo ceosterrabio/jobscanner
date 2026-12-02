@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T15:56:39.176846+00:00",
+  "checked": "2026-12-02T18:00:34.658707+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -16,7 +16,14 @@
     "aksia": {},
     "alamarbiosciences": {},
     "alloy": {},
-    "alltrna": {},
+    "alltrna": {
+      "8968382002": [
+        "[Biotech] Senior Scientist, In Vivo Pharmacology",
+        "Cambridge, Massachusetts, United States (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/alltrna/jobs/8968382002",
+        "2026-12-02T12:27:23-05:00"
+      ]
+    },
     "alnylampharmaceuticals": {},
     "alphafmcroles": {},
     "alphasense": {},
@@ -77,7 +84,14 @@
     "exoduspoint": {},
     "financialtechnologypartners": {},
     "fiveringsllc": {},
-    "flagshippioneeringinc": {},
+    "flagshippioneeringinc": {
+      "8968381002": [
+        "[Biotech] Senior Scientist, In Vivo Pharmacology",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968381002?gh_jid=8968381002",
+        "2026-12-02T12:22:01-05:00"
+      ]
+    },
     "flowtraders": {},
     "focusfinancialpartners": {},
     "forafinancial": {},
@@ -88,16 +102,16 @@
     "gemini": {},
     "genedx": {},
     "generalatlantic": {},
-    "generatebiomedicines": {
-      "4733150006": [
-        "[Biotech] Member of Technical Staff, Biology",
-        "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
-        "https://generatebiomedicines.com/open-positions?gh_jid=4733150006",
-        "2026-12-02T10:54:02-05:00"
+    "generatebiomedicines": {},
+    "genetixbiotherapeutics": {},
+    "genezenlabs": {
+      "6277599004": [
+        "[Biotech] Sr. Analyst, Quality Control (1st Shift)",
+        "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+        "https://job-boards.greenhouse.io/genezenlabs/jobs/6277599004",
+        "2026-12-02T11:30:45-05:00"
       ]
     },
-    "genetixbiotherapeutics": {},
-    "genezenlabs": {},
     "genscript": {},
     "ginkgobioworks": {},
     "grahamcapitalmanagement": {},
@@ -179,17 +193,29 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {
-      "3743990017186572": [
-        "[Biotech] Quality Control Inspector II",
-        "Branchburg, NJ, United States (48.3 road mi from NYC, 41.4 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/AbbVie/3743990017186572",
-        "2026-12-02T15:54:38.512Z"
-      ]
-    },
+    "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000164849251": [
+        "[Biotech] Associate Materials Scientist",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000164849251",
+        "2026-12-02T17:19:22.558Z"
+      ],
+      "744000164850749": [
+        "[Biotech] Associate Scientist \u2013 Solid State Characterization",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000164850749",
+        "2026-12-02T17:19:54.794Z"
+      ],
+      "744000164857234": [
+        "[Biotech] Drug Development Materials Science Associate",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000164857234",
+        "2026-12-02T17:49:22.734Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -223,13 +249,73 @@
     "worldquant": {}
   },
   "delivered": "46920743938",
-  "digests": {},
+  "digests": {
+    "46935316526": {
+      "boards": 208,
+      "checked": "2026-12-02T18:00:34.658707+00:00",
+      "jobs": [
+        [
+          "Alltrna",
+          "[Biotech] Senior Scientist, In Vivo Pharmacology",
+          "Cambridge, Massachusetts, United States (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/alltrna/jobs/8968382002",
+          "2026-12-02T12:27:23-05:00"
+        ],
+        [
+          "Flagship Pioneering",
+          "[Biotech] Senior Scientist, In Vivo Pharmacology",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968381002?gh_jid=8968381002",
+          "2026-12-02T12:22:01-05:00"
+        ],
+        [
+          "Genezen",
+          "[Biotech] Sr. Analyst, Quality Control (1st Shift)",
+          "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+          "https://job-boards.greenhouse.io/genezenlabs/jobs/6277599004",
+          "2026-12-02T11:30:45-05:00"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Drug Development Materials Science Associate",
+          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000164857234",
+          "2026-12-02T17:49:22.734Z"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Associate Scientist \u2013 Solid State Characterization",
+          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000164850749",
+          "2026-12-02T17:19:54.794Z"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Associate Materials Scientist",
+          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000164849251",
+          "2026-12-02T17:19:22.558Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
+    "039672c89cbe218377b972fd12ff1ebd",
     "05eeed71270d6f08839d60d3c6a5b3d1",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
+    "080642826bb212e0cce1f371eddee9cb",
+    "09838c050f127b3fc29a6f21977a7b96",
     "09b826a4aee4171db86b6703e6984498",
+    "126111755994fa19126c98ddb8dd9638",
     "151cf655072fbace4e88c9350a77b8c0",
     "1b88eeb15bba342dd2a918d78426d7e0",
     "1bc0d959b80cbc91e147177baf0052b7",
@@ -241,6 +327,7 @@
     "2e07e243b984d849c71637d52b217a44",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
+    "3bed7c70362686eb9d2d5f9e62174608",
     "3c53a5c041598affcb17da1bd2bfb37d",
     "436368a2b36336c4516a01adce0a3c9c",
     "463f03085b6dc877f51022a1cea97952",
@@ -261,6 +348,7 @@
     "7c0e767b26f7ab3faf0f1232c151914a",
     "85aaad1f545985d616a176474c51cca3",
     "8619afb51e2bd730216305a67cabb7c1",
+    "86f4f4a505f64f25c7e12a6cf66f8e65",
     "8b2f89824707b9e1b2be95811509b744",
     "8e13d4db74b10bde29286c1c65f14670",
     "8e1746a8be13228d01fa8916a1e5cde2",
@@ -272,8 +360,11 @@
     "a648523e72a5d2d002c24166427046de",
     "a6e877c241158030d2f1e586803c8030",
     "ac40ea012f45e07b61102c3c3c91e893",
+    "adf44be7848e6e01d84830913bc8f8c5",
+    "ae315e5515004fdc85df8c0f9104c5a1",
     "b05a4b7cbc2d83fe0226dd914b0854dc",
     "b0c3309bc86b5f508acb04e5f9127e42",
+    "b0c98d23ea0215cbe39db488bab666e4",
     "b21df575488597aac00d47f2ff5504ed",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
@@ -281,6 +372,7 @@
     "c549d322714748d6cf99c3d55c519db6",
     "cc11b0d3de7eaa5fa539f82364870ace",
     "cfd5045beeb97bd2f5f27683cc56c53b",
+    "d1ccb81fc7783a6c41fcbf9fba5cb350",
     "d4d90cd26d8f0cfa84251cf53ca06bd2",
     "d5fb4104e2558af93bc7e3cedef01c78",
     "d6015340c2f7c55b76cdeced667c84c7",
@@ -290,6 +382,8 @@
     "dc54fbb192aa4b89d889997c0e4345ef",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
+    "e84d52017bf35d4e46f4500593ad2078",
+    "ed7f2f746dab1f1fcf43dc7b3b73f5fd",
     "f248dd527ba9d1b7363b8cbaa5ec04eb",
     "f4a8b1cda84ecc539c57c17e0e43ae3b",
     "fa27f68267e8cb25f88fe41dbd7fb16e",
@@ -317,7 +411,9 @@
     "aksia": [],
     "alamarbiosciences": [],
     "alloy": [],
-    "alltrna": [],
+    "alltrna": [
+      "8968382002"
+    ],
     "alnylampharmaceuticals": [],
     "alphafmcroles": [],
     "alphasense": [],
@@ -427,7 +523,8 @@
       "8955461002",
       "8961106002",
       "8961942002",
-      "8965115002"
+      "8965115002",
+      "8968381002"
     ],
     "flowtraders": [],
     "focusfinancialpartners": [],
@@ -447,7 +544,9 @@
       "4733150006"
     ],
     "genetixbiotherapeutics": [],
-    "genezenlabs": [],
+    "genezenlabs": [
+      "6277599004"
+    ],
     "genscript": [
       "5313333007",
       "5313532007"
@@ -609,7 +708,10 @@
       "744000164361102",
       "744000164371239",
       "744000164404939",
-      "744000164579760"
+      "744000164579760",
+      "744000164849251",
+      "744000164850749",
+      "744000164857234"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
