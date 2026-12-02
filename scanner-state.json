@@ -248,64 +248,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46920743938",
-  "digests": {
-    "46935316526": {
-      "boards": 208,
-      "checked": "2026-12-02T18:00:34.658707+00:00",
-      "jobs": [
-        [
-          "Alltrna",
-          "[Biotech] Senior Scientist, In Vivo Pharmacology",
-          "Cambridge, Massachusetts, United States (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://job-boards.greenhouse.io/alltrna/jobs/8968382002",
-          "2026-12-02T12:27:23-05:00"
-        ],
-        [
-          "Flagship Pioneering",
-          "[Biotech] Senior Scientist, In Vivo Pharmacology",
-          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968381002?gh_jid=8968381002",
-          "2026-12-02T12:22:01-05:00"
-        ],
-        [
-          "Genezen",
-          "[Biotech] Sr. Analyst, Quality Control (1st Shift)",
-          "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
-          "https://job-boards.greenhouse.io/genezenlabs/jobs/6277599004",
-          "2026-12-02T11:30:45-05:00"
-        ],
-        [
-          "Eurofins",
-          "[Biotech] Drug Development Materials Science Associate",
-          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000164857234",
-          "2026-12-02T17:49:22.734Z"
-        ],
-        [
-          "Eurofins",
-          "[Biotech] Associate Scientist \u2013 Solid State Characterization",
-          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000164850749",
-          "2026-12-02T17:19:54.794Z"
-        ],
-        [
-          "Eurofins",
-          "[Biotech] Associate Materials Scientist",
-          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000164849251",
-          "2026-12-02T17:19:22.558Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46935316526",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
