@@ -222,36 +222,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "46890260140",
-  "digests": {
-    "46920743938": {
-      "boards": 208,
-      "checked": "2026-12-02T15:56:39.176846+00:00",
-      "jobs": [
-        [
-          "Generate Biomedicines",
-          "[Biotech] Member of Technical Staff, Biology",
-          "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
-          "https://generatebiomedicines.com/open-positions?gh_jid=4733150006",
-          "2026-12-02T10:54:02-05:00"
-        ],
-        [
-          "AbbVie",
-          "[Biotech] Quality Control Inspector II",
-          "Branchburg, NJ, United States (48.3 road mi from NYC, 41.4 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/AbbVie/3743990017186572",
-          "2026-12-02T15:54:38.512Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "46920743938",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
