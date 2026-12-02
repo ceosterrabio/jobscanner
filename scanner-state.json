@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T20:03:43.031082+00:00",
+  "checked": "2026-12-02T22:05:46.275386+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -77,7 +77,20 @@
     "exoduspoint": {},
     "financialtechnologypartners": {},
     "fiveringsllc": {},
-    "flagshippioneeringinc": {},
+    "flagshippioneeringinc": {
+      "8961944002": [
+        "[Biotech] Scientist, Mass Spectrometry Data Science and Machine Learning",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002",
+        "2026-12-02T15:19:55-05:00"
+      ],
+      "8961952002": [
+        "[Biotech] Scientist, Mass Spectrometry Automation and Method Development",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961952002?gh_jid=8961952002",
+        "2026-12-02T15:18:55-05:00"
+      ]
+    },
     "flowtraders": {},
     "focusfinancialpartners": {},
     "forafinancial": {},
@@ -172,7 +185,20 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {},
+    "sr:AbbVie": {
+      "3743990017200644": [
+        "[Biotech] Senior Manager Regulatory Affairs US Advertising and Promotion - Hybrid",
+        "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017200644",
+        "2026-12-02T21:08:47.545Z"
+      ],
+      "3743990017202666": [
+        "[Biotech] Technician, Manufacturing III (Monday to Friday, 2:00pm - 10:30pm)",
+        "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017202666",
+        "2026-12-02T22:04:14.299Z"
+      ]
+    },
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
     "sr:Eurofins": {},
@@ -209,7 +235,49 @@
     "worldquant": {}
   },
   "delivered": "46959041582",
-  "digests": {},
+  "digests": {
+    "46981362081": {
+      "boards": 208,
+      "checked": "2026-12-02T22:05:46.275386+00:00",
+      "jobs": [
+        [
+          "Flagship Pioneering",
+          "[Biotech] Scientist, Mass Spectrometry Automation and Method Development",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961952002?gh_jid=8961952002",
+          "2026-12-02T15:18:55-05:00"
+        ],
+        [
+          "Flagship Pioneering",
+          "[Biotech] Scientist, Mass Spectrometry Data Science and Machine Learning",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002",
+          "2026-12-02T15:19:55-05:00"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] Technician, Manufacturing III (Monday to Friday, 2:00pm - 10:30pm)",
+          "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017202666",
+          "2026-12-02T22:04:14.299Z"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] Senior Manager Regulatory Affairs US Advertising and Promotion - Hybrid",
+          "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017200644",
+          "2026-12-02T21:08:47.545Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
@@ -239,7 +307,9 @@
     "471fdfca8ffaf6619eb5b79eb76f011e",
     "485b7a464f44dc5c2ba07c360d399580",
     "4a43dc26c2817eac24a330399e5c73dc",
+    "4cf7a7a36a32c51405120d895946d625",
     "4fe21c4a610a9a1306418a7a752317ef",
+    "5ac09b624cf5dc8b7a954fb81347e370",
     "5b0cf1d5dd2ddb5bcbeb7db80861e606",
     "5d33addc6e17e3e2cd61acf25db06cac",
     "5fe285a8d5b6a7feafe23480ae30e7f1",
@@ -250,6 +320,7 @@
     "7157ac685410599c6a913eba11e3af20",
     "7725304afd5ce81b86e0df0c0c2faa6f",
     "7c0e767b26f7ab3faf0f1232c151914a",
+    "7f48d4209293e129ae02ca06de6b2602",
     "85aaad1f545985d616a176474c51cca3",
     "8619afb51e2bd730216305a67cabb7c1",
     "86f4f4a505f64f25c7e12a6cf66f8e65",
@@ -259,6 +330,7 @@
     "8e3fbc8fad7aeb1f5db23697d8601b9e",
     "90b4b34e1f6a4dc2b990973b4b28c9c6",
     "968bc39ede9d513971f426cfe16b67cc",
+    "9bbbbc6755b194b1ff3d34ad532410e0",
     "a037e551076763e9ddcaae3701445305",
     "a409049154a5ce4f406e1da48f2be0eb",
     "a648523e72a5d2d002c24166427046de",
@@ -284,13 +356,17 @@
     "d9fe63b35fcb1323fef018b37e766b8d",
     "da733870b4e8bf36388d12f65ef5358e",
     "dc54fbb192aa4b89d889997c0e4345ef",
+    "df1314e8688a5bf2b16382b90ef7b99d",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
     "e84d52017bf35d4e46f4500593ad2078",
+    "eba895c5c0f070022444eedd1d7618a5",
     "ed7f2f746dab1f1fcf43dc7b3b73f5fd",
     "f248dd527ba9d1b7363b8cbaa5ec04eb",
     "f4a8b1cda84ecc539c57c17e0e43ae3b",
+    "f5283c33b488364063ce95bd1c724dac",
     "fa27f68267e8cb25f88fe41dbd7fb16e",
+    "faebe0ca60d40ea0dc6039ce618e880c",
     "fb2a178880f5d755c84837f533c08ee0"
   ],
   "pending": [],
@@ -427,6 +503,8 @@
       "8955461002",
       "8961106002",
       "8961942002",
+      "8961944002",
+      "8961952002",
       "8965115002",
       "8968381002"
     ],
@@ -604,7 +682,9 @@
     "squarepointcapital": [],
     "sr:AbbVie": [
       "3743990017138426",
-      "3743990017186572"
+      "3743990017186572",
+      "3743990017200644",
+      "3743990017202666"
     ],
     "sr:BicycleTherapeutics": [],
     "sr:Ergomed": [],
