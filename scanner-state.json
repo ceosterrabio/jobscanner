@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T13:19:38.551532+00:00",
+  "checked": "2026-12-02T15:56:39.176846+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -88,7 +88,14 @@
     "gemini": {},
     "genedx": {},
     "generalatlantic": {},
-    "generatebiomedicines": {},
+    "generatebiomedicines": {
+      "4733150006": [
+        "[Biotech] Member of Technical Staff, Biology",
+        "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
+        "https://generatebiomedicines.com/open-positions?gh_jid=4733150006",
+        "2026-12-02T10:54:02-05:00"
+      ]
+    },
     "genetixbiotherapeutics": {},
     "genezenlabs": {},
     "genscript": {},
@@ -172,7 +179,14 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {},
+    "sr:AbbVie": {
+      "3743990017186572": [
+        "[Biotech] Quality Control Inspector II",
+        "Branchburg, NJ, United States (48.3 road mi from NYC, 41.4 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017186572",
+        "2026-12-02T15:54:38.512Z"
+      ]
+    },
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
     "sr:Eurofins": {},
@@ -209,13 +223,43 @@
     "worldquant": {}
   },
   "delivered": "46890260140",
-  "digests": {},
+  "digests": {
+    "46920743938": {
+      "boards": 208,
+      "checked": "2026-12-02T15:56:39.176846+00:00",
+      "jobs": [
+        [
+          "Generate Biomedicines",
+          "[Biotech] Member of Technical Staff, Biology",
+          "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
+          "https://generatebiomedicines.com/open-positions?gh_jid=4733150006",
+          "2026-12-02T10:54:02-05:00"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] Quality Control Inspector II",
+          "Branchburg, NJ, United States (48.3 road mi from NYC, 41.4 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017186572",
+          "2026-12-02T15:54:38.512Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
+    "05eeed71270d6f08839d60d3c6a5b3d1",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "09b826a4aee4171db86b6703e6984498",
     "151cf655072fbace4e88c9350a77b8c0",
+    "1b88eeb15bba342dd2a918d78426d7e0",
     "1bc0d959b80cbc91e147177baf0052b7",
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
@@ -225,12 +269,14 @@
     "2e07e243b984d849c71637d52b217a44",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
+    "3c53a5c041598affcb17da1bd2bfb37d",
     "436368a2b36336c4516a01adce0a3c9c",
     "463f03085b6dc877f51022a1cea97952",
     "466ba92437436b32dee5770bc29478a9",
     "471fdfca8ffaf6619eb5b79eb76f011e",
     "485b7a464f44dc5c2ba07c360d399580",
     "4a43dc26c2817eac24a330399e5c73dc",
+    "4fe21c4a610a9a1306418a7a752317ef",
     "5b0cf1d5dd2ddb5bcbeb7db80861e606",
     "5d33addc6e17e3e2cd61acf25db06cac",
     "5fe285a8d5b6a7feafe23480ae30e7f1",
@@ -425,7 +471,9 @@
     "gemini": [],
     "genedx": [],
     "generalatlantic": [],
-    "generatebiomedicines": [],
+    "generatebiomedicines": [
+      "4733150006"
+    ],
     "genetixbiotherapeutics": [],
     "genezenlabs": [],
     "genscript": [
@@ -580,7 +628,8 @@
     "solomonpartnersprofessionals": [],
     "squarepointcapital": [],
     "sr:AbbVie": [
-      "3743990017138426"
+      "3743990017138426",
+      "3743990017186572"
     ],
     "sr:BicycleTherapeutics": [],
     "sr:Ergomed": [],
