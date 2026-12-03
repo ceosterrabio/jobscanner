@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T10:24:13.833380+00:00",
+  "checked": "2026-12-03T13:00:26.048106+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -209,7 +209,20 @@
     "worldquant": {}
   },
   "delivered": "47085674859",
-  "digests": {},
+  "digests": {
+    "47111217749": {
+      "boards": 208,
+      "checked": "2026-12-03T13:00:26.048106+00:00",
+      "jobs": [],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
