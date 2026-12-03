@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T22:05:46.275386+00:00",
+  "checked": "2026-12-03T00:03:42.161419+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -78,17 +78,11 @@
     "financialtechnologypartners": {},
     "fiveringsllc": {},
     "flagshippioneeringinc": {
-      "8961944002": [
-        "[Biotech] Scientist, Mass Spectrometry Data Science and Machine Learning",
+      "8962331002": [
+        "[Biotech] FL111: Senior Scientist I/II, Computational Chemistry",
         "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002",
-        "2026-12-02T15:19:55-05:00"
-      ],
-      "8961952002": [
-        "[Biotech] Scientist, Mass Spectrometry Automation and Method Development",
-        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961952002?gh_jid=8961952002",
-        "2026-12-02T15:18:55-05:00"
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8962331002?gh_jid=8962331002",
+        "2026-12-02T18:16:35-05:00"
       ]
     },
     "flowtraders": {},
@@ -103,7 +97,14 @@
     "generalatlantic": {},
     "generatebiomedicines": {},
     "genetixbiotherapeutics": {},
-    "genezenlabs": {},
+    "genezenlabs": {
+      "6279010004": [
+        "[Biotech] QC Analyst (Temporary, 1st Shift W-Sat 5am - 3:30pm)",
+        "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+        "https://job-boards.greenhouse.io/genezenlabs/jobs/6279010004",
+        "2026-12-02T19:00:48-05:00"
+      ]
+    },
     "genscript": {},
     "ginkgobioworks": {},
     "grahamcapitalmanagement": {},
@@ -186,12 +187,6 @@
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
     "sr:AbbVie": {
-      "3743990017200644": [
-        "[Biotech] Senior Manager Regulatory Affairs US Advertising and Promotion - Hybrid",
-        "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/AbbVie/3743990017200644",
-        "2026-12-02T21:08:47.545Z"
-      ],
       "3743990017202666": [
         "[Biotech] Technician, Manufacturing III (Monday to Friday, 2:00pm - 10:30pm)",
         "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
@@ -235,7 +230,35 @@
     "worldquant": {}
   },
   "delivered": "46981362081",
-  "digests": {},
+  "digests": {
+    "47000073421": {
+      "boards": 208,
+      "checked": "2026-12-03T00:03:42.161419+00:00",
+      "jobs": [
+        [
+          "Flagship Pioneering",
+          "[Biotech] FL111: Senior Scientist I/II, Computational Chemistry",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8962331002?gh_jid=8962331002",
+          "2026-12-02T18:16:35-05:00"
+        ],
+        [
+          "Genezen",
+          "[Biotech] QC Analyst (Temporary, 1st Shift W-Sat 5am - 3:30pm)",
+          "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+          "https://job-boards.greenhouse.io/genezenlabs/jobs/6279010004",
+          "2026-12-02T19:00:48-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
@@ -252,9 +275,11 @@
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
+    "2b9c4c3cf5eae5525c876c734fedc5fc",
     "2c0eefbcf28888106f73cc8535fa8933",
     "2cec36e63f1bab3a67a046bd43ae828c",
     "2e07e243b984d849c71637d52b217a44",
+    "2ed416e024bb6d1458230288bb3b2970",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
     "3bed7c70362686eb9d2d5f9e62174608",
@@ -277,6 +302,7 @@
     "6e10e7d685b651ada73138335e889cd2",
     "7157ac685410599c6a913eba11e3af20",
     "7725304afd5ce81b86e0df0c0c2faa6f",
+    "7b7ca0f29f5db25dcad7a7e15b0c8069",
     "7c0e767b26f7ab3faf0f1232c151914a",
     "7f48d4209293e129ae02ca06de6b2602",
     "85aaad1f545985d616a176474c51cca3",
@@ -315,6 +341,7 @@
     "da733870b4e8bf36388d12f65ef5358e",
     "dc54fbb192aa4b89d889997c0e4345ef",
     "df1314e8688a5bf2b16382b90ef7b99d",
+    "dfdfb5c5cdb3a67d661e22cacc290a3b",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
     "e84d52017bf35d4e46f4500593ad2078",
@@ -463,6 +490,7 @@
       "8961942002",
       "8961944002",
       "8961952002",
+      "8962331002",
       "8965115002",
       "8968381002"
     ],
@@ -485,7 +513,8 @@
     ],
     "genetixbiotherapeutics": [],
     "genezenlabs": [
-      "6277599004"
+      "6277599004",
+      "6279010004"
     ],
     "genscript": [
       "5313333007",
