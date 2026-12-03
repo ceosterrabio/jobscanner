@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T13:00:26.048106+00:00",
+  "checked": "2026-12-03T15:41:08.269007+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -102,7 +102,14 @@
     "hpsinvestmentpartners": {},
     "humaninterest": {},
     "hyperfine53": {},
-    "iCapitalnetwork": {},
+    "iCapitalnetwork": {
+      "8958692002": [
+        "[Entry-level finance] Pre-Investments Technology - Summer 2027 Intern",
+        "New York, New York, United States (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
+        "2026-12-03T09:21:55-05:00"
+      ]
+    },
     "imafinancialgroup": {},
     "imc": {},
     "integralmolecular": {},
@@ -175,7 +182,20 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000165047693": [
+        "[Biotech] Bioanalytical Development Senior Scientist",
+        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000165047693",
+        "2026-12-03T14:14:23.425Z"
+      ],
+      "744000165075409": [
+        "[Biotech] Upstream Pilot Manufacturing Scientist",
+        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000165075409",
+        "2026-12-03T15:35:48.278Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -209,8 +229,44 @@
     "worldquant": {}
   },
   "delivered": "47111217749",
-  "digests": {},
+  "digests": {
+    "47141491228": {
+      "boards": 208,
+      "checked": "2026-12-03T15:41:08.269007+00:00",
+      "jobs": [
+        [
+          "iCapital",
+          "[Entry-level finance] Pre-Investments Technology - Summer 2027 Intern",
+          "New York, New York, United States (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
+          "2026-12-03T09:21:55-05:00"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Upstream Pilot Manufacturing Scientist",
+          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000165075409",
+          "2026-12-03T15:35:48.278Z"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Bioanalytical Development Senior Scientist",
+          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000165047693",
+          "2026-12-03T14:14:23.425Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
+    "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
     "039672c89cbe218377b972fd12ff1ebd",
@@ -223,6 +279,7 @@
     "151cf655072fbace4e88c9350a77b8c0",
     "1b88eeb15bba342dd2a918d78426d7e0",
     "1bc0d959b80cbc91e147177baf0052b7",
+    "1c0ff75fe7407d475740f961982b2fa9",
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
@@ -248,7 +305,9 @@
     "5d33addc6e17e3e2cd61acf25db06cac",
     "5fe285a8d5b6a7feafe23480ae30e7f1",
     "6205f676ff229c22cc547775cd3cf0ac",
+    "624025715399fbc0dd88cc8253231ca3",
     "62e11906f4f8c6a9897db1eeb4ab3843",
+    "66416770fc46a3a9a0e3b4d8eef5ec20",
     "6bdcbad1c9070fe86d60c9fc74be6bf4",
     "6e10e7d685b651ada73138335e889cd2",
     "7157ac685410599c6a913eba11e3af20",
@@ -277,6 +336,7 @@
     "b0c3309bc86b5f508acb04e5f9127e42",
     "b0c98d23ea0215cbe39db488bab666e4",
     "b21df575488597aac00d47f2ff5504ed",
+    "b61c3097ccf9ea81e06850b26992f4a2",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
     "c2a7c33c83425e398d262b40b5d53c23",
@@ -301,6 +361,7 @@
     "f248dd527ba9d1b7363b8cbaa5ec04eb",
     "f4a8b1cda84ecc539c57c17e0e43ae3b",
     "f5283c33b488364063ce95bd1c724dac",
+    "f625edebf8aea105849c2f26e681526f",
     "fa27f68267e8cb25f88fe41dbd7fb16e",
     "faebe0ca60d40ea0dc6039ce618e880c",
     "fb2a178880f5d755c84837f533c08ee0"
@@ -489,7 +550,8 @@
     "humaninterest": [],
     "hyperfine53": [],
     "iCapitalnetwork": [
-      "8956525002"
+      "8956525002",
+      "8958692002"
     ],
     "imafinancialgroup": [],
     "imc": [],
@@ -633,7 +695,9 @@
       "744000164579760",
       "744000164849251",
       "744000164850749",
-      "744000164857234"
+      "744000164857234",
+      "744000165047693",
+      "744000165075409"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
