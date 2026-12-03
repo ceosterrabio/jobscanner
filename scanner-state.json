@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T15:41:08.269007+00:00",
+  "checked": "2026-12-03T17:43:12.537405+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -102,14 +102,7 @@
     "hpsinvestmentpartners": {},
     "humaninterest": {},
     "hyperfine53": {},
-    "iCapitalnetwork": {
-      "8958692002": [
-        "[Entry-level finance] Pre-Investments Technology - Summer 2027 Intern",
-        "New York, New York, United States (0.0 road mi from NYC, 0.0 min at 70 mph)",
-        "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
-        "2026-12-03T09:21:55-05:00"
-      ]
-    },
+    "iCapitalnetwork": {},
     "imafinancialgroup": {},
     "imc": {},
     "integralmolecular": {},
@@ -125,7 +118,14 @@
     "kailera": {},
     "kardigan": {},
     "kiniksapharmaceuticals": {},
-    "kuraoncology": {},
+    "kuraoncology": {
+      "6278464004": [
+        "[Biotech] CTL/Senior Clinical Trial Leader",
+        "Boston, MA, remote (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://job-boards.greenhouse.io/kuraoncology/jobs/6278464004",
+        "2026-12-03T12:38:29-05:00"
+      ]
+    },
     "kymeratherapeutics": {},
     "kyowakirinusa90": {},
     "leadedgecapitalmanagement": {},
@@ -173,29 +173,55 @@
     "roivantsciences": {},
     "schonfeld": {},
     "schrdinger": {},
-    "sendabiosciences": {},
+    "sendabiosciences": {
+      "8970054002": [
+        "[Biotech] Research Associate II, Drug Substance Process Development ",
+        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970054002",
+        "2026-12-03T11:49:46-05:00"
+      ],
+      "8970551002": [
+        "[Biotech] Scientist II, Drug Product Process Development ",
+        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970551002",
+        "2026-12-03T11:50:03-05:00"
+      ],
+      "8970568002": [
+        "[Biotech] Sr. Scientist, Drug Substance Process Development ",
+        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970568002",
+        "2026-12-03T11:50:19-05:00"
+      ]
+    },
     "serif": {},
     "simtrabps": {},
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
     "sr:AbbVie": {},
-    "sr:BicycleTherapeutics": {},
-    "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000165047693": [
-        "[Biotech] Bioanalytical Development Senior Scientist",
-        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000165047693",
-        "2026-12-03T14:14:23.425Z"
-      ],
-      "744000165075409": [
-        "[Biotech] Upstream Pilot Manufacturing Scientist",
-        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000165075409",
-        "2026-12-03T15:35:48.278Z"
+    "sr:BicycleTherapeutics": {
+      "744000165097359": [
+        "[Biotech] Senior Clinical Trial Associate",
+        "Lexington, MA, United States (14.4 road mi from Boston, 12.3 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/BicycleTherapeutics/744000165097359",
+        "2026-12-03T17:24:31.190Z"
       ]
     },
+    "sr:Ergomed": {
+      "744000165090908": [
+        "[Biotech] Senior Clinical Research Associate (Pediatrics experience required) ",
+        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Ergomed/744000165090908",
+        "2026-12-03T16:49:40.921Z"
+      ],
+      "744000165091279": [
+        "[Biotech] Senior Clinical Research Associate (Pediatrics experience required) ",
+        "New York, NY, United States (0.0 road mi from NYC, 0.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Ergomed/744000165091279",
+        "2026-12-03T16:51:46.762Z"
+      ]
+    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -229,7 +255,70 @@
     "worldquant": {}
   },
   "delivered": "47141491228",
-  "digests": {},
+  "digests": {
+    "47165577394": {
+      "boards": 208,
+      "checked": "2026-12-03T17:43:12.537405+00:00",
+      "jobs": [
+        [
+          "Kura Oncology",
+          "[Biotech] CTL/Senior Clinical Trial Leader",
+          "Boston, MA, remote (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://job-boards.greenhouse.io/kuraoncology/jobs/6278464004",
+          "2026-12-03T12:38:29-05:00"
+        ],
+        [
+          "Sail Biomedicines",
+          "[Biotech] Research Associate II, Drug Substance Process Development ",
+          "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970054002",
+          "2026-12-03T11:49:46-05:00"
+        ],
+        [
+          "Sail Biomedicines",
+          "[Biotech] Scientist II, Drug Product Process Development ",
+          "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970551002",
+          "2026-12-03T11:50:03-05:00"
+        ],
+        [
+          "Sail Biomedicines",
+          "[Biotech] Sr. Scientist, Drug Substance Process Development ",
+          "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970568002",
+          "2026-12-03T11:50:19-05:00"
+        ],
+        [
+          "Bicycle Therapeutics",
+          "[Biotech] Senior Clinical Trial Associate",
+          "Lexington, MA, United States (14.4 road mi from Boston, 12.3 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/BicycleTherapeutics/744000165097359",
+          "2026-12-03T17:24:31.190Z"
+        ],
+        [
+          "Ergomed",
+          "[Biotech] Senior Clinical Research Associate (Pediatrics experience required) ",
+          "New York, NY, United States (0.0 road mi from NYC, 0.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Ergomed/744000165091279",
+          "2026-12-03T16:51:46.762Z"
+        ],
+        [
+          "Ergomed",
+          "[Biotech] Senior Clinical Research Associate (Pediatrics experience required) ",
+          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Ergomed/744000165090908",
+          "2026-12-03T16:49:40.921Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -240,11 +329,13 @@
     "080642826bb212e0cce1f371eddee9cb",
     "09838c050f127b3fc29a6f21977a7b96",
     "09b826a4aee4171db86b6703e6984498",
+    "0d51668b57ca41c1b3473971259ff514",
     "126111755994fa19126c98ddb8dd9638",
     "151cf655072fbace4e88c9350a77b8c0",
     "1b88eeb15bba342dd2a918d78426d7e0",
     "1bc0d959b80cbc91e147177baf0052b7",
     "1c0ff75fe7407d475740f961982b2fa9",
+    "1c21076d5d4790f9b9903d37b032fbc7",
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
@@ -253,6 +344,7 @@
     "2cec36e63f1bab3a67a046bd43ae828c",
     "2e07e243b984d849c71637d52b217a44",
     "2ed416e024bb6d1458230288bb3b2970",
+    "330910c0adc36dc260a63af70db6a37f",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
     "3bed7c70362686eb9d2d5f9e62174608",
@@ -268,11 +360,14 @@
     "5ac09b624cf5dc8b7a954fb81347e370",
     "5b0cf1d5dd2ddb5bcbeb7db80861e606",
     "5d33addc6e17e3e2cd61acf25db06cac",
+    "5fdeec7600251bc0c012252fead31645",
     "5fe285a8d5b6a7feafe23480ae30e7f1",
     "6205f676ff229c22cc547775cd3cf0ac",
     "624025715399fbc0dd88cc8253231ca3",
     "62e11906f4f8c6a9897db1eeb4ab3843",
+    "65a9719e4ab1c729901d9d81994ea0b5",
     "66416770fc46a3a9a0e3b4d8eef5ec20",
+    "6b38e9ef2d20210afbbbba5bfa7cdf59",
     "6bdcbad1c9070fe86d60c9fc74be6bf4",
     "6e10e7d685b651ada73138335e889cd2",
     "7157ac685410599c6a913eba11e3af20",
@@ -283,6 +378,7 @@
     "85aaad1f545985d616a176474c51cca3",
     "8619afb51e2bd730216305a67cabb7c1",
     "86f4f4a505f64f25c7e12a6cf66f8e65",
+    "871e2e9ff67690b6c2e33e9f5d005cfb",
     "8b2f89824707b9e1b2be95811509b744",
     "8e13d4db74b10bde29286c1c65f14670",
     "8e1746a8be13228d01fa8916a1e5cde2",
@@ -291,6 +387,7 @@
     "968bc39ede9d513971f426cfe16b67cc",
     "9bbbbc6755b194b1ff3d34ad532410e0",
     "a037e551076763e9ddcaae3701445305",
+    "a3cc6bccd851c82fe7c0df7dc4a5a403",
     "a409049154a5ce4f406e1da48f2be0eb",
     "a648523e72a5d2d002c24166427046de",
     "a6e877c241158030d2f1e586803c8030",
@@ -302,10 +399,15 @@
     "b0c98d23ea0215cbe39db488bab666e4",
     "b21df575488597aac00d47f2ff5504ed",
     "b61c3097ccf9ea81e06850b26992f4a2",
+    "b6578f1132e8aebb10e11ee395830992",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
+    "bd6c72d4d2e06bf5f31c6ddc4cc6c697",
+    "bfafe71a536b8321898b60ed22c678f0",
     "c2a7c33c83425e398d262b40b5d53c23",
     "c549d322714748d6cf99c3d55c519db6",
+    "c8b3f07d436c5e6d0ce9e1e94344514a",
+    "c988460ee1ee805dd70f001d44fb3ad9",
     "cc11b0d3de7eaa5fa539f82364870ace",
     "cfd5045beeb97bd2f5f27683cc56c53b",
     "d1ccb81fc7783a6c41fcbf9fba5cb350",
@@ -321,6 +423,7 @@
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
     "e84d52017bf35d4e46f4500593ad2078",
+    "e9bc902d4bd920bd021c2581eed9b746",
     "eba895c5c0f070022444eedd1d7618a5",
     "ed7f2f746dab1f1fcf43dc7b3b73f5fd",
     "f248dd527ba9d1b7363b8cbaa5ec04eb",
@@ -536,7 +639,9 @@
     "kailera": [],
     "kardigan": [],
     "kiniksapharmaceuticals": [],
-    "kuraoncology": [],
+    "kuraoncology": [
+      "6278464004"
+    ],
     "kymeratherapeutics": [
       "7726507003",
       "7784135003",
@@ -638,7 +743,10 @@
       "8747499002",
       "8770523002",
       "8827871002",
-      "8924054002"
+      "8924054002",
+      "8970054002",
+      "8970551002",
+      "8970568002"
     ],
     "serif": [],
     "simtrabps": [],
@@ -651,8 +759,13 @@
       "3743990017200644",
       "3743990017202666"
     ],
-    "sr:BicycleTherapeutics": [],
-    "sr:Ergomed": [],
+    "sr:BicycleTherapeutics": [
+      "744000165097359"
+    ],
+    "sr:Ergomed": [
+      "744000165090908",
+      "744000165091279"
+    ],
     "sr:Eurofins": [
       "744000164361102",
       "744000164371239",
