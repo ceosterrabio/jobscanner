@@ -208,21 +208,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "47020571225",
-  "digests": {
-    "47038591419": {
-      "boards": 208,
-      "checked": "2026-12-03T04:53:56.028595+00:00",
-      "jobs": [],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "47038591419",
+  "digests": {},
   "identities": [
     "01cd76fd1cdb967dad7af30be4690f8d",
     "0258d880bf5f4a103be6311d5f0dfe61",
