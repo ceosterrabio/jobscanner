@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T17:43:12.537405+00:00",
+  "checked": "2026-12-03T19:28:22.356038+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -173,54 +173,15 @@
     "roivantsciences": {},
     "schonfeld": {},
     "schrdinger": {},
-    "sendabiosciences": {
-      "8970054002": [
-        "[Biotech] Research Associate II, Drug Substance Process Development ",
-        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970054002",
-        "2026-12-03T11:49:46-05:00"
-      ],
-      "8970551002": [
-        "[Biotech] Scientist II, Drug Product Process Development ",
-        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970551002",
-        "2026-12-03T11:50:03-05:00"
-      ],
-      "8970568002": [
-        "[Biotech] Sr. Scientist, Drug Substance Process Development ",
-        "Cambridge, MA (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970568002",
-        "2026-12-03T11:50:19-05:00"
-      ]
-    },
+    "sendabiosciences": {},
     "serif": {},
     "simtrabps": {},
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
     "sr:AbbVie": {},
-    "sr:BicycleTherapeutics": {
-      "744000165097359": [
-        "[Biotech] Senior Clinical Trial Associate",
-        "Lexington, MA, United States (14.4 road mi from Boston, 12.3 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/BicycleTherapeutics/744000165097359",
-        "2026-12-03T17:24:31.190Z"
-      ]
-    },
-    "sr:Ergomed": {
-      "744000165090908": [
-        "[Biotech] Senior Clinical Research Associate (Pediatrics experience required) ",
-        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Ergomed/744000165090908",
-        "2026-12-03T16:49:40.921Z"
-      ],
-      "744000165091279": [
-        "[Biotech] Senior Clinical Research Associate (Pediatrics experience required) ",
-        "New York, NY, United States (0.0 road mi from NYC, 0.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Ergomed/744000165091279",
-        "2026-12-03T16:51:46.762Z"
-      ]
-    },
+    "sr:BicycleTherapeutics": {},
+    "sr:Ergomed": {},
     "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
@@ -255,7 +216,20 @@
     "worldquant": {}
   },
   "delivered": "47165577394",
-  "digests": {},
+  "digests": {
+    "47185347418": {
+      "boards": 208,
+      "checked": "2026-12-03T19:28:22.356038+00:00",
+      "jobs": [],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
