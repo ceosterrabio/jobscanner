@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T09:59:36.918849+00:00",
+  "checked": "2026-12-04T19:02:33.627473+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -72,7 +72,14 @@
     "dynotherapeutics": {},
     "eclinicalsolutions": {},
     "eikontherapeutics": {},
-    "elevatebio": {},
+    "elevatebio": {
+      "6279946004": [
+        "[Biotech] Scientist II, Process Development",
+        "Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+        "https://elevate.bio/about/jobs/6279946004?gh_jid=6279946004",
+        "2026-12-04T13:07:04-05:00"
+      ]
+    },
     "entradatherapeutics": {},
     "exoduspoint": {},
     "financialtechnologypartners": {},
@@ -88,7 +95,14 @@
     "gemini": {},
     "genedx": {},
     "generalatlantic": {},
-    "generatebiomedicines": {},
+    "generatebiomedicines": {
+      "4733822006": [
+        "[Biotech] Laboratory IT System Engineer\u2013 Sr. Engineer I ",
+        "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
+        "https://generatebiomedicines.com/open-positions?gh_jid=4733822006",
+        "2026-12-04T13:19:45-05:00"
+      ]
+    },
     "genetixbiotherapeutics": {},
     "genezenlabs": {},
     "genscript": {},
@@ -178,7 +192,14 @@
     "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
-    "sr:LGCGroup": {},
+    "sr:LGCGroup": {
+      "744000165308408": [
+        "[Biotech] Upstream Production Chemist I",
+        "Manchester, NH, United States (44.2 road mi from Portsmouth, 37.9 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/LGCGroup/744000165308408",
+        "2026-12-04T18:21:06.340Z"
+      ]
+    },
     "sr:M3USA": {},
     "sr:PSICRO": {},
     "sr:Sobi": {},
@@ -209,7 +230,42 @@
     "worldquant": {}
   },
   "delivered": "47311662312",
-  "digests": {},
+  "digests": {
+    "47404077415": {
+      "boards": 208,
+      "checked": "2026-12-04T19:02:33.627473+00:00",
+      "jobs": [
+        [
+          "ElevateBio",
+          "[Biotech] Scientist II, Process Development",
+          "Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+          "https://elevate.bio/about/jobs/6279946004?gh_jid=6279946004",
+          "2026-12-04T13:07:04-05:00"
+        ],
+        [
+          "Generate Biomedicines",
+          "[Biotech] Laboratory IT System Engineer\u2013 Sr. Engineer I ",
+          "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
+          "https://generatebiomedicines.com/open-positions?gh_jid=4733822006",
+          "2026-12-04T13:19:45-05:00"
+        ],
+        [
+          "LGC Group",
+          "[Biotech] Upstream Production Chemist I",
+          "Manchester, NH, United States (44.2 road mi from Portsmouth, 37.9 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/LGCGroup/744000165308408",
+          "2026-12-04T18:21:06.340Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -234,12 +290,14 @@
     "2c0eefbcf28888106f73cc8535fa8933",
     "2cec36e63f1bab3a67a046bd43ae828c",
     "2e07e243b984d849c71637d52b217a44",
+    "2e2934347773db88732b028ba16ec622",
     "2ed416e024bb6d1458230288bb3b2970",
     "330910c0adc36dc260a63af70db6a37f",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
     "3bed7c70362686eb9d2d5f9e62174608",
     "3c53a5c041598affcb17da1bd2bfb37d",
+    "3fc2a3f22cfd4c24a465d1a30ca076a5",
     "436368a2b36336c4516a01adce0a3c9c",
     "463f03085b6dc877f51022a1cea97952",
     "466ba92437436b32dee5770bc29478a9",
@@ -270,6 +328,7 @@
     "8619afb51e2bd730216305a67cabb7c1",
     "86f4f4a505f64f25c7e12a6cf66f8e65",
     "871e2e9ff67690b6c2e33e9f5d005cfb",
+    "87ee9813b3c9e4671690472cf11694cb",
     "8b2f89824707b9e1b2be95811509b744",
     "8e13d4db74b10bde29286c1c65f14670",
     "8e1746a8be13228d01fa8916a1e5cde2",
@@ -282,6 +341,7 @@
     "a409049154a5ce4f406e1da48f2be0eb",
     "a648523e72a5d2d002c24166427046de",
     "a6e877c241158030d2f1e586803c8030",
+    "a8829d121bae9b96e4f8e767fa979701",
     "ac40ea012f45e07b61102c3c3c91e893",
     "adf44be7848e6e01d84830913bc8f8c5",
     "ae315e5515004fdc85df8c0f9104c5a1",
@@ -302,6 +362,7 @@
     "cc11b0d3de7eaa5fa539f82364870ace",
     "cfd5045beeb97bd2f5f27683cc56c53b",
     "d1ccb81fc7783a6c41fcbf9fba5cb350",
+    "d40a10fce4105d7a44a2d9bc8d621d07",
     "d4d90cd26d8f0cfa84251cf53ca06bd2",
     "d5fb4104e2558af93bc7e3cedef01c78",
     "d6015340c2f7c55b76cdeced667c84c7",
@@ -315,6 +376,7 @@
     "e6590dcadb95b3870852ce920247ca64",
     "e84d52017bf35d4e46f4500593ad2078",
     "e9bc902d4bd920bd021c2581eed9b746",
+    "eb8632db6f10b96de6c0e73d81c2195f",
     "eba895c5c0f070022444eedd1d7618a5",
     "ed7f2f746dab1f1fcf43dc7b3b73f5fd",
     "f248dd527ba9d1b7363b8cbaa5ec04eb",
@@ -416,7 +478,9 @@
     "eikontherapeutics": [
       "5308917007"
     ],
-    "elevatebio": [],
+    "elevatebio": [
+      "6279946004"
+    ],
     "entradatherapeutics": [],
     "exoduspoint": [],
     "financialtechnologypartners": [
@@ -480,7 +544,8 @@
     "genedx": [],
     "generalatlantic": [],
     "generatebiomedicines": [
-      "4733150006"
+      "4733150006",
+      "4733822006"
     ],
     "genetixbiotherapeutics": [],
     "genezenlabs": [
@@ -674,7 +739,9 @@
       "744000164332179",
       "744000164648869"
     ],
-    "sr:LGCGroup": [],
+    "sr:LGCGroup": [
+      "744000165308408"
+    ],
     "sr:M3USA": [],
     "sr:PSICRO": [],
     "sr:Sobi": [
