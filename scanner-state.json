@@ -229,43 +229,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "47311662312",
-  "digests": {
-    "47404077415": {
-      "boards": 208,
-      "checked": "2026-12-04T19:02:33.627473+00:00",
-      "jobs": [
-        [
-          "ElevateBio",
-          "[Biotech] Scientist II, Process Development",
-          "Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
-          "https://elevate.bio/about/jobs/6279946004?gh_jid=6279946004",
-          "2026-12-04T13:07:04-05:00"
-        ],
-        [
-          "Generate Biomedicines",
-          "[Biotech] Laboratory IT System Engineer\u2013 Sr. Engineer I ",
-          "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
-          "https://generatebiomedicines.com/open-positions?gh_jid=4733822006",
-          "2026-12-04T13:19:45-05:00"
-        ],
-        [
-          "LGC Group",
-          "[Biotech] Upstream Production Chemist I",
-          "Manchester, NH, United States (44.2 road mi from Portsmouth, 37.9 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/LGCGroup/744000165308408",
-          "2026-12-04T18:21:06.340Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "47404077415",
+  "digests": {},
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
