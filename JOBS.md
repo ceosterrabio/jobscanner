@@ -1,6 +1,6 @@
 # Fresh job matches
 
-Checked Dec 04, 02:02 PM EST. Includes verified postings from the preceding two hours.
+Checked Dec 04, 08:47 PM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
@@ -10,14 +10,10 @@ Checked Dec 04, 02:02 PM EST. Includes verified postings from the preceding two 
 * LinkedIn incomplete. Some listings may be missing.
 * BioSpace incomplete. Some listings may be missing.
 
-## ElevateBio
+## Axsome Therapeutics
 
-* \[Biotech\] Scientist II, Process Development — Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph) · posted Dec 04, 01:07 PM EST · <https://elevate.bio/about/jobs/6279946004?gh_jid=6279946004>
+* \[Biotech\] Specialty Account Manager, AUVELITY (Plymouth, MA) — Plymouth, MA (23.4 road mi from East Taunton, 20.0 min at 70 mph) · posted Dec 04, 06:47 PM EST · <https://job-boards.greenhouse.io/axsometherapeutics/jobs/6278090004>
 
-## Generate Biomedicines
+## Oruka Therapeutics
 
-* \[Biotech\] Laboratory IT System Engineer– Sr. Engineer I — Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph) · posted Dec 04, 01:19 PM EST · <https://generatebiomedicines.com/open-positions?gh_jid=4733822006>
-
-## LGC Group
-
-* \[Biotech\] Upstream Production Chemist I — Manchester, NH, United States (44.2 road mi from Portsmouth, 37.9 min at 70 mph) · posted Dec 04, 01:21 PM EST · <https://jobs.smartrecruiters.com/LGCGroup/744000165308408>
+* \[Biotech\] Manager/Sr. Manager Quality Control — Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph) · posted Dec 04, 07:27 PM EST · <https://job-boards.greenhouse.io/oruka/jobs/5503236008>

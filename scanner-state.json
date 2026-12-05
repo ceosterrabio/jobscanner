@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T19:02:33.627473+00:00",
+  "checked": "2026-12-05T01:47:33.258434+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -32,7 +32,14 @@
     "audaxprivatedebt": {},
     "axogen": {},
     "axq": {},
-    "axsometherapeutics": {},
+    "axsometherapeutics": {
+      "6278090004": [
+        "[Biotech] Specialty Account Manager, AUVELITY (Plymouth, MA)",
+        "Plymouth, MA (23.4 road mi from East Taunton, 20.0 min at 70 mph)",
+        "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6278090004",
+        "2026-12-04T18:47:46-05:00"
+      ]
+    },
     "azuritypharmaceuticals": {},
     "baroncapital": {},
     "beaconbiosignals": {},
@@ -72,14 +79,7 @@
     "dynotherapeutics": {},
     "eclinicalsolutions": {},
     "eikontherapeutics": {},
-    "elevatebio": {
-      "6279946004": [
-        "[Biotech] Scientist II, Process Development",
-        "Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
-        "https://elevate.bio/about/jobs/6279946004?gh_jid=6279946004",
-        "2026-12-04T13:07:04-05:00"
-      ]
-    },
+    "elevatebio": {},
     "entradatherapeutics": {},
     "exoduspoint": {},
     "financialtechnologypartners": {},
@@ -95,14 +95,7 @@
     "gemini": {},
     "genedx": {},
     "generalatlantic": {},
-    "generatebiomedicines": {
-      "4733822006": [
-        "[Biotech] Laboratory IT System Engineer\u2013 Sr. Engineer I ",
-        "Somerville, MA (3.7 road mi from Boston, 3.2 min at 70 mph)",
-        "https://generatebiomedicines.com/open-positions?gh_jid=4733822006",
-        "2026-12-04T13:19:45-05:00"
-      ]
-    },
+    "generatebiomedicines": {},
     "genetixbiotherapeutics": {},
     "genezenlabs": {},
     "genscript": {},
@@ -154,7 +147,14 @@
     "oncap": {},
     "opportunities": {},
     "optoinvest": {},
-    "oruka": {},
+    "oruka": {
+      "5503236008": [
+        "[Biotech] Manager/Sr. Manager Quality Control",
+        "Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+        "https://job-boards.greenhouse.io/oruka/jobs/5503236008",
+        "2026-12-04T19:27:38-05:00"
+      ]
+    },
     "pagaya": {},
     "pantheonpublic": {},
     "paratekpharmaceuticals": {},
@@ -192,14 +192,7 @@
     "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
-    "sr:LGCGroup": {
-      "744000165308408": [
-        "[Biotech] Upstream Production Chemist I",
-        "Manchester, NH, United States (44.2 road mi from Portsmouth, 37.9 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/LGCGroup/744000165308408",
-        "2026-12-04T18:21:06.340Z"
-      ]
-    },
+    "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
     "sr:Sobi": {},
@@ -230,7 +223,35 @@
     "worldquant": {}
   },
   "delivered": "47404077415",
-  "digests": {},
+  "digests": {
+    "47463581862": {
+      "boards": 208,
+      "checked": "2026-12-05T01:47:33.258434+00:00",
+      "jobs": [
+        [
+          "Axsome Therapeutics",
+          "[Biotech] Specialty Account Manager, AUVELITY (Plymouth, MA)",
+          "Plymouth, MA (23.4 road mi from East Taunton, 20.0 min at 70 mph)",
+          "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6278090004",
+          "2026-12-04T18:47:46-05:00"
+        ],
+        [
+          "Oruka Therapeutics",
+          "[Biotech] Manager/Sr. Manager Quality Control",
+          "Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+          "https://job-boards.greenhouse.io/oruka/jobs/5503236008",
+          "2026-12-04T19:27:38-05:00"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -241,6 +262,7 @@
     "080642826bb212e0cce1f371eddee9cb",
     "09838c050f127b3fc29a6f21977a7b96",
     "09b826a4aee4171db86b6703e6984498",
+    "0cbf7c108deb5fab8301bb8d19d5435e",
     "0d51668b57ca41c1b3473971259ff514",
     "126111755994fa19126c98ddb8dd9638",
     "151cf655072fbace4e88c9350a77b8c0",
@@ -269,6 +291,7 @@
     "471fdfca8ffaf6619eb5b79eb76f011e",
     "485b7a464f44dc5c2ba07c360d399580",
     "4a43dc26c2817eac24a330399e5c73dc",
+    "4cc5672091a832b3bc8f2335c7c77848",
     "4cf7a7a36a32c51405120d895946d625",
     "4fe21c4a610a9a1306418a7a752317ef",
     "5ac09b624cf5dc8b7a954fb81347e370",
@@ -289,6 +312,8 @@
     "7b7ca0f29f5db25dcad7a7e15b0c8069",
     "7c0e767b26f7ab3faf0f1232c151914a",
     "7f48d4209293e129ae02ca06de6b2602",
+    "80ace5bd0cea57aff54751ab0ec8375e",
+    "84c0a5c71b8372325d6323b182b903e7",
     "85aaad1f545985d616a176474c51cca3",
     "8619afb51e2bd730216305a67cabb7c1",
     "86f4f4a505f64f25c7e12a6cf66f8e65",
@@ -392,7 +417,9 @@
     "audaxprivatedebt": [],
     "axogen": [],
     "axq": [],
-    "axsometherapeutics": [],
+    "axsometherapeutics": [
+      "6278090004"
+    ],
     "azuritypharmaceuticals": [],
     "baroncapital": [],
     "beaconbiosignals": [],
@@ -600,7 +627,8 @@
     "opportunities": [],
     "optoinvest": [],
     "oruka": [
-      "5496262008"
+      "5496262008",
+      "5503236008"
     ],
     "pagaya": [],
     "pantheonpublic": [],
