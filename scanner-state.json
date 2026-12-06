@@ -216,29 +216,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "47630055864",
-  "digests": {
-    "47681638367": {
-      "boards": 209,
-      "checked": "2026-12-06T17:51:25.743222+00:00",
-      "jobs": [
-        [
-          "Eurofins",
-          "[Biotech] Senior Analytical Scientist \u2013 Chromatography & Separations",
-          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000165542449",
-          "2026-12-06T16:43:45.554Z"
-        ]
-      ],
-      "missed": [
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "47681638367",
+  "digests": {},
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
