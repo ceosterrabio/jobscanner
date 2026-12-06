@@ -1,6 +1,6 @@
 # Fresh job matches
 
-Checked Dec 05, 01:58 PM EST. Includes verified postings from the preceding two hours.
+Checked Dec 05, 07:57 PM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
