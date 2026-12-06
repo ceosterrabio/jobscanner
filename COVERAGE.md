@@ -1,6 +1,6 @@
 # Monitored employers
 
-204 configured direct employer feeds. This is not an exhaustive list of companies in the region. Of these, 110 are finance feeds across 106 distinct configured employer labels; some firms have separate campus boards.
+205 configured direct employer feeds. This is not an exhaustive list of companies in the region. Of these, 110 are finance feeds across 106 distinct configured employer labels; some firms have separate campus boards.
 
 Jobs must be strictly under 91 driving miles from NYC, Boston, East Taunton MA, or Portsmouth NH. Nearby towns are included automatically when their job locations can be resolved. Company headquarters do not determine eligibility.
 
@@ -139,6 +139,7 @@ Only postings with a precise publication timestamp within two hours can enter re
 | Lonza | Biotech / pharma / related life sciences | [Careers](https://lonza.wd3.myworkdayjobs.com/en-US/Lonza_Careers) |
 | M3USA | Biotech / pharma / related life sciences | [Careers](https://jobs.smartrecruiters.com/M3USA) |
 | Man Group | Finance | [Careers](https://job-boards.greenhouse.io/mangroup) |
+| MapLight Therapeutics | Biotech / pharma / related life sciences | [Careers](https://job-boards.greenhouse.io/maplighttherapeutics) |
 | Marshall Wace | Finance | [Careers](https://job-boards.greenhouse.io/doc) |
 | Marshall Wace | Finance | [Careers](https://job-boards.greenhouse.io/mw-tech-grad) |
 | Marshall Wace | Finance | [Careers](https://job-boards.greenhouse.io/mwinternshipprogram) |
