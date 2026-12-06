@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T08:51:51.426724+00:00",
+  "checked": "2026-12-06T17:51:25.743222+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -176,7 +176,14 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000165542449": [
+        "[Biotech] Senior Analytical Scientist \u2013 Chromatography & Separations",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000165542449",
+        "2026-12-06T16:43:45.554Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -210,7 +217,28 @@
     "worldquant": {}
   },
   "delivered": "47630055864",
-  "digests": {},
+  "digests": {
+    "47681638367": {
+      "boards": 209,
+      "checked": "2026-12-06T17:51:25.743222+00:00",
+      "jobs": [
+        [
+          "Eurofins",
+          "[Biotech] Senior Analytical Scientist \u2013 Chromatography & Separations",
+          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000165542449",
+          "2026-12-06T16:43:45.554Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -269,6 +297,7 @@
     "7157ac685410599c6a913eba11e3af20",
     "7725304afd5ce81b86e0df0c0c2faa6f",
     "7b7ca0f29f5db25dcad7a7e15b0c8069",
+    "7b8db3cdf92789278463932cc2d936e4",
     "7c0e767b26f7ab3faf0f1232c151914a",
     "7f48d4209293e129ae02ca06de6b2602",
     "80ace5bd0cea57aff54751ab0ec8375e",
@@ -300,6 +329,7 @@
     "b21df575488597aac00d47f2ff5504ed",
     "b61c3097ccf9ea81e06850b26992f4a2",
     "b6578f1132e8aebb10e11ee395830992",
+    "b675f3ed0c7098c33bed51aecc176dff",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
     "bd6c72d4d2e06bf5f31c6ddc4cc6c697",
@@ -684,7 +714,8 @@
       "744000164850749",
       "744000164857234",
       "744000165047693",
-      "744000165075409"
+      "744000165075409",
+      "744000165542449"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
