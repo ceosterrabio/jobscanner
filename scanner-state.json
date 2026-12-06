@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T00:57:52.731036+00:00",
+  "checked": "2026-12-06T08:51:51.426724+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -126,6 +126,7 @@
     "lilasciences": {},
     "liontree": {},
     "mangroup": {},
+    "maplighttherapeutics": {},
     "mercury": {},
     "metropolitancommercialbank": {},
     "miraibio": {},
@@ -209,7 +210,20 @@
     "worldquant": {}
   },
   "delivered": "47590559272",
-  "digests": {},
+  "digests": {
+    "47630055864": {
+      "boards": 209,
+      "checked": "2026-12-06T08:51:51.426724+00:00",
+      "jobs": [],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -567,6 +581,7 @@
     "liontree": [],
     "lonza-workday": [],
     "mangroup": [],
+    "maplighttherapeutics": [],
     "mercury": [],
     "metropolitancommercialbank": [],
     "miraibio": [],
