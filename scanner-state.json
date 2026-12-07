@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T08:06:01.698433+00:00",
+  "checked": "2026-12-07T21:51:56.517895+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -77,7 +77,14 @@
     "exoduspoint": {},
     "financialtechnologypartners": {},
     "fiveringsllc": {},
-    "flagshippioneeringinc": {},
+    "flagshippioneeringinc": {
+      "8974116002": [
+        "[Biotech] Scientist I/II, Computational Biology",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8974116002?gh_jid=8974116002",
+        "2026-12-07T15:11:05-05:00"
+      ]
+    },
     "flowtraders": {},
     "focusfinancialpartners": {},
     "forafinancial": {},
@@ -173,12 +180,26 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {},
+    "sr:AbbVie": {
+      "3743990017291286": [
+        "[Biotech] Senior Manager, Clinical Trials Strategy & Submissions - Hybrid",
+        "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017291286",
+        "2026-12-07T21:03:04.216Z"
+      ]
+    },
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
     "sr:Eurofins": {},
     "sr:Experian": {},
-    "sr:Intuitive": {},
+    "sr:Intuitive": {
+      "744000165836717": [
+        "[Biotech] Clinical Sales Representative - Melville, NY",
+        "Melville, NY, United States (35.8 road mi from NYC, 30.7 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Intuitive/744000165836717",
+        "2026-12-07T20:33:01.398Z"
+      ]
+    },
     "sr:LGCGroup": {},
     "sr:M3USA": {},
     "sr:PSICRO": {},
@@ -210,7 +231,42 @@
     "worldquant": {}
   },
   "delivered": "47777271252",
-  "digests": {},
+  "digests": {
+    "47927658477": {
+      "boards": 209,
+      "checked": "2026-12-07T21:51:56.517895+00:00",
+      "jobs": [
+        [
+          "Flagship Pioneering",
+          "[Biotech] Scientist I/II, Computational Biology",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8974116002?gh_jid=8974116002",
+          "2026-12-07T15:11:05-05:00"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] Senior Manager, Clinical Trials Strategy & Submissions - Hybrid",
+          "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017291286",
+          "2026-12-07T21:03:04.216Z"
+        ],
+        [
+          "Intuitive",
+          "[Biotech] Clinical Sales Representative - Melville, NY",
+          "Melville, NY, United States (35.8 road mi from NYC, 30.7 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Intuitive/744000165836717",
+          "2026-12-07T20:33:01.398Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -225,6 +281,8 @@
     "0d51668b57ca41c1b3473971259ff514",
     "126111755994fa19126c98ddb8dd9638",
     "151cf655072fbace4e88c9350a77b8c0",
+    "156f2dc56016d13bd9dcf33bbcb90994",
+    "15e57669c979ccf6d03827d123ee466d",
     "1b88eeb15bba342dd2a918d78426d7e0",
     "1bc0d959b80cbc91e147177baf0052b7",
     "1c0ff75fe7407d475740f961982b2fa9",
@@ -239,6 +297,7 @@
     "2e2934347773db88732b028ba16ec622",
     "2ed416e024bb6d1458230288bb3b2970",
     "330910c0adc36dc260a63af70db6a37f",
+    "3422b164106c396d95b8a4f9c6c4cf57",
     "37580ae0366b92f7233304e719d3860b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
     "3bed7c70362686eb9d2d5f9e62174608",
@@ -253,6 +312,7 @@
     "4cc5672091a832b3bc8f2335c7c77848",
     "4cf7a7a36a32c51405120d895946d625",
     "4fe21c4a610a9a1306418a7a752317ef",
+    "506d3c3e2a8e76db4e87c7d5b9893235",
     "5ac09b624cf5dc8b7a954fb81347e370",
     "5b0cf1d5dd2ddb5bcbeb7db80861e606",
     "5d33addc6e17e3e2cd61acf25db06cac",
@@ -266,6 +326,7 @@
     "6b38e9ef2d20210afbbbba5bfa7cdf59",
     "6bdcbad1c9070fe86d60c9fc74be6bf4",
     "6e10e7d685b651ada73138335e889cd2",
+    "6ec980ab47204911af1f78151f5a1c78",
     "7157ac685410599c6a913eba11e3af20",
     "7725304afd5ce81b86e0df0c0c2faa6f",
     "7b7ca0f29f5db25dcad7a7e15b0c8069",
@@ -309,6 +370,7 @@
     "c2a7c33c83425e398d262b40b5d53c23",
     "c549d322714748d6cf99c3d55c519db6",
     "c8b3f07d436c5e6d0ce9e1e94344514a",
+    "c902f5566e6d01c60956a41d86d760b8",
     "c988460ee1ee805dd70f001d44fb3ad9",
     "cc11b0d3de7eaa5fa539f82364870ace",
     "cfd5045beeb97bd2f5f27683cc56c53b",
@@ -480,7 +542,8 @@
       "8961952002",
       "8962331002",
       "8965115002",
-      "8968381002"
+      "8968381002",
+      "8974116002"
     ],
     "flowtraders": [],
     "focusfinancialpartners": [],
@@ -668,7 +731,8 @@
       "3743990017138426",
       "3743990017186572",
       "3743990017200644",
-      "3743990017202666"
+      "3743990017202666",
+      "3743990017291286"
     ],
     "sr:BicycleTherapeutics": [
       "744000165097359"
@@ -693,7 +757,8 @@
     "sr:Intuitive": [
       "744000164331564",
       "744000164332179",
-      "744000164648869"
+      "744000164648869",
+      "744000165836717"
     ],
     "sr:LGCGroup": [
       "744000165308408"
