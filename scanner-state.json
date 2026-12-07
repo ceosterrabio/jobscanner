@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T17:51:25.743222+00:00",
+  "checked": "2026-12-07T00:12:18.840035+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -176,14 +176,7 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000165542449": [
-        "[Biotech] Senior Analytical Scientist \u2013 Chromatography & Separations",
-        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000165542449",
-        "2026-12-06T16:43:45.554Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -217,7 +210,20 @@
     "worldquant": {}
   },
   "delivered": "47681638367",
-  "digests": {},
+  "digests": {
+    "47720818909": {
+      "boards": 209,
+      "checked": "2026-12-07T00:12:18.840035+00:00",
+      "jobs": [],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
