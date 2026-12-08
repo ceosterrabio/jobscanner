@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T07:41:08.765639+00:00",
+  "checked": "2026-12-08T19:47:42.667648+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -173,10 +173,30 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {},
+    "sr:AbbVie": {
+      "3743990017315486": [
+        "[Biotech] QC Technician II",
+        "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017315486",
+        "2026-12-08T17:55:44.613Z"
+      ],
+      "3743990017318707": [
+        "[Biotech] Senior Research Statistician - Oncology (Hybrid)",
+        "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017318707",
+        "2026-12-08T19:32:39.613Z"
+      ]
+    },
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000166039079": [
+        "[Biotech] Laboratory Technician l",
+        "North Kingstown, RI, United States (44.5 road mi from East Taunton, 38.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000166039079",
+        "2026-12-08T17:53:58.684Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -210,7 +230,42 @@
     "worldquant": {}
   },
   "delivered": "48012749167",
-  "digests": {},
+  "digests": {
+    "48146227714": {
+      "boards": 209,
+      "checked": "2026-12-08T19:47:42.667648+00:00",
+      "jobs": [
+        [
+          "AbbVie",
+          "[Biotech] Senior Research Statistician - Oncology (Hybrid)",
+          "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017318707",
+          "2026-12-08T19:32:39.613Z"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] QC Technician II",
+          "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017315486",
+          "2026-12-08T17:55:44.613Z"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Laboratory Technician l",
+          "North Kingstown, RI, United States (44.5 road mi from East Taunton, 38.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000166039079",
+          "2026-12-08T17:53:58.684Z"
+        ]
+      ],
+      "missed": [
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -221,12 +276,14 @@
     "080642826bb212e0cce1f371eddee9cb",
     "09838c050f127b3fc29a6f21977a7b96",
     "09b826a4aee4171db86b6703e6984498",
+    "0a161109d3ee4fb844c79a69f59b1cfa",
     "0cbf7c108deb5fab8301bb8d19d5435e",
     "0d51668b57ca41c1b3473971259ff514",
     "126111755994fa19126c98ddb8dd9638",
     "151cf655072fbace4e88c9350a77b8c0",
     "156f2dc56016d13bd9dcf33bbcb90994",
     "15e57669c979ccf6d03827d123ee466d",
+    "1b02476577596ffba6da74c9c81af88f",
     "1b88eeb15bba342dd2a918d78426d7e0",
     "1bc0d959b80cbc91e147177baf0052b7",
     "1c0ff75fe7407d475740f961982b2fa9",
@@ -251,6 +308,7 @@
     "463f03085b6dc877f51022a1cea97952",
     "466ba92437436b32dee5770bc29478a9",
     "471fdfca8ffaf6619eb5b79eb76f011e",
+    "47b841eb4b236c0b0027ffc5b2259f65",
     "485b7a464f44dc5c2ba07c360d399580",
     "4a43dc26c2817eac24a330399e5c73dc",
     "4cc5672091a832b3bc8f2335c7c77848",
@@ -259,6 +317,7 @@
     "506d3c3e2a8e76db4e87c7d5b9893235",
     "5ac09b624cf5dc8b7a954fb81347e370",
     "5b0cf1d5dd2ddb5bcbeb7db80861e606",
+    "5c84102a1a6867fd46101f1915770a10",
     "5d33addc6e17e3e2cd61acf25db06cac",
     "5fdeec7600251bc0c012252fead31645",
     "5fe285a8d5b6a7feafe23480ae30e7f1",
@@ -272,6 +331,7 @@
     "6e10e7d685b651ada73138335e889cd2",
     "6ec980ab47204911af1f78151f5a1c78",
     "7157ac685410599c6a913eba11e3af20",
+    "75ac93eeeea2c7b50cc2c524c9761a00",
     "7725304afd5ce81b86e0df0c0c2faa6f",
     "7b7ca0f29f5db25dcad7a7e15b0c8069",
     "7b8db3cdf92789278463932cc2d936e4",
@@ -298,6 +358,7 @@
     "a6e877c241158030d2f1e586803c8030",
     "a8829d121bae9b96e4f8e767fa979701",
     "ac40ea012f45e07b61102c3c3c91e893",
+    "ad369bf9bb72c09a4445c90ffb474259",
     "adf44be7848e6e01d84830913bc8f8c5",
     "ae315e5515004fdc85df8c0f9104c5a1",
     "b05a4b7cbc2d83fe0226dd914b0854dc",
@@ -676,7 +737,9 @@
       "3743990017186572",
       "3743990017200644",
       "3743990017202666",
-      "3743990017291286"
+      "3743990017291286",
+      "3743990017315486",
+      "3743990017318707"
     ],
     "sr:BicycleTherapeutics": [
       "744000165097359"
@@ -695,7 +758,8 @@
       "744000164857234",
       "744000165047693",
       "744000165075409",
-      "744000165542449"
+      "744000165542449",
+      "744000166039079"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
