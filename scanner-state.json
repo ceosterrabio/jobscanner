@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T19:47:42.667648+00:00",
+  "checked": "2026-12-09T04:46:54.011623+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -113,7 +113,6 @@
     "iterativehealth": {},
     "jadebiosciences": {},
     "janestreet": {},
-    "jpmorgan-chase": {},
     "jumptrading": {},
     "kailera": {},
     "kardigan": {},
@@ -173,30 +172,10 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {
-      "3743990017315486": [
-        "[Biotech] QC Technician II",
-        "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/AbbVie/3743990017315486",
-        "2026-12-08T17:55:44.613Z"
-      ],
-      "3743990017318707": [
-        "[Biotech] Senior Research Statistician - Oncology (Hybrid)",
-        "Florham Park, NJ, United States (30.3 road mi from NYC, 26.0 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/AbbVie/3743990017318707",
-        "2026-12-08T19:32:39.613Z"
-      ]
-    },
+    "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000166039079": [
-        "[Biotech] Laboratory Technician l",
-        "North Kingstown, RI, United States (44.5 road mi from East Taunton, 38.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000166039079",
-        "2026-12-08T17:53:58.684Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -230,7 +209,22 @@
     "worldquant": {}
   },
   "delivered": "48146227714",
-  "digests": {},
+  "digests": {
+    "48231043927": {
+      "boards": 209,
+      "checked": "2026-12-09T04:46:54.011623+00:00",
+      "jobs": [],
+      "missed": [
+        "genedx",
+        "jpmorgan-chase",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -781,6 +775,8 @@
     "worldquant": []
   },
   "unavailable": [
+    "genedx",
+    "jpmorgan-chase",
     "lonza-workday",
     "Handshake",
     "Indeed",
