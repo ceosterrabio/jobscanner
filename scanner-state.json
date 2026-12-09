@@ -223,37 +223,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "48231043927",
-  "digests": {
-    "48374690046": {
-      "boards": 209,
-      "checked": "2026-12-09T18:30:46.056100+00:00",
-      "jobs": [
-        [
-          "Natera",
-          "[Biotech] Associate Clinical Oncology Specialist",
-          "Manhattan, NY (7.3 road mi from NYC, 6.3 min at 70 mph)",
-          "https://job-boards.greenhouse.io/natera/jobs/6282407004",
-          "2026-12-09T12:32:07-05:00"
-        ],
-        [
-          "Eurofins",
-          "[Biotech] Pharmaceutical Production Technician",
-          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000166276205",
-          "2026-12-09T16:54:49.917Z"
-        ]
-      ],
-      "missed": [
-        "genedx",
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "48374690046",
+  "digests": {},
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
