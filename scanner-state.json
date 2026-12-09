@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T04:46:54.011623+00:00",
+  "checked": "2026-12-09T18:30:46.056100+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -113,6 +113,7 @@
     "iterativehealth": {},
     "jadebiosciences": {},
     "janestreet": {},
+    "jpmorgan-chase": {},
     "jumptrading": {},
     "kailera": {},
     "kardigan": {},
@@ -133,7 +134,14 @@
     "mwinternshipprogram": {},
     "mwnaintern": {},
     "nasdaq": {},
-    "natera": {},
+    "natera": {
+      "6282407004": [
+        "[Biotech] Associate Clinical Oncology Specialist",
+        "Manhattan, NY (7.3 road mi from NYC, 6.3 min at 70 mph)",
+        "https://job-boards.greenhouse.io/natera/jobs/6282407004",
+        "2026-12-09T12:32:07-05:00"
+      ]
+    },
     "nationallifeinsurancecompany": {},
     "nextinsurance66": {},
     "novacredit": {},
@@ -175,7 +183,14 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000166276205": [
+        "[Biotech] Pharmaceutical Production Technician",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000166276205",
+        "2026-12-09T16:54:49.917Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -209,7 +224,36 @@
     "worldquant": {}
   },
   "delivered": "48231043927",
-  "digests": {},
+  "digests": {
+    "48374690046": {
+      "boards": 209,
+      "checked": "2026-12-09T18:30:46.056100+00:00",
+      "jobs": [
+        [
+          "Natera",
+          "[Biotech] Associate Clinical Oncology Specialist",
+          "Manhattan, NY (7.3 road mi from NYC, 6.3 min at 70 mph)",
+          "https://job-boards.greenhouse.io/natera/jobs/6282407004",
+          "2026-12-09T12:32:07-05:00"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Pharmaceutical Production Technician",
+          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000166276205",
+          "2026-12-09T16:54:49.917Z"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -244,6 +288,7 @@
     "330910c0adc36dc260a63af70db6a37f",
     "3422b164106c396d95b8a4f9c6c4cf57",
     "37580ae0366b92f7233304e719d3860b",
+    "37e1a2ae2a2405b9c7e869b0bd51c31b",
     "38c3dfa7fb3fd3306aaa815592a5e056",
     "3bed7c70362686eb9d2d5f9e62174608",
     "3c53a5c041598affcb17da1bd2bfb37d",
@@ -288,6 +333,7 @@
     "86f4f4a505f64f25c7e12a6cf66f8e65",
     "871e2e9ff67690b6c2e33e9f5d005cfb",
     "87ee9813b3c9e4671690472cf11694cb",
+    "89940aa25b6c47075ecc9346fe4f29e2",
     "8b2f89824707b9e1b2be95811509b744",
     "8e13d4db74b10bde29286c1c65f14670",
     "8e1746a8be13228d01fa8916a1e5cde2",
@@ -296,6 +342,7 @@
     "968bc39ede9d513971f426cfe16b67cc",
     "9bbbbc6755b194b1ff3d34ad532410e0",
     "a037e551076763e9ddcaae3701445305",
+    "a0ce1b15e6166906cea5f2b93b587163",
     "a3cc6bccd851c82fe7c0df7dc4a5a403",
     "a409049154a5ce4f406e1da48f2be0eb",
     "a648523e72a5d2d002c24166427046de",
@@ -321,6 +368,7 @@
     "c8b3f07d436c5e6d0ce9e1e94344514a",
     "c902f5566e6d01c60956a41d86d760b8",
     "c988460ee1ee805dd70f001d44fb3ad9",
+    "ca9b1d8e380f88546b401ed9f600e7d2",
     "cc11b0d3de7eaa5fa539f82364870ace",
     "cfd5045beeb97bd2f5f27683cc56c53b",
     "d1ccb81fc7783a6c41fcbf9fba5cb350",
@@ -592,7 +640,8 @@
     "nasdaq": [],
     "natera": [
       "6134208004",
-      "6236630004"
+      "6236630004",
+      "6282407004"
     ],
     "nationallifeinsurancecompany": [],
     "nextinsurance66": [],
@@ -703,7 +752,8 @@
       "744000165047693",
       "744000165075409",
       "744000165542449",
-      "744000166039079"
+      "744000166039079",
+      "744000166276205"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
@@ -761,7 +811,6 @@
   },
   "unavailable": [
     "genedx",
-    "jpmorgan-chase",
     "lonza-workday",
     "Handshake",
     "Indeed",
