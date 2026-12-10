@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T18:30:46.056100+00:00",
+  "checked": "2026-12-10T07:55:22.768086+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -134,14 +134,7 @@
     "mwinternshipprogram": {},
     "mwnaintern": {},
     "nasdaq": {},
-    "natera": {
-      "6282407004": [
-        "[Biotech] Associate Clinical Oncology Specialist",
-        "Manhattan, NY (7.3 road mi from NYC, 6.3 min at 70 mph)",
-        "https://job-boards.greenhouse.io/natera/jobs/6282407004",
-        "2026-12-09T12:32:07-05:00"
-      ]
-    },
+    "natera": {},
     "nationallifeinsurancecompany": {},
     "nextinsurance66": {},
     "novacredit": {},
@@ -183,14 +176,7 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000166276205": [
-        "[Biotech] Pharmaceutical Production Technician",
-        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000166276205",
-        "2026-12-09T16:54:49.917Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -224,7 +210,21 @@
     "worldquant": {}
   },
   "delivered": "48374690046",
-  "digests": {},
+  "digests": {
+    "48499836533": {
+      "boards": 209,
+      "checked": "2026-12-10T07:55:22.768086+00:00",
+      "jobs": [],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
