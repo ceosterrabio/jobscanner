@@ -1,6 +1,6 @@
 # Fresh job matches
 
-Checked Dec 10, 02:55 AM EST. Includes verified postings from the preceding two hours.
+Checked Dec 10, 08:32 PM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
@@ -10,4 +10,7 @@ Checked Dec 10, 02:55 AM EST. Includes verified postings from the preceding two 
 * Indeed incomplete. Some listings may be missing.
 * LinkedIn incomplete. Some listings may be missing.
 * BioSpace incomplete. Some listings may be missing.
-No matching openings found.
+
+## Ironwood Pharmaceuticals
+
+* \[Biotech\] Senior Manager, Quality Systems &amp; Compliance — Boston, Massachusetts, United States (0.0 road mi from Boston, 0.0 min at 70 mph) · posted Dec 10, 07:10 PM EST · <https://job-boards.greenhouse.io/ironwoodpharmaceuticals/jobs/8224084003>

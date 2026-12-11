@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T07:55:22.768086+00:00",
+  "checked": "2026-12-11T01:32:58.956825+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -108,7 +108,14 @@
     "integralmolecular": {},
     "invivyd": {},
     "iovancebiotherapeutics": {},
-    "ironwoodpharmaceuticals": {},
+    "ironwoodpharmaceuticals": {
+      "8224084003": [
+        "[Biotech] Senior Manager, Quality Systems & Compliance",
+        "Boston, Massachusetts, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://job-boards.greenhouse.io/ironwoodpharmaceuticals/jobs/8224084003",
+        "2026-12-10T19:10:00-05:00"
+      ]
+    },
     "isomorphiclabs": {},
     "iterativehealth": {},
     "jadebiosciences": {},
@@ -210,7 +217,29 @@
     "worldquant": {}
   },
   "delivered": "48499836533",
-  "digests": {},
+  "digests": {
+    "48691033577": {
+      "boards": 209,
+      "checked": "2026-12-11T01:32:58.956825+00:00",
+      "jobs": [
+        [
+          "Ironwood Pharmaceuticals",
+          "[Biotech] Senior Manager, Quality Systems & Compliance",
+          "Boston, Massachusetts, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://job-boards.greenhouse.io/ironwoodpharmaceuticals/jobs/8224084003",
+          "2026-12-10T19:10:00-05:00"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
@@ -297,6 +326,7 @@
     "8e3fbc8fad7aeb1f5db23697d8601b9e",
     "90b4b34e1f6a4dc2b990973b4b28c9c6",
     "968bc39ede9d513971f426cfe16b67cc",
+    "970ab04521e6eacb48da74e8525e2b45",
     "9bbbbc6755b194b1ff3d34ad532410e0",
     "a037e551076763e9ddcaae3701445305",
     "a0ce1b15e6166906cea5f2b93b587163",
@@ -305,6 +335,7 @@
     "a648523e72a5d2d002c24166427046de",
     "a6e877c241158030d2f1e586803c8030",
     "a8829d121bae9b96e4f8e767fa979701",
+    "ab96d7bbf9cc71153b70bd01dc2a7838",
     "ac40ea012f45e07b61102c3c3c91e893",
     "ad369bf9bb72c09a4445c90ffb474259",
     "adf44be7848e6e01d84830913bc8f8c5",
@@ -552,7 +583,9 @@
     "integralmolecular": [],
     "invivyd": [],
     "iovancebiotherapeutics": [],
-    "ironwoodpharmaceuticals": [],
+    "ironwoodpharmaceuticals": [
+      "8224084003"
+    ],
     "isomorphiclabs": [],
     "iterativehealth": [],
     "jadebiosciences": [],
