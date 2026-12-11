@@ -216,30 +216,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "48499836533",
-  "digests": {
-    "48691033577": {
-      "boards": 209,
-      "checked": "2026-12-11T01:32:58.956825+00:00",
-      "jobs": [
-        [
-          "Ironwood Pharmaceuticals",
-          "[Biotech] Senior Manager, Quality Systems & Compliance",
-          "Boston, Massachusetts, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-          "https://job-boards.greenhouse.io/ironwoodpharmaceuticals/jobs/8224084003",
-          "2026-12-10T19:10:00-05:00"
-        ]
-      ],
-      "missed": [
-        "genedx",
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "48691033577",
+  "digests": {},
   "identities": [
     "01939ecb694319f12d2d98cde7b73b87",
     "01cd76fd1cdb967dad7af30be4690f8d",
