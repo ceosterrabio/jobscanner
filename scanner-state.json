@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T05:04:30.538297+00:00",
+  "checked": "2026-12-14T22:35:42.732369+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -176,7 +176,14 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000167040539": [
+        "[Biotech] Sample Receiving Technician M-F 12pm-9pm, Environment Testing, New Hampshire",
+        "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000167040539",
+        "2026-12-14T21:39:35.115Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -210,7 +217,29 @@
     "worldquant": {}
   },
   "delivered": "49216693947",
-  "digests": {},
+  "digests": {
+    "49410297207": {
+      "boards": 209,
+      "checked": "2026-12-14T22:35:42.732369+00:00",
+      "jobs": [
+        [
+          "Eurofins",
+          "[Biotech] Sample Receiving Technician M-F 12pm-9pm, Environment Testing, New Hampshire",
+          "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000167040539",
+          "2026-12-14T21:39:35.115Z"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -220,6 +249,7 @@
     "05eeed71270d6f08839d60d3c6a5b3d1",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "080642826bb212e0cce1f371eddee9cb",
+    "085831720d45e9f6d2292fa7b9be2bf7",
     "09838c050f127b3fc29a6f21977a7b96",
     "09b826a4aee4171db86b6703e6984498",
     "0a161109d3ee4fb844c79a69f59b1cfa",
@@ -347,6 +377,7 @@
     "dc54fbb192aa4b89d889997c0e4345ef",
     "df1314e8688a5bf2b16382b90ef7b99d",
     "dfdfb5c5cdb3a67d661e22cacc290a3b",
+    "e20535198dc4d563ae03bd7ca8f479c0",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
     "e84d52017bf35d4e46f4500593ad2078",
@@ -723,7 +754,8 @@
       "744000165542449",
       "744000166039079",
       "744000166276205",
-      "744000166687752"
+      "744000166687752",
+      "744000167040539"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
