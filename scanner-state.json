@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T22:35:42.732369+00:00",
+  "checked": "2026-12-15T16:15:09.267337+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -119,7 +119,26 @@
     "kardigan": {},
     "kiniksapharmaceuticals": {},
     "kuraoncology": {},
-    "kymeratherapeutics": {},
+    "kymeratherapeutics": {
+      "8234670003": [
+        "[Biotech] (Senior) Medical Science Liaison, Dermatology",
+        "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
+        "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234670003#open-positions",
+        "2026-12-15T10:09:56-05:00"
+      ],
+      "8234682003": [
+        "[Biotech] (Senior) Medical Science Liaison, EoE",
+        "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
+        "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234682003#open-positions",
+        "2026-12-15T10:13:03-05:00"
+      ],
+      "8234684003": [
+        "[Biotech] (Senior) Medical Science Liaison, Respiratory ",
+        "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
+        "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234684003#open-positions",
+        "2026-12-15T10:15:29-05:00"
+      ]
+    },
     "kyowakirinusa90": {},
     "leadedgecapitalmanagement": {},
     "legendcareers": {},
@@ -176,14 +195,7 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000167040539": [
-        "[Biotech] Sample Receiving Technician M-F 12pm-9pm, Environment Testing, New Hampshire",
-        "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000167040539",
-        "2026-12-14T21:39:35.115Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -217,7 +229,43 @@
     "worldquant": {}
   },
   "delivered": "49410297207",
-  "digests": {},
+  "digests": {
+    "49586695173": {
+      "boards": 209,
+      "checked": "2026-12-15T16:15:09.267337+00:00",
+      "jobs": [
+        [
+          "Kymera Therapeutics",
+          "[Biotech] (Senior) Medical Science Liaison, Dermatology",
+          "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
+          "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234670003#open-positions",
+          "2026-12-15T10:09:56-05:00"
+        ],
+        [
+          "Kymera Therapeutics",
+          "[Biotech] (Senior) Medical Science Liaison, EoE",
+          "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
+          "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234682003#open-positions",
+          "2026-12-15T10:13:03-05:00"
+        ],
+        [
+          "Kymera Therapeutics",
+          "[Biotech] (Senior) Medical Science Liaison, Respiratory ",
+          "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
+          "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234684003#open-positions",
+          "2026-12-15T10:15:29-05:00"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -244,6 +292,7 @@
     "1c21076d5d4790f9b9903d37b032fbc7",
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
+    "24e3c362086aab8843ab33edf583a725",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
     "2b9c4c3cf5eae5525c876c734fedc5fc",
     "2c0eefbcf28888106f73cc8535fa8933",
@@ -269,8 +318,10 @@
     "4a43dc26c2817eac24a330399e5c73dc",
     "4cc5672091a832b3bc8f2335c7c77848",
     "4cf7a7a36a32c51405120d895946d625",
+    "4d8001767baf0020f4053b92e0e9c5a2",
     "4fe21c4a610a9a1306418a7a752317ef",
     "506d3c3e2a8e76db4e87c7d5b9893235",
+    "51520dbdc5a125c66cc82d416a4f5283",
     "5ac09b624cf5dc8b7a954fb81347e370",
     "5b0cf1d5dd2ddb5bcbeb7db80861e606",
     "5c84102a1a6867fd46101f1915770a10",
@@ -308,6 +359,7 @@
     "90b4b34e1f6a4dc2b990973b4b28c9c6",
     "90cafa785df8c4d8113458ecb975fe1e",
     "94a13fd584a084c9dd8b17c01c660b23",
+    "95acffa3cfd3de29ed372970be8b8b3b",
     "968bc39ede9d513971f426cfe16b67cc",
     "970ab04521e6eacb48da74e8525e2b45",
     "9bbbbc6755b194b1ff3d34ad532410e0",
@@ -332,6 +384,7 @@
     "b675f3ed0c7098c33bed51aecc176dff",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
+    "b9d44e1f4dd9f6e65ba2e67d5d8999fb",
     "bd6c72d4d2e06bf5f31c6ddc4cc6c697",
     "bfafe71a536b8321898b60ed22c678f0",
     "c2a7c33c83425e398d262b40b5d53c23",
@@ -369,7 +422,8 @@
     "f625edebf8aea105849c2f26e681526f",
     "fa27f68267e8cb25f88fe41dbd7fb16e",
     "faebe0ca60d40ea0dc6039ce618e880c",
-    "fb2a178880f5d755c84837f533c08ee0"
+    "fb2a178880f5d755c84837f533c08ee0",
+    "fec3d676cf32d7242de86178e9258dba"
   ],
   "pending": [],
   "profile": "finance-biotech-radius-v1",
@@ -592,7 +646,10 @@
       "7726507003",
       "7784135003",
       "7849649003",
-      "8208667003"
+      "8208667003",
+      "8234670003",
+      "8234682003",
+      "8234684003"
     ],
     "kyowakirinusa90": [],
     "leadedgecapitalmanagement": [
