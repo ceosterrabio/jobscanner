@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T16:15:09.267337+00:00",
+  "checked": "2026-12-16T07:42:26.328490+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -119,26 +119,7 @@
     "kardigan": {},
     "kiniksapharmaceuticals": {},
     "kuraoncology": {},
-    "kymeratherapeutics": {
-      "8234670003": [
-        "[Biotech] (Senior) Medical Science Liaison, Dermatology",
-        "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
-        "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234670003#open-positions",
-        "2026-12-15T10:09:56-05:00"
-      ],
-      "8234682003": [
-        "[Biotech] (Senior) Medical Science Liaison, EoE",
-        "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
-        "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234682003#open-positions",
-        "2026-12-15T10:13:03-05:00"
-      ],
-      "8234684003": [
-        "[Biotech] (Senior) Medical Science Liaison, Respiratory ",
-        "Watertown, MA (8.5 road mi from Boston, 7.2 min at 70 mph)",
-        "https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8234684003#open-positions",
-        "2026-12-15T10:15:29-05:00"
-      ]
-    },
+    "kymeratherapeutics": {},
     "kyowakirinusa90": {},
     "leadedgecapitalmanagement": {},
     "legendcareers": {},
@@ -229,7 +210,21 @@
     "worldquant": {}
   },
   "delivered": "49586695173",
-  "digests": {},
+  "digests": {
+    "49746167689": {
+      "boards": 209,
+      "checked": "2026-12-16T07:42:26.328490+00:00",
+      "jobs": [],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
