@@ -235,52 +235,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "50067715194",
-  "digests": {
-    "50132647116": {
-      "boards": 209,
-      "checked": "2026-12-17T18:59:56.686464+00:00",
-      "jobs": [
-        [
-          "Oruka Therapeutics",
-          "[Biotech] Clinical Trial Manager",
-          "Remote; Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
-          "https://job-boards.greenhouse.io/oruka/jobs/5513848008",
-          "2026-12-17T13:37:40-05:00"
-        ],
-        [
-          "AbbVie",
-          "[Biotech] Senior Scientist I",
-          "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/AbbVie/3743990017516826",
-          "2026-12-17T18:35:26.033Z"
-        ],
-        [
-          "AbbVie",
-          "[Biotech] Scientist II",
-          "Waltham, MA, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/AbbVie/3743990017516746",
-          "2026-12-17T18:33:13.010Z"
-        ],
-        [
-          "Eurofins",
-          "[Biotech] Lab Analyst II- Eurofins Drinking Water and Wastewater Northeast, New Hampshire",
-          "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000167740939",
-          "2026-12-17T18:47:05.278Z"
-        ]
-      ],
-      "missed": [
-        "genedx",
-        "jpmorgan-chase",
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "50132647116",
+  "digests": {},
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
