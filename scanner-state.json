@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T06:38:20.387343+00:00",
+  "checked": "2026-12-17T13:47:47.883423+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -175,7 +175,14 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000167671319": [
+        "[Biotech] Lab Analyst II- (Tues- Sat) Eurofins Drinking Water and Wastewater Northeast, New Hampshire",
+        "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000167671319",
+        "2026-12-17T13:14:08.846Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -209,7 +216,30 @@
     "worldquant": {}
   },
   "delivered": "49993663663",
-  "digests": {},
+  "digests": {
+    "50067715194": {
+      "boards": 209,
+      "checked": "2026-12-17T13:47:47.883423+00:00",
+      "jobs": [
+        [
+          "Eurofins",
+          "[Biotech] Lab Analyst II- (Tues- Sat) Eurofins Drinking Water and Wastewater Northeast, New Hampshire",
+          "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000167671319",
+          "2026-12-17T13:14:08.846Z"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "jpmorgan-chase",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -238,6 +268,7 @@
     "237bbcc9a09bb2bb4561e78c44809a70",
     "24e3c362086aab8843ab33edf583a725",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
+    "28ea0c7c53667f63f4af007c2926c89a",
     "2b9c4c3cf5eae5525c876c734fedc5fc",
     "2c0eefbcf28888106f73cc8535fa8933",
     "2cec36e63f1bab3a67a046bd43ae828c",
@@ -307,6 +338,7 @@
     "968bc39ede9d513971f426cfe16b67cc",
     "970ab04521e6eacb48da74e8525e2b45",
     "9bbbbc6755b194b1ff3d34ad532410e0",
+    "9fd18879b95567c0e03b262656287070",
     "a037e551076763e9ddcaae3701445305",
     "a0ce1b15e6166906cea5f2b93b587163",
     "a3cc6bccd851c82fe7c0df7dc4a5a403",
@@ -734,7 +766,8 @@
       "744000166039079",
       "744000166276205",
       "744000166687752",
-      "744000167040539"
+      "744000167040539",
+      "744000167671319"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
