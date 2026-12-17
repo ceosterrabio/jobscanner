@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T13:47:47.883423+00:00",
+  "checked": "2026-12-17T18:59:56.686464+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -140,7 +140,14 @@
     "oncap": {},
     "opportunities": {},
     "optoinvest": {},
-    "oruka": {},
+    "oruka": {
+      "5513848008": [
+        "[Biotech] Clinical Trial Manager",
+        "Remote; Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+        "https://job-boards.greenhouse.io/oruka/jobs/5513848008",
+        "2026-12-17T13:37:40-05:00"
+      ]
+    },
     "pagaya": {},
     "pantheonpublic": {},
     "paratekpharmaceuticals": {},
@@ -172,15 +179,28 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {},
+    "sr:AbbVie": {
+      "3743990017516746": [
+        "[Biotech] Scientist II",
+        "Waltham, MA, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017516746",
+        "2026-12-17T18:33:13.010Z"
+      ],
+      "3743990017516826": [
+        "[Biotech] Senior Scientist I",
+        "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017516826",
+        "2026-12-17T18:35:26.033Z"
+      ]
+    },
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
     "sr:Eurofins": {
-      "744000167671319": [
-        "[Biotech] Lab Analyst II- (Tues- Sat) Eurofins Drinking Water and Wastewater Northeast, New Hampshire",
+      "744000167740939": [
+        "[Biotech] Lab Analyst II- Eurofins Drinking Water and Wastewater Northeast, New Hampshire",
         "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000167671319",
-        "2026-12-17T13:14:08.846Z"
+        "https://jobs.smartrecruiters.com/Eurofins/744000167740939",
+        "2026-12-17T18:47:05.278Z"
       ]
     },
     "sr:Experian": {},
@@ -216,7 +236,51 @@
     "worldquant": {}
   },
   "delivered": "50067715194",
-  "digests": {},
+  "digests": {
+    "50132647116": {
+      "boards": 209,
+      "checked": "2026-12-17T18:59:56.686464+00:00",
+      "jobs": [
+        [
+          "Oruka Therapeutics",
+          "[Biotech] Clinical Trial Manager",
+          "Remote; Waltham, Massachusetts, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+          "https://job-boards.greenhouse.io/oruka/jobs/5513848008",
+          "2026-12-17T13:37:40-05:00"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] Senior Scientist I",
+          "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017516826",
+          "2026-12-17T18:35:26.033Z"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] Scientist II",
+          "Waltham, MA, United States (11.9 road mi from Boston, 10.2 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017516746",
+          "2026-12-17T18:33:13.010Z"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Lab Analyst II- Eurofins Drinking Water and Wastewater Northeast, New Hampshire",
+          "Concord, NH, United States (47.2 road mi from Portsmouth, 40.4 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000167740939",
+          "2026-12-17T18:47:05.278Z"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "jpmorgan-chase",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -244,10 +308,12 @@
     "20b797468a8d5ca7ea02701544904f5c",
     "237bbcc9a09bb2bb4561e78c44809a70",
     "24e3c362086aab8843ab33edf583a725",
+    "26bf3c3b789317ec6cf7b0c38bbe7825",
     "26f55294e3d7bbe68b72ec016ed5f1c1",
     "28ea0c7c53667f63f4af007c2926c89a",
     "2b9c4c3cf5eae5525c876c734fedc5fc",
     "2c0eefbcf28888106f73cc8535fa8933",
+    "2ca834c51d95a82e47a3531a5e1e9c43",
     "2cec36e63f1bab3a67a046bd43ae828c",
     "2e07e243b984d849c71637d52b217a44",
     "2e2934347773db88732b028ba16ec622",
@@ -274,6 +340,7 @@
     "4fe21c4a610a9a1306418a7a752317ef",
     "506d3c3e2a8e76db4e87c7d5b9893235",
     "51520dbdc5a125c66cc82d416a4f5283",
+    "5801c3d5f6d20773b5e5c3f41c8ba9d0",
     "5ac09b624cf5dc8b7a954fb81347e370",
     "5b0cf1d5dd2ddb5bcbeb7db80861e606",
     "5c84102a1a6867fd46101f1915770a10",
@@ -320,6 +387,7 @@
     "a0ce1b15e6166906cea5f2b93b587163",
     "a3cc6bccd851c82fe7c0df7dc4a5a403",
     "a409049154a5ce4f406e1da48f2be0eb",
+    "a4999266fbe823526ffebb73b0b83030",
     "a648523e72a5d2d002c24166427046de",
     "a6e877c241158030d2f1e586803c8030",
     "a8829d121bae9b96e4f8e767fa979701",
@@ -328,6 +396,7 @@
     "ad369bf9bb72c09a4445c90ffb474259",
     "adf44be7848e6e01d84830913bc8f8c5",
     "ae315e5515004fdc85df8c0f9104c5a1",
+    "af4bea21ec13d81c55840236b12c2238",
     "b05a4b7cbc2d83fe0226dd914b0854dc",
     "b0c3309bc86b5f508acb04e5f9127e42",
     "b0c98d23ea0215cbe39db488bab666e4",
@@ -335,6 +404,7 @@
     "b61c3097ccf9ea81e06850b26992f4a2",
     "b6578f1132e8aebb10e11ee395830992",
     "b675f3ed0c7098c33bed51aecc176dff",
+    "b7c19d61d9c8437df9b503697a1a1b05",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
     "b9d44e1f4dd9f6e65ba2e67d5d8999fb",
@@ -345,6 +415,7 @@
     "c549d322714748d6cf99c3d55c519db6",
     "c8b3f07d436c5e6d0ce9e1e94344514a",
     "c902f5566e6d01c60956a41d86d760b8",
+    "c91c8a3b4c4e01de6a9a4b0064ce3da5",
     "c988460ee1ee805dd70f001d44fb3ad9",
     "ca9b1d8e380f88546b401ed9f600e7d2",
     "cc11b0d3de7eaa5fa539f82364870ace",
@@ -362,6 +433,7 @@
     "df1314e8688a5bf2b16382b90ef7b99d",
     "dfdfb5c5cdb3a67d661e22cacc290a3b",
     "e20535198dc4d563ae03bd7ca8f479c0",
+    "e225de14e84db18abe93e6cc8f7c0be1",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
     "e84d52017bf35d4e46f4500593ad2078",
@@ -638,7 +710,8 @@
     "optoinvest": [],
     "oruka": [
       "5496262008",
-      "5503236008"
+      "5503236008",
+      "5513848008"
     ],
     "pagaya": [],
     "pantheonpublic": [],
@@ -720,7 +793,9 @@
       "3743990017291286",
       "3743990017315486",
       "3743990017318707",
-      "3743990017395796"
+      "3743990017395796",
+      "3743990017516746",
+      "3743990017516826"
     ],
     "sr:BicycleTherapeutics": [
       "744000165097359"
@@ -744,7 +819,8 @@
       "744000166276205",
       "744000166687752",
       "744000167040539",
-      "744000167671319"
+      "744000167671319",
+      "744000167740939"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
