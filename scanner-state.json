@@ -235,52 +235,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "50330025224",
-  "digests": {
-    "50412269859": {
-      "boards": 209,
-      "checked": "2026-12-18T23:41:45.416968+00:00",
-      "jobs": [
-        [
-          "Genezen",
-          "[Biotech] Lab Technician, Analytical Development (Temp)",
-          "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
-          "https://job-boards.greenhouse.io/genezenlabs/jobs/6301882004",
-          "2026-12-18T18:37:50-05:00"
-        ],
-        [
-          "Genezen",
-          "[Biotech] Scientist II, Upstream Process Development",
-          "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
-          "https://job-boards.greenhouse.io/genezenlabs/jobs/6301873004",
-          "2026-12-18T18:18:42-05:00"
-        ],
-        [
-          "AbbVie",
-          "[Biotech] LBA Automation Scientist II",
-          "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/AbbVie/3743990017546676",
-          "2026-12-18T21:44:01.728Z"
-        ],
-        [
-          "Eurofins",
-          "[Biotech] Senior Account Manager - Drug Discovery",
-          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000167971653",
-          "2026-12-18T22:17:34.702Z"
-        ]
-      ],
-      "missed": [
-        "genedx",
-        "jpmorgan-chase",
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "50412269859",
+  "digests": {},
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
