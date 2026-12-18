@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T15:45:17.647365+00:00",
+  "checked": "2026-12-18T23:41:45.416968+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -90,7 +90,20 @@
     "generalatlantic": {},
     "generatebiomedicines": {},
     "genetixbiotherapeutics": {},
-    "genezenlabs": {},
+    "genezenlabs": {
+      "6301873004": [
+        "[Biotech] Scientist II, Upstream Process Development",
+        "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+        "https://job-boards.greenhouse.io/genezenlabs/jobs/6301873004",
+        "2026-12-18T18:18:42-05:00"
+      ],
+      "6301882004": [
+        "[Biotech] Lab Technician, Analytical Development (Temp)",
+        "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+        "https://job-boards.greenhouse.io/genezenlabs/jobs/6301882004",
+        "2026-12-18T18:37:50-05:00"
+      ]
+    },
     "genscript": {},
     "ginkgobioworks": {},
     "grahamcapitalmanagement": {},
@@ -172,10 +185,24 @@
     "sofi": {},
     "solomonpartnersprofessionals": {},
     "squarepointcapital": {},
-    "sr:AbbVie": {},
+    "sr:AbbVie": {
+      "3743990017546676": [
+        "[Biotech] LBA Automation Scientist II",
+        "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/AbbVie/3743990017546676",
+        "2026-12-18T21:44:01.728Z"
+      ]
+    },
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000167971653": [
+        "[Biotech] Senior Account Manager - Drug Discovery",
+        "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000167971653",
+        "2026-12-18T22:17:34.702Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -209,7 +236,51 @@
     "worldquant": {}
   },
   "delivered": "50330025224",
-  "digests": {},
+  "digests": {
+    "50412269859": {
+      "boards": 209,
+      "checked": "2026-12-18T23:41:45.416968+00:00",
+      "jobs": [
+        [
+          "Genezen",
+          "[Biotech] Lab Technician, Analytical Development (Temp)",
+          "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+          "https://job-boards.greenhouse.io/genezenlabs/jobs/6301882004",
+          "2026-12-18T18:37:50-05:00"
+        ],
+        [
+          "Genezen",
+          "[Biotech] Scientist II, Upstream Process Development",
+          "Lexington, MA (14.4 road mi from Boston, 12.3 min at 70 mph)",
+          "https://job-boards.greenhouse.io/genezenlabs/jobs/6301873004",
+          "2026-12-18T18:18:42-05:00"
+        ],
+        [
+          "AbbVie",
+          "[Biotech] LBA Automation Scientist II",
+          "Worcester, MA, United States (44.5 road mi from Boston, 38.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/AbbVie/3743990017546676",
+          "2026-12-18T21:44:01.728Z"
+        ],
+        [
+          "Eurofins",
+          "[Biotech] Senior Account Manager - Drug Discovery",
+          "Boston, MA, United States (0.0 road mi from Boston, 0.0 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000167971653",
+          "2026-12-18T22:17:34.702Z"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "jpmorgan-chase",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -220,12 +291,15 @@
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "080642826bb212e0cce1f371eddee9cb",
     "085831720d45e9f6d2292fa7b9be2bf7",
+    "097c2ee1509d4c1ed904dec9089a01f9",
     "09838c050f127b3fc29a6f21977a7b96",
     "09b826a4aee4171db86b6703e6984498",
     "0a161109d3ee4fb844c79a69f59b1cfa",
+    "0b772009efaf33a58a1d01d2ec93fe68",
     "0cbf7c108deb5fab8301bb8d19d5435e",
     "0d51668b57ca41c1b3473971259ff514",
     "126111755994fa19126c98ddb8dd9638",
+    "14f0c5bc62c0ad6ab6f448a802dae355",
     "151cf655072fbace4e88c9350a77b8c0",
     "156f2dc56016d13bd9dcf33bbcb90994",
     "15e57669c979ccf6d03827d123ee466d",
@@ -234,7 +308,9 @@
     "1bc0d959b80cbc91e147177baf0052b7",
     "1c0ff75fe7407d475740f961982b2fa9",
     "1c21076d5d4790f9b9903d37b032fbc7",
+    "1d8fb1e15360ad62c94ba0214b1a2545",
     "20b797468a8d5ca7ea02701544904f5c",
+    "2121a8650f3dee05f9885a1b6cf02c07",
     "237bbcc9a09bb2bb4561e78c44809a70",
     "24e3c362086aab8843ab33edf583a725",
     "26bf3c3b789317ec6cf7b0c38bbe7825",
@@ -352,9 +428,11 @@
     "cfd5045beeb97bd2f5f27683cc56c53b",
     "d1ccb81fc7783a6c41fcbf9fba5cb350",
     "d40a10fce4105d7a44a2d9bc8d621d07",
+    "d4522ccc3de696691ab6837c0f401e4c",
     "d4d90cd26d8f0cfa84251cf53ca06bd2",
     "d5fb4104e2558af93bc7e3cedef01c78",
     "d6015340c2f7c55b76cdeced667c84c7",
+    "d9ad6ca9e64c634570e20b3ec7abd234",
     "d9db1df297e90e9993f16324883f2c70",
     "d9fe63b35fcb1323fef018b37e766b8d",
     "da733870b4e8bf36388d12f65ef5358e",
@@ -377,6 +455,7 @@
     "fa27f68267e8cb25f88fe41dbd7fb16e",
     "faebe0ca60d40ea0dc6039ce618e880c",
     "fb2a178880f5d755c84837f533c08ee0",
+    "fe356722e16689ba1324a728ec1d8fc7",
     "fec3d676cf32d7242de86178e9258dba"
   ],
   "pending": [],
@@ -546,7 +625,9 @@
     "genetixbiotherapeutics": [],
     "genezenlabs": [
       "6277599004",
-      "6279010004"
+      "6279010004",
+      "6301873004",
+      "6301882004"
     ],
     "genscript": [
       "5313333007",
@@ -724,7 +805,8 @@
       "3743990017318707",
       "3743990017395796",
       "3743990017516746",
-      "3743990017516826"
+      "3743990017516826",
+      "3743990017546676"
     ],
     "sr:BicycleTherapeutics": [
       "744000165097359"
@@ -749,7 +831,8 @@
       "744000166687752",
       "744000167040539",
       "744000167671319",
-      "744000167740939"
+      "744000167740939",
+      "744000167971653"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
