@@ -1,11 +1,10 @@
 # Fresh job matches
 
-Checked Dec 18, 09:40 PM EST. Includes verified postings from the preceding two hours.
+Checked Dec 19, 03:36 AM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
 * GeneDx incomplete. Some listings may be missing.
-* JPMorgan Chase incomplete. Some listings may be missing.
 * Lonza incomplete. Some listings may be missing.
 * Handshake incomplete. Some listings may be missing.
 * Indeed incomplete. Some listings may be missing.
