@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T13:33:28.295543+00:00",
+  "checked": "2026-12-21T21:51:32.227155+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -123,7 +123,14 @@
     "kyowakirinusa90": {},
     "leadedgecapitalmanagement": {},
     "legendcareers": {},
-    "lilasciences": {},
+    "lilasciences": {
+      "4557326009": [
+        "[Biotech] Scientist I, Characterization",
+        "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://job-boards.greenhouse.io/lilasciences/jobs/4557326009",
+        "2026-12-21T16:00:34-05:00"
+      ]
+    },
     "liontree": {},
     "mangroup": {},
     "maplighttherapeutics": {},
@@ -210,7 +217,29 @@
     "worldquant": {}
   },
   "delivered": "50812109551",
-  "digests": {},
+  "digests": {
+    "50907697752": {
+      "boards": 209,
+      "checked": "2026-12-21T21:51:32.227155+00:00",
+      "jobs": [
+        [
+          "Lila Sciences",
+          "[Biotech] Scientist I, Characterization",
+          "Cambridge, MA USA (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://job-boards.greenhouse.io/lilasciences/jobs/4557326009",
+          "2026-12-21T16:00:34-05:00"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -325,6 +354,7 @@
     "a4999266fbe823526ffebb73b0b83030",
     "a648523e72a5d2d002c24166427046de",
     "a6e877c241158030d2f1e586803c8030",
+    "a769a3c4b5db7fef4e633e82d9c67694",
     "a8829d121bae9b96e4f8e767fa979701",
     "ab96d7bbf9cc71153b70bd01dc2a7838",
     "ac40ea012f45e07b61102c3c3c91e893",
@@ -386,6 +416,7 @@
     "faebe0ca60d40ea0dc6039ce618e880c",
     "fb2a178880f5d755c84837f533c08ee0",
     "fe356722e16689ba1324a728ec1d8fc7",
+    "fe6738a60bf72fcf2cc1534f3bc54a5b",
     "fec3d676cf32d7242de86178e9258dba"
   ],
   "pending": [],
@@ -624,7 +655,8 @@
       "4759223005"
     ],
     "lilasciences": [
-      "4414551009"
+      "4414551009",
+      "4557326009"
     ],
     "liontree": [],
     "lonza-workday": [],
