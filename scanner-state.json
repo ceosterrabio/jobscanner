@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T17:58:00.725822+00:00",
+  "checked": "2026-12-22T23:03:55.173044+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -176,7 +176,14 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000168619189": [
+        "[Biotech] Quality Control Scientist",
+        "Cambridge, MA, United States (5.6 road mi from Boston, 4.8 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000168619189",
+        "2026-12-22T21:21:02.273Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -190,7 +197,26 @@
     "syndaxpharmaceuticals": {},
     "tangotherapeutics": {},
     "tekmerion": {},
-    "tesseratherapeutics": {},
+    "tesseratherapeutics": {
+      "5335286007": [
+        "[Biotech] Sr. Quality Control Analyst, Method Lifecycle",
+        "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
+        "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335286007",
+        "2026-12-22T16:50:06-05:00"
+      ],
+      "5335324007": [
+        "[Biotech] Quality Control Analyst II, Laboratory Operations",
+        "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
+        "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335324007",
+        "2026-12-22T16:56:13-05:00"
+      ],
+      "5335337007": [
+        "[Biotech] Shift Lead/Supervisor, Manufacturing",
+        "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
+        "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335337007",
+        "2026-12-22T17:10:13-05:00"
+      ]
+    },
     "toast": {},
     "towerresearchcapital": {},
     "tpgcareers": {},
@@ -210,7 +236,50 @@
     "worldquant": {}
   },
   "delivered": "51129618977",
-  "digests": {},
+  "digests": {
+    "51193242583": {
+      "boards": 209,
+      "checked": "2026-12-22T23:03:55.173044+00:00",
+      "jobs": [
+        [
+          "Eurofins",
+          "[Biotech] Quality Control Scientist",
+          "Cambridge, MA, United States (5.6 road mi from Boston, 4.8 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000168619189",
+          "2026-12-22T21:21:02.273Z"
+        ],
+        [
+          "Tessera Therapeutics",
+          "[Biotech] Quality Control Analyst II, Laboratory Operations",
+          "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
+          "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335324007",
+          "2026-12-22T16:56:13-05:00"
+        ],
+        [
+          "Tessera Therapeutics",
+          "[Biotech] Shift Lead/Supervisor, Manufacturing",
+          "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
+          "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335337007",
+          "2026-12-22T17:10:13-05:00"
+        ],
+        [
+          "Tessera Therapeutics",
+          "[Biotech] Sr. Quality Control Analyst, Method Lifecycle",
+          "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
+          "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335286007",
+          "2026-12-22T16:50:06-05:00"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -239,6 +308,7 @@
     "1c0ff75fe7407d475740f961982b2fa9",
     "1c21076d5d4790f9b9903d37b032fbc7",
     "1d8fb1e15360ad62c94ba0214b1a2545",
+    "1d985e974610a899a98d521d16452495",
     "20b797468a8d5ca7ea02701544904f5c",
     "2121a8650f3dee05f9885a1b6cf02c07",
     "237bbcc9a09bb2bb4561e78c44809a70",
@@ -262,12 +332,14 @@
     "3c53a5c041598affcb17da1bd2bfb37d",
     "3fc2a3f22cfd4c24a465d1a30ca076a5",
     "408fc624a742bd2dbf590b8694618f8e",
+    "4240b9fc5a6cd34347f4d93ce7cf9711",
     "436368a2b36336c4516a01adce0a3c9c",
     "463f03085b6dc877f51022a1cea97952",
     "466ba92437436b32dee5770bc29478a9",
     "471fdfca8ffaf6619eb5b79eb76f011e",
     "47b841eb4b236c0b0027ffc5b2259f65",
     "485b7a464f44dc5c2ba07c360d399580",
+    "49789a90ab0c56678d21a012c949cf08",
     "4a43dc26c2817eac24a330399e5c73dc",
     "4cc5672091a832b3bc8f2335c7c77848",
     "4cf7a7a36a32c51405120d895946d625",
@@ -299,6 +371,7 @@
     "7c0e767b26f7ab3faf0f1232c151914a",
     "7f48d4209293e129ae02ca06de6b2602",
     "80ace5bd0cea57aff54751ab0ec8375e",
+    "82015ace4eaa69bf5c682a9bffe5e024",
     "84c0a5c71b8372325d6323b182b903e7",
     "85aaad1f545985d616a176474c51cca3",
     "8619afb51e2bd730216305a67cabb7c1",
@@ -310,6 +383,7 @@
     "8e13d4db74b10bde29286c1c65f14670",
     "8e1746a8be13228d01fa8916a1e5cde2",
     "8e3fbc8fad7aeb1f5db23697d8601b9e",
+    "906354cdea27baf46a486904a3289bb0",
     "90b4b34e1f6a4dc2b990973b4b28c9c6",
     "90cafa785df8c4d8113458ecb975fe1e",
     "94a13fd584a084c9dd8b17c01c660b23",
@@ -320,6 +394,7 @@
     "9fd18879b95567c0e03b262656287070",
     "a037e551076763e9ddcaae3701445305",
     "a0ce1b15e6166906cea5f2b93b587163",
+    "a1d0e9797f768bc9cd92008241aeffce",
     "a3cc6bccd851c82fe7c0df7dc4a5a403",
     "a409049154a5ce4f406e1da48f2be0eb",
     "a4999266fbe823526ffebb73b0b83030",
@@ -361,6 +436,7 @@
     "d40a10fce4105d7a44a2d9bc8d621d07",
     "d4522ccc3de696691ab6837c0f401e4c",
     "d4d90cd26d8f0cfa84251cf53ca06bd2",
+    "d5295c078ee16a2c734ac22a9b7f698c",
     "d5fb4104e2558af93bc7e3cedef01c78",
     "d6015340c2f7c55b76cdeced667c84c7",
     "d9ad6ca9e64c634570e20b3ec7abd234",
@@ -374,6 +450,7 @@
     "e225de14e84db18abe93e6cc8f7c0be1",
     "e46722e99b7fd9edc8ce2587af941379",
     "e6590dcadb95b3870852ce920247ca64",
+    "e7c0817ee1a1f82cc5e87d2b0a174412",
     "e84d52017bf35d4e46f4500593ad2078",
     "e9bc902d4bd920bd021c2581eed9b746",
     "eb8632db6f10b96de6c0e73d81c2195f",
@@ -765,7 +842,8 @@
       "744000167040539",
       "744000167671319",
       "744000167740939",
-      "744000167971653"
+      "744000167971653",
+      "744000168619189"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
@@ -791,7 +869,10 @@
     "tekmerion": [],
     "tesseratherapeutics": [
       "5276909007",
-      "5303428007"
+      "5303428007",
+      "5335286007",
+      "5335324007",
+      "5335337007"
     ],
     "toast": [],
     "towerresearchcapital": [],
