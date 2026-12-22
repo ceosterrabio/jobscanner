@@ -235,51 +235,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "51129618977",
-  "digests": {
-    "51193242583": {
-      "boards": 209,
-      "checked": "2026-12-22T23:03:55.173044+00:00",
-      "jobs": [
-        [
-          "Eurofins",
-          "[Biotech] Quality Control Scientist",
-          "Cambridge, MA, United States (5.6 road mi from Boston, 4.8 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000168619189",
-          "2026-12-22T21:21:02.273Z"
-        ],
-        [
-          "Tessera Therapeutics",
-          "[Biotech] Quality Control Analyst II, Laboratory Operations",
-          "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
-          "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335324007",
-          "2026-12-22T16:56:13-05:00"
-        ],
-        [
-          "Tessera Therapeutics",
-          "[Biotech] Shift Lead/Supervisor, Manufacturing",
-          "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
-          "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335337007",
-          "2026-12-22T17:10:13-05:00"
-        ],
-        [
-          "Tessera Therapeutics",
-          "[Biotech] Sr. Quality Control Analyst, Method Lifecycle",
-          "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
-          "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335286007",
-          "2026-12-22T16:50:06-05:00"
-        ]
-      ],
-      "missed": [
-        "genedx",
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "51193242583",
+  "digests": {},
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
