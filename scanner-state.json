@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T23:03:55.173044+00:00",
+  "checked": "2026-12-23T03:19:05.104704+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -176,14 +176,7 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000168619189": [
-        "[Biotech] Quality Control Scientist",
-        "Cambridge, MA, United States (5.6 road mi from Boston, 4.8 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000168619189",
-        "2026-12-22T21:21:02.273Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -197,26 +190,7 @@
     "syndaxpharmaceuticals": {},
     "tangotherapeutics": {},
     "tekmerion": {},
-    "tesseratherapeutics": {
-      "5335286007": [
-        "[Biotech] Sr. Quality Control Analyst, Method Lifecycle",
-        "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
-        "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335286007",
-        "2026-12-22T16:50:06-05:00"
-      ],
-      "5335324007": [
-        "[Biotech] Quality Control Analyst II, Laboratory Operations",
-        "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
-        "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335324007",
-        "2026-12-22T16:56:13-05:00"
-      ],
-      "5335337007": [
-        "[Biotech] Shift Lead/Supervisor, Manufacturing",
-        "Somerville, Massachusetts, United States (3.7 road mi from Boston, 3.2 min at 70 mph)",
-        "https://job-boards.greenhouse.io/tesseratherapeutics/jobs/5335337007",
-        "2026-12-22T17:10:13-05:00"
-      ]
-    },
+    "tesseratherapeutics": {},
     "toast": {},
     "towerresearchcapital": {},
     "tpgcareers": {},
@@ -236,7 +210,21 @@
     "worldquant": {}
   },
   "delivered": "51193242583",
-  "digests": {},
+  "digests": {
+    "51236420010": {
+      "boards": 209,
+      "checked": "2026-12-23T03:19:05.104704+00:00",
+      "jobs": [],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
