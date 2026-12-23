@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T17:54:04.832651+00:00",
+  "checked": "2026-12-23T22:54:52.139641+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -32,7 +32,14 @@
     "audaxprivatedebt": {},
     "axogen": {},
     "axq": {},
-    "axsometherapeutics": {},
+    "axsometherapeutics": {
+      "6303006004": [
+        "[Biotech] Specialty Account Manager, AUVELITY (Englewood, NJ)",
+        "Englewood, NJ (15.6 road mi from NYC, 13.3 min at 70 mph)",
+        "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6303006004",
+        "2026-12-23T17:54:09-05:00"
+      ]
+    },
     "azuritypharmaceuticals": {},
     "baroncapital": {},
     "beaconbiosignals": {},
@@ -210,7 +217,29 @@
     "worldquant": {}
   },
   "delivered": "51399830287",
-  "digests": {},
+  "digests": {
+    "51457972865": {
+      "boards": 209,
+      "checked": "2026-12-23T22:54:52.139641+00:00",
+      "jobs": [
+        [
+          "Axsome Therapeutics",
+          "[Biotech] Specialty Account Manager, AUVELITY (Englewood, NJ)",
+          "Englewood, NJ (15.6 road mi from NYC, 13.3 min at 70 mph)",
+          "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6303006004",
+          "2026-12-23T17:54:09-05:00"
+        ]
+      ],
+      "missed": [
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -302,6 +331,7 @@
     "7c0e767b26f7ab3faf0f1232c151914a",
     "7f48d4209293e129ae02ca06de6b2602",
     "80ace5bd0cea57aff54751ab0ec8375e",
+    "812606bf7f286a00009e6edf643de76e",
     "82015ace4eaa69bf5c682a9bffe5e024",
     "84c0a5c71b8372325d6323b182b903e7",
     "85aaad1f545985d616a176474c51cca3",
@@ -336,6 +366,7 @@
     "ab96d7bbf9cc71153b70bd01dc2a7838",
     "ac40ea012f45e07b61102c3c3c91e893",
     "ad369bf9bb72c09a4445c90ffb474259",
+    "ad8ff98d6274ac7c0e4644bc990efc7b",
     "adf44be7848e6e01d84830913bc8f8c5",
     "ae315e5515004fdc85df8c0f9104c5a1",
     "af4bea21ec13d81c55840236b12c2238",
@@ -439,7 +470,8 @@
     "axogen": [],
     "axq": [],
     "axsometherapeutics": [
-      "6278090004"
+      "6278090004",
+      "6303006004"
     ],
     "azuritypharmaceuticals": [],
     "baroncapital": [],
