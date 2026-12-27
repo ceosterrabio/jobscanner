@@ -1,12 +1,11 @@
 # Fresh job matches
 
-Checked Dec 26, 09:33 PM EST. Includes verified postings from the preceding two hours.
+Checked Dec 27, 04:27 AM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
 * Axsome Therapeutics incomplete. Some listings may be missing.
 * GeneDx incomplete. Some listings may be missing.
-* JPMorgan Chase incomplete. Some listings may be missing.
 * Lonza incomplete. Some listings may be missing.
 * Handshake incomplete. Some listings may be missing.
 * Indeed incomplete. Some listings may be missing.
