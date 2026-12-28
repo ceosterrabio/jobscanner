@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T08:05:14.500443+00:00",
+  "checked": "2026-12-28T18:59:30.865225+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -77,7 +77,14 @@
     "exoduspoint": {},
     "financialtechnologypartners": {},
     "fiveringsllc": {},
-    "flagshippioneeringinc": {},
+    "flagshippioneeringinc": {
+      "8993788002": [
+        "[Biotech] Scientist I/II, Computational Protein Design ",
+        "Somerville, MA USA (3.7 road mi from Boston, 3.2 min at 70 mph)",
+        "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993788002?gh_jid=8993788002",
+        "2026-12-28T12:06:22-05:00"
+      ]
+    },
     "flowtraders": {},
     "focusfinancialpartners": {},
     "forafinancial": {},
@@ -91,7 +98,14 @@
     "generatebiomedicines": {},
     "genetixbiotherapeutics": {},
     "genezenlabs": {},
-    "genscript": {},
+    "genscript": {
+      "5338714007": [
+        "[Biotech] Quality Control (QC) Specialist, Molecular Biology Production",
+        "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
+        "https://job-boards.greenhouse.io/genscript/jobs/5338714007",
+        "2026-12-28T13:25:27-05:00"
+      ]
+    },
     "ginkgobioworks": {},
     "grahamcapitalmanagement": {},
     "gravitonresearchcapital": {},
@@ -134,7 +148,14 @@
     "mwinternshipprogram": {},
     "mwnaintern": {},
     "nasdaq": {},
-    "natera": {},
+    "natera": {
+      "6307058004": [
+        "[Biotech] Associate Clinical Oncology Specialist",
+        "Allentown, PA (87.7 road mi from NYC, 75.2 min at 70 mph)",
+        "https://job-boards.greenhouse.io/natera/jobs/6307058004",
+        "2026-12-28T13:32:12-05:00"
+      ]
+    },
     "nationallifeinsurancecompany": {},
     "nextinsurance66": {},
     "novacredit": {},
@@ -210,7 +231,44 @@
     "worldquant": {}
   },
   "delivered": "52253264403",
-  "digests": {},
+  "digests": {
+    "52363635247": {
+      "boards": 209,
+      "checked": "2026-12-28T18:59:30.865225+00:00",
+      "jobs": [
+        [
+          "Flagship Pioneering",
+          "[Biotech] Scientist I/II, Computational Protein Design ",
+          "Somerville, MA USA (3.7 road mi from Boston, 3.2 min at 70 mph)",
+          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993788002?gh_jid=8993788002",
+          "2026-12-28T12:06:22-05:00"
+        ],
+        [
+          "GenScript",
+          "[Biotech] Quality Control (QC) Specialist, Molecular Biology Production",
+          "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
+          "https://job-boards.greenhouse.io/genscript/jobs/5338714007",
+          "2026-12-28T13:25:27-05:00"
+        ],
+        [
+          "Natera",
+          "[Biotech] Associate Clinical Oncology Specialist",
+          "Allentown, PA (87.7 road mi from NYC, 75.2 min at 70 mph)",
+          "https://job-boards.greenhouse.io/natera/jobs/6307058004",
+          "2026-12-28T13:32:12-05:00"
+        ]
+      ],
+      "missed": [
+        "axsometherapeutics",
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -218,6 +276,7 @@
     "0258d880bf5f4a103be6311d5f0dfe61",
     "039672c89cbe218377b972fd12ff1ebd",
     "05eeed71270d6f08839d60d3c6a5b3d1",
+    "070cc77d5fdd0b099148322ab549b91d",
     "071dcd04f4c2fc9627a81db2ccc5eba3",
     "080642826bb212e0cce1f371eddee9cb",
     "085831720d45e9f6d2292fa7b9be2bf7",
@@ -234,6 +293,7 @@
     "156f2dc56016d13bd9dcf33bbcb90994",
     "15e57669c979ccf6d03827d123ee466d",
     "1b02476577596ffba6da74c9c81af88f",
+    "1b686664f283a2813052a530abb46d57",
     "1b88eeb15bba342dd2a918d78426d7e0",
     "1bc0d959b80cbc91e147177baf0052b7",
     "1c0ff75fe7407d475740f961982b2fa9",
@@ -290,6 +350,7 @@
     "62e11906f4f8c6a9897db1eeb4ab3843",
     "65a9719e4ab1c729901d9d81994ea0b5",
     "66416770fc46a3a9a0e3b4d8eef5ec20",
+    "68a406e37b7a3c7c5a48a23378cc500c",
     "6b38e9ef2d20210afbbbba5bfa7cdf59",
     "6bdcbad1c9070fe86d60c9fc74be6bf4",
     "6e10e7d685b651ada73138335e889cd2",
@@ -352,9 +413,11 @@
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
     "b9d44e1f4dd9f6e65ba2e67d5d8999fb",
+    "bd01e3f82febff20da2fdc9de4ccbce7",
     "bd6c72d4d2e06bf5f31c6ddc4cc6c697",
     "bfafe71a536b8321898b60ed22c678f0",
     "c2a7c33c83425e398d262b40b5d53c23",
+    "c2fc6c82fd78088d9540c30ccfc4cdcb",
     "c463465c9bb891070eec320f4b9fb7a5",
     "c549d322714748d6cf99c3d55c519db6",
     "c8b3f07d436c5e6d0ce9e1e94344514a",
@@ -372,6 +435,7 @@
     "d5295c078ee16a2c734ac22a9b7f698c",
     "d5fb4104e2558af93bc7e3cedef01c78",
     "d6015340c2f7c55b76cdeced667c84c7",
+    "d84c3166d3ef148366f04048deabc3e5",
     "d9ad6ca9e64c634570e20b3ec7abd234",
     "d9db1df297e90e9993f16324883f2c70",
     "d9fe63b35fcb1323fef018b37e766b8d",
@@ -545,7 +609,8 @@
       "8962331002",
       "8965115002",
       "8968381002",
-      "8974116002"
+      "8974116002",
+      "8993788002"
     ],
     "flowtraders": [],
     "focusfinancialpartners": [],
@@ -574,7 +639,8 @@
     ],
     "genscript": [
       "5313333007",
-      "5313532007"
+      "5313532007",
+      "5338714007"
     ],
     "ginkgobioworks": [
       "5022683007",
@@ -654,7 +720,8 @@
     "natera": [
       "6134208004",
       "6236630004",
-      "6282407004"
+      "6282407004",
+      "6307058004"
     ],
     "nationallifeinsurancecompany": [],
     "nextinsurance66": [],
