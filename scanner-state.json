@@ -230,45 +230,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "52253264403",
-  "digests": {
-    "52363635247": {
-      "boards": 209,
-      "checked": "2026-12-28T18:59:30.865225+00:00",
-      "jobs": [
-        [
-          "Flagship Pioneering",
-          "[Biotech] Scientist I/II, Computational Protein Design ",
-          "Somerville, MA USA (3.7 road mi from Boston, 3.2 min at 70 mph)",
-          "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993788002?gh_jid=8993788002",
-          "2026-12-28T12:06:22-05:00"
-        ],
-        [
-          "GenScript",
-          "[Biotech] Quality Control (QC) Specialist, Molecular Biology Production",
-          "Piscataway, New Jersey, United States (34.6 road mi from NYC, 29.7 min at 70 mph)",
-          "https://job-boards.greenhouse.io/genscript/jobs/5338714007",
-          "2026-12-28T13:25:27-05:00"
-        ],
-        [
-          "Natera",
-          "[Biotech] Associate Clinical Oncology Specialist",
-          "Allentown, PA (87.7 road mi from NYC, 75.2 min at 70 mph)",
-          "https://job-boards.greenhouse.io/natera/jobs/6307058004",
-          "2026-12-28T13:32:12-05:00"
-        ]
-      ],
-      "missed": [
-        "axsometherapeutics",
-        "genedx",
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "52363635247",
+  "digests": {},
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
