@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T01:03:48.761726+00:00",
+  "checked": "2026-12-28T08:05:14.500443+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -113,6 +113,7 @@
     "iterativehealth": {},
     "jadebiosciences": {},
     "janestreet": {},
+    "jpmorgan-chase": {},
     "jumptrading": {},
     "kailera": {},
     "kardigan": {},
@@ -209,7 +210,22 @@
     "worldquant": {}
   },
   "delivered": "52199404482",
-  "digests": {},
+  "digests": {
+    "52253264403": {
+      "boards": 209,
+      "checked": "2026-12-28T08:05:14.500443+00:00",
+      "jobs": [],
+      "missed": [
+        "axsometherapeutics",
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -838,7 +854,6 @@
   "unavailable": [
     "axsometherapeutics",
     "genedx",
-    "jpmorgan-chase",
     "lonza-workday",
     "Handshake",
     "Indeed",
