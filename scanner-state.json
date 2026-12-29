@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T10:01:32.937736+00:00",
+  "checked": "2026-12-29T17:58:44.543140+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -176,7 +176,20 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {},
+    "sr:Eurofins": {
+      "744000169255839": [
+        "[Biotech] Associate Materials Scientist",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000169255839",
+        "2026-12-29T16:28:13.691Z"
+      ],
+      "744000169257632": [
+        "[Biotech] GMP Analytical Chemist",
+        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+        "https://jobs.smartrecruiters.com/Eurofins/744000169257632",
+        "2026-12-29T16:41:41.708Z"
+      ]
+    },
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -210,7 +223,30 @@
     "worldquant": {}
   },
   "delivered": "52496650647",
-  "digests": {},
+  "digests": {
+    "52580458950": {
+      "boards": 209,
+      "checked": "2026-12-29T17:58:44.543140+00:00",
+      "jobs": [
+        [
+          "Eurofins",
+          "[Biotech] GMP Analytical Chemist",
+          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
+          "https://jobs.smartrecruiters.com/Eurofins/744000169257632",
+          "2026-12-29T16:41:41.708Z"
+        ]
+      ],
+      "missed": [
+        "axsometherapeutics",
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
@@ -227,6 +263,7 @@
     "09b826a4aee4171db86b6703e6984498",
     "0a161109d3ee4fb844c79a69f59b1cfa",
     "0b772009efaf33a58a1d01d2ec93fe68",
+    "0c5c1c8c4e1246dc92c273d38840f268",
     "0cbf7c108deb5fab8301bb8d19d5435e",
     "0d51668b57ca41c1b3473971259ff514",
     "126111755994fa19126c98ddb8dd9638",
@@ -342,6 +379,7 @@
     "ad369bf9bb72c09a4445c90ffb474259",
     "ad8ff98d6274ac7c0e4644bc990efc7b",
     "adf44be7848e6e01d84830913bc8f8c5",
+    "ae22948256920f6c92648967be144081",
     "ae315e5515004fdc85df8c0f9104c5a1",
     "af4bea21ec13d81c55840236b12c2238",
     "b05a4b7cbc2d83fe0226dd914b0854dc",
@@ -352,6 +390,7 @@
     "b6578f1132e8aebb10e11ee395830992",
     "b675f3ed0c7098c33bed51aecc176dff",
     "b7c19d61d9c8437df9b503697a1a1b05",
+    "b7c6013a12a0b56d33489fa6fbc50e01",
     "b82e46fde6b2cb18dc14f13b5d1d4bb3",
     "b880abf6af8ea595ee8a8788cb39e23f",
     "b9d44e1f4dd9f6e65ba2e67d5d8999fb",
@@ -786,7 +825,9 @@
       "744000167671319",
       "744000167740939",
       "744000167971653",
-      "744000168619189"
+      "744000168619189",
+      "744000169255839",
+      "744000169257632"
     ],
     "sr:Experian": [],
     "sr:Intuitive": [
