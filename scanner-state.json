@@ -222,31 +222,8 @@
     "williamblair": {},
     "worldquant": {}
   },
-  "delivered": "52496650647",
-  "digests": {
-    "52580458950": {
-      "boards": 209,
-      "checked": "2026-12-29T17:58:44.543140+00:00",
-      "jobs": [
-        [
-          "Eurofins",
-          "[Biotech] GMP Analytical Chemist",
-          "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-          "https://jobs.smartrecruiters.com/Eurofins/744000169257632",
-          "2026-12-29T16:41:41.708Z"
-        ]
-      ],
-      "missed": [
-        "axsometherapeutics",
-        "genedx",
-        "lonza-workday",
-        "Handshake",
-        "Indeed",
-        "LinkedIn",
-        "BioSpace"
-      ]
-    }
-  },
+  "delivered": "52580458950",
+  "digests": {},
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
