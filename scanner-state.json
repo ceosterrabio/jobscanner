@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T17:58:44.543140+00:00",
+  "checked": "2026-12-29T23:35:18.211658+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -176,20 +176,7 @@
     "sr:AbbVie": {},
     "sr:BicycleTherapeutics": {},
     "sr:Ergomed": {},
-    "sr:Eurofins": {
-      "744000169255839": [
-        "[Biotech] Associate Materials Scientist",
-        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000169255839",
-        "2026-12-29T16:28:13.691Z"
-      ],
-      "744000169257632": [
-        "[Biotech] GMP Analytical Chemist",
-        "Groton, CT, United States (78.2 road mi from East Taunton, 67.1 min at 70 mph)",
-        "https://jobs.smartrecruiters.com/Eurofins/744000169257632",
-        "2026-12-29T16:41:41.708Z"
-      ]
-    },
+    "sr:Eurofins": {},
     "sr:Experian": {},
     "sr:Intuitive": {},
     "sr:LGCGroup": {},
@@ -223,7 +210,22 @@
     "worldquant": {}
   },
   "delivered": "52580458950",
-  "digests": {},
+  "digests": {
+    "52637989600": {
+      "boards": 209,
+      "checked": "2026-12-29T23:35:18.211658+00:00",
+      "jobs": [],
+      "missed": [
+        "axsometherapeutics",
+        "genedx",
+        "lonza-workday",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
