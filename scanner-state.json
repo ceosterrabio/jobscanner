@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T17:45:34.373705+00:00",
+  "checked": "2027-01-01T22:54:53.023309+00:00",
   "current": {
     "Handshake": {},
     "Indeed": {},
@@ -209,7 +209,23 @@
     "worldquant": {}
   },
   "delivered": "53175396142",
-  "digests": {},
+  "digests": {
+    "53212471885": {
+      "boards": 209,
+      "checked": "2027-01-01T22:54:53.023309+00:00",
+      "jobs": [],
+      "missed": [
+        "axsometherapeutics",
+        "genedx",
+        "lonza-workday",
+        "ringtherapeutics",
+        "Handshake",
+        "Indeed",
+        "LinkedIn",
+        "BioSpace"
+      ]
+    }
+  },
   "identities": [
     "0035687c95854cb0e3b93685ae1183fa",
     "01939ecb694319f12d2d98cde7b73b87",
