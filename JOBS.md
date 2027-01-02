@@ -1,10 +1,11 @@
 # Fresh job matches
 
-Checked Jan 01, 10:28 PM EST. Includes verified postings from the preceding two hours.
+Checked Jan 02, 05:50 AM EST. Includes verified postings from the preceding two hours.
 
 [Run a scan](https://github.com/ceosterrabio/jobscanner)
 
 * Axsome Therapeutics incomplete. Some listings may be missing.
+* Centessa Pharmaceuticals, a wholly owned subsidiary of Eli Lilly and Company incomplete. Some listings may be missing.
 * GeneDx incomplete. Some listings may be missing.
 * Lonza incomplete. Some listings may be missing.
 * Ring Therapeutics incomplete. Some listings may be missing.
